@@ -433,11 +433,12 @@
 
 **主题：** 构念定义与操作化
 
-## 补充（1 篇）
+## 补充（2 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · arXiv · 预印本 | [When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation](https://arxiv.org/abs/2611.08846)<br>[解读与来源](../topics/construct-operationalization.md#tai-2026-codebook-audit) | 直接将研究定义、书面编码规则和标注验证连接起来，避免只凭整体F1决定更换模型或增加训练，而忽略测量工具本身的歧义。 |
+| 2026 · arXiv · 预印本 | [Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems](https://arxiv.org/abs/2611.19872)<br>[解读与来源](../topics/construct-operationalization.md#tamme-2026-who-writes-codebook) | 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。 |
 
 
 <a id="tai-2026-codebook-audit"></a>
@@ -461,6 +462,30 @@
 - [content](https://arxiv.org/abs/2611.08846)：摘要支持部署前编码规则审计、留出评价和模型间差异；未审计完整方法或复现，规则修订不自动证明构念效度。（2026-11-28）
 
 **年份与版本说明：** first_preprint：2026-11-06
+
+**主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="tamme-2026-who-writes-codebook"></a>
+### Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems
+
+**2026 · arXiv · 预印本** · 预印本／工作论文 · 补充
+
+**作者：** Thilo Tamme; Anton Hantel; Jakob Scheppers
+
+**研究内容：** 同时比较模型生成类别、重复应用类别和最终编码分布，用各模型自建与共同参照编码手册区分全流程差异及固定类别下的应用差异。作者发现模型间类别结构和一致性存在差别，强调在实质解释前暴露这些依赖。
+
+**为什么读：** 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。
+
+**适用条件与限制：** 仅核验预印本摘要与书目，未通读或复现。该框架评价可靠性与表征后果，不证明解释有效性或理论质量；特定组织访谈和模型的差异不能普遍外推。未核验正式录用或作者代码。
+
+**本轮证据：** 摘要；核验日期 2026-11-30。未独立复现实验。
+
+**来源：**
+
+- [publication](https://arxiv.org/abs/2611.19872)：官方arXiv确认题名、三位作者、2026-11-15首发v1；仅证明预印本。（2026-11-30）
+- [content](https://arxiv.org/abs/2611.19872)：摘要支持自建/共同参照编码手册及可靠性边界；不把一致性解释成构念或理论有效性。（2026-11-30）
+
+**年份与版本说明：** first_preprint：2026-11-15
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
 

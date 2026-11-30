@@ -4325,6 +4325,63 @@
           "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
         }
       ]
+    },
+    {
+      "id": "tamme-2026-who-writes-codebook",
+      "title": "Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems",
+      "authors": [
+        "Thilo Tamme",
+        "Anton Hantel",
+        "Jakob Scheppers"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "arXiv",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "summary_zh": "同时比较模型生成类别、重复应用类别和最终编码分布，用各模型自建与共同参照编码手册区分全流程差异及固定类别下的应用差异。作者发现模型间类别结构和一致性存在差别，强调在实质解释前暴露这些依赖。",
+      "relevance_zh": "把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。",
+      "limitations_zh": "仅核验预印本摘要与书目，未通读或复现。该框架评价可靠性与表征后果，不证明解释有效性或理论质量；特定组织访谈和模型的差异不能普遍外推。未核验正式录用或作者代码。",
+      "doi": null,
+      "arxiv_id": "2611.19872",
+      "official_url": "https://arxiv.org/abs/2611.19872",
+      "paper_url": "https://arxiv.org/abs/2611.19872",
+      "publication_type": "preprint",
+      "track": "preprint",
+      "publication_status": "preprint",
+      "collection": "supplement",
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "evidence_level": "abstract",
+      "verified_on": "2026-11-30",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.19872",
+          "purpose": "publication",
+          "checked_on": "2026-11-30",
+          "note_zh": "官方arXiv确认题名、三位作者、2026-11-15首发v1；仅证明预印本。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.19872",
+          "purpose": "content",
+          "checked_on": "2026-11-30",
+          "note_zh": "摘要支持自建/共同参照编码手册及可靠性边界；不把一致性解释成构念或理论有效性。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "publication_dates": {
+        "first_preprint": "2026-11-15"
+      },
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -4768,6 +4825,13 @@
         "nagel-2026-completions-not-convictions"
       ],
       "scope_zh": "按用户指定将Completions, Not Convictions交叉收录为补充；聚焦生成预期的测量误差与下游推断，当前修订版限于摘要证据，不扩大系统覆盖声明。"
+    },
+    {
+      "checked_on": "2026-11-30",
+      "added_ids": [
+        "tamme-2026-who-writes-codebook"
+      ],
+      "scope_zh": "补入类别系统生成与应用审计预印本，仅补充，原基线与阅读路线保留。"
     }
   ]
 }
