@@ -1676,6 +1676,27 @@
         "tamme-2026-who-writes-codebook"
       ],
       "limitations_zh": "定向摘要核验，不声称全覆盖；框架不验证解释效度或理论质量。原基线及累计EDITH收录数不变，未核验正式录用或复现。"
+    },
+    {
+      "checked_on": "2026-12-03",
+      "source": "EDITH current corpus + official Sage article + Crossref publisher metadata",
+      "queries": [
+        "Natural Affect DEtection",
+        "LLM annotation",
+        "construct validity"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 4,
+      "unique_returned_hits": 4,
+      "truncated_queries": 0,
+      "edith_new_included_count": 1,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "hotz-behofsits-2025-nade"
+      ],
+      "limitations_zh": "NADE经原始来源核验后新增；2条同研究记录匹配已有JCR条目，1条量表评论仍待范围/身份核验。累计EDITH收录29篇，原74查询/180记录基线不变。精确在线日期冲突保留，不声称全覆盖。"
     }
   ]
 }

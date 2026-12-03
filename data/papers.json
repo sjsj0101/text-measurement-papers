@@ -4382,6 +4382,70 @@
         "first_preprint": "2026-11-15"
       },
       "related_repos": []
+    },
+    {
+      "id": "hotz-behofsits-2025-nade",
+      "title": "Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text",
+      "authors": [
+        "Christian Hotz-Behofsits",
+        "Nils Wlömert",
+        "Nadia Abou Nabout"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Marketing",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "先从文本预测emoji，再把预测结果映射为理论界定的情绪强度；作者以人工评分和既有工具比较验证，并展示营销文本应用。提供从自然标记到构念测量的两阶段方法。",
+      "relevance_zh": "把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。",
+      "limitations_zh": "emoji使用受情境、文化与人群影响，跨语料使用仍需人工验证；不能把预测分数等同于人的真实心理状态。仅读摘要、架构与局限选段，未通读附录、运行代码或复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-03",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222429251315088",
+      "paper_url": "https://journals.sagepub.com/doi/10.1177/00222429251315088",
+      "doi": "10.1177/00222429251315088",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429251315088",
+          "purpose": "publication",
+          "checked_on": "2026-12-03",
+          "note_zh": "官方页面确认三位作者、Research article及90(5)。页面标首次在线2025-01-13，Crossref登记2025-04-23；两者年份一致，精确日期冲突保留，卷期为2026。EDITH的2024年不沿用。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429251315088",
+          "purpose": "content",
+          "checked_on": "2026-12-03",
+          "note_zh": "实际阅读摘要、两阶段架构及Limitations and Future Research选段；未声称全部实验或附录已核验。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1177/00222429251315088",
+          "purpose": "metadata",
+          "checked_on": "2026-12-03",
+          "note_zh": "核对作者、DOI、在线年2025与卷期年2026；精确在线日与页面不一致，不猜填唯一日期。"
+        }
+      ],
+      "publication_dates": {
+        "online_year": 2025,
+        "issue_year": 2026
+      },
+      "code_url": "https://github.com/inkrement/nade",
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -4716,7 +4780,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 28,
+    "edith_included_count": 29,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -4832,6 +4896,13 @@
         "tamme-2026-who-writes-codebook"
       ],
       "scope_zh": "补入类别系统生成与应用审计预印本，仅补充，原基线与阅读路线保留。"
+    },
+    {
+      "checked_on": "2026-12-03",
+      "added_ids": [
+        "hotz-behofsits-2025-nade"
+      ],
+      "scope_zh": "补入NADE正式期刊方法，按在线年2025归档、保留卷期2026及精确日期冲突；原检索基线不变。"
     }
   ]
 }

@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（18 篇）
+## 主目录（19 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -14,6 +14,7 @@
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
+| 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](../topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
@@ -118,6 +119,31 @@
 - [metadata](https://api.crossref.org/works/10.1287/mnsc.2023.03253)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="hotz-behofsits-2025-nade"></a>
+### Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text
+
+**2025 · Journal of Marketing · 期刊** · 期刊研究 · 主目录
+
+**作者：** Christian Hotz-Behofsits; Nils Wlömert; Nadia Abou Nabout
+
+**研究内容：** 先从文本预测emoji，再把预测结果映射为理论界定的情绪强度；作者以人工评分和既有工具比较验证，并展示营销文本应用。提供从自然标记到构念测量的两阶段方法。
+
+**为什么读：** 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。
+
+**适用条件与限制：** emoji使用受情境、文化与人群影响，跨语料使用仍需人工验证；不能把预测分数等同于人的真实心理状态。仅读摘要、架构与局限选段，未通读附录、运行代码或复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-03。未独立复现实验。
+
+**来源：**
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222429251315088)：官方页面确认三位作者、Research article及90(5)。页面标首次在线2025-01-13，Crossref登记2025-04-23；两者年份一致，精确日期冲突保留，卷期为2026。EDITH的2024年不沿用。（2026-12-03）
+- [content](https://journals.sagepub.com/doi/10.1177/00222429251315088)：实际阅读摘要、两阶段架构及Limitations and Future Research选段；未声称全部实验或附录已核验。（2026-12-03）
+- [metadata](https://api.crossref.org/works/10.1177/00222429251315088)：核对作者、DOI、在线年2025与卷期年2026；精确在线日与页面不一致，不猜填唯一日期。（2026-12-03）
+
+**年份与版本说明：** online_year：2025；卷期年：2026
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="larsen-2025-item-ontology"></a>
 ### The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators
