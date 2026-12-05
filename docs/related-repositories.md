@@ -6,11 +6,12 @@
 
 本目录围绕构念、文本编码和测量验证组织文献；LLM统计目录侧重统计与因果方法，量化目录要求直接投资决策贡献，科研Agent目录侧重科研系统，Science of Science目录侧重科研行为与制度。允许同一论文服务于不同阅读问题。
 
-本轮直接识别到 **3 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
+本轮直接识别到 **4 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
 
 | 本目录条目 | 其他目录与稳定 ID |
 | --- | --- |
 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | [good_llm_stats_papers · w-1150189e91e2](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml) |
+| [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](../topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | [good_llm_stats_papers · w-94c5d1b3bae1](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 | [Prediction-powered inference](../topics/measurement-error-and-inference.md#angelopoulos-2023-prediction-powered-inference) | [good_llm_stats_papers · w-38a49de3cebf](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 | [Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?](../topics/measurement-error-and-inference.md#nagel-2026-completions-not-convictions) | [good_llm_stats_papers · w-80fc1332fb32](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 

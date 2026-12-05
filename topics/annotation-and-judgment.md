@@ -6,12 +6,13 @@
 
 比较教师标签、独立人工判断及分歧来源，区分复制教师和测量目标构念。
 
-## 主目录（6 篇）
+## 主目录（7 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2025 · MIS Quarterly · 期刊 | [Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning](https://aisel.aisnet.org/misq/vol49/iss3/12/)<br>[解读与来源](../topics/annotation-and-judgment.md#liu-2025-fastsr) | 为高专业知识、少量标签场景的文本变量提取提供专家参与和多任务设计案例。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](../topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
+| 2025 · Journal of Marketing · 期刊 | [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](https://journals.sagepub.com/doi/10.1177/00222429251349882)<br>[解读与来源](../topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。 |
 | 2024 · ACL · 主会 | [VariErr NLI: Separating Annotation Error from Human Label Variation](https://aclanthology.org/2024.acl-long.123/)<br>[解读与来源](../topics/annotation-and-judgment.md#weber-genzel-2024-varierr) | 提供把低一致性拆成标注错误与有效观点差异的可操作程序，适用于构建更可靠的测量参照。 |
 | 2022 · TACL · 期刊 | [Investigating Reasons for Disagreement in Natural Language Inference](https://aclanthology.org/2022.tacl-1.78/)<br>[解读与来源](../topics/annotation-and-judgment.md#jiang-2022-nli-disagreement) | 提醒文本测量先诊断不一致来源，再决定修订规则、清洗错误或保留多种判断。 |
 | 2022 · EMNLP · 主会 | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://aclanthology.org/2022.emnlp-main.731/)<br>[解读与来源](../topics/annotation-and-judgment.md#plank-2022-human-label-variation) | 为主观文本测量为何保留分歧、如何选择标签聚合与评价目标提供概念框架。 |
@@ -61,6 +62,32 @@
 - [metadata](https://api.crossref.org/works/10.25300/MISQ/2025/18416)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 文本标注与人工判断 · 合成数据与小模型适配 · 测量验证与可比性
+
+<a id="blanchard-2025-new-tools-new-rules"></a>
+### New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research
+
+**2025 · Journal of Marketing · 期刊** · 期刊研究 · 主目录
+
+**作者：** Simon J. Blanchard; Nofar Duani; Aaron M. Garvey; Oded Netzer; Travis Tae Oh
+
+**研究内容：** 梳理生成式AI参与研究流程的用途与风险，重点讨论如何验证开放式回答的自动编码。为研究者连接编码规则、有效性检查与透明报告提供实践指导。
+
+**为什么读：** 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。
+
+**适用条件与限制：** 官方标Research article，但内容为实践指南和综述性讨论，不是新的通用性能保证。仅读摘要、版本及更正记录，付费正文和配套模板未审计、未运行。2026年5月更正涉及参考文献作者名字，不据此推断研究结论改变。
+
+**本轮证据：** 摘要；核验日期 2026-12-05。未独立复现实验。
+
+**来源：**
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222429251349882)：Sage原始页面确认五位作者、Research article、89(6):119–139。版本表区分6月2日接收稿、9月15日OnlineFirst与10月6日正式版；正文页总标签的6月2日与接收稿对应。更正记录为2026年5月参考文献姓名修正。（2026-12-05）
+- [content](https://journals.sagepub.com/doi/10.1177/00222429251349882)：摘要明确讨论开放式回答的GenAI编码有效性与实践规范；未把摘要阅读当作全文检查。（2026-12-05）
+
+**年份与版本说明：** first_accepted_manuscript：2025-06-02；online_first：2025-09-15；version_of_record：2025-10-06；卷期年：2025
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml)
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性 · 人机协作与使用条件
 
 <a id="weber-genzel-2024-varierr"></a>
 ### VariErr NLI: Separating Annotation Error from Human Label Variation

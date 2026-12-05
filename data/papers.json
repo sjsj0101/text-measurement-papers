@@ -4446,6 +4446,196 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "buschken-2025-formative-reflective-topics",
+      "title": "Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights",
+      "authors": [
+        "Joachim Büschken",
+        "Thomas Otter",
+        "Greg M. Allenby"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Marketing Research",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "把解释评分理由的主题与仅用文字重复总体评价的主题分开建模，避免把评分重述当成独立解释信息。作者在酒店评论中报告更连贯的主题和更清晰的属性关联。",
+      "relevance_zh": "直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。",
+      "limitations_zh": "只读官方摘要与引言、方法概述选段，未审计完整估计或复现。formative与reflective是模型结构区分，不能据此直接认定产品属性具有因果作用；酒店样本结果不保证跨领域等值。出版社页面与Crossref的精确在线日期冲突，保留2025年，不采用EDITH的2023年。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-05",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222437251315745",
+      "paper_url": "https://journals.sagepub.com/doi/10.1177/00222437251315745",
+      "doi": "10.1177/00222437251315745",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222437251315745",
+          "purpose": "publication",
+          "checked_on": "2026-12-05",
+          "note_zh": "官方可读页面确认Research article、三位作者与62(6)；页面标首次在线2025-01-13，Crossref登记2025-04-21，年一致、日冲突。直接HTML请求403，使用原始页面可读索引及出版社登记交叉核对。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222437251315745",
+          "purpose": "content",
+          "checked_on": "2026-12-05",
+          "note_zh": "阅读摘要、引言及结构评分-主题模型的概述；未读全部实验或附录。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1177/00222437251315745",
+          "purpose": "metadata",
+          "checked_on": "2026-12-05",
+          "note_zh": "出版社登记确认作者、DOI和在线/卷期年2025；精确在线日与网页不一致，未择一猜填。"
+        }
+      ],
+      "publication_dates": {
+        "online_year": 2025,
+        "issue_year": 2025
+      },
+      "code_url": null,
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "chen-2024-structural-topic-sentiment-discourse",
+      "title": "A Structural Topic and Sentiment-Discourse Model for Text Analysis",
+      "authors": [
+        "Li Chen",
+        "Shawn Mankad"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "measurement-error-and-inference"
+      ],
+      "discipline": [
+        "is"
+      ],
+      "summary_zh": "为每个主题加入文档层面的情感或话语潜变量，并让文档协变量影响这些变量及主题组成，把探索性主题概括连接到文本回归分析。作者在调查、博客与评论语料中展示模型用途。",
+      "relevance_zh": "把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。",
+      "limitations_zh": "仅读官方摘要和书目信息，未核验完整模型假设、变量识别、区间性质或复现。潜变量的解释仍需领域证据；协变量回归及疫情评论应用不自动证明因果效应。官方链接的R包未安装或运行。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-05",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261",
+      "doi": "10.1287/mnsc.2022.00261",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261",
+          "purpose": "publication",
+          "checked_on": "2026-12-05",
+          "note_zh": "INFORMS原始页面确认两位作者、2024-10-16在线、Management Science 71(7):5767–5787及2025年卷期；不采用DOI字符串或EDITH卷期年作为在线年。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261",
+          "purpose": "content",
+          "checked_on": "2026-12-05",
+          "note_zh": "读取摘要及Supplemental Material声明，代码链接由论文页面确认；没有读取完整论文。"
+        }
+      ],
+      "publication_dates": {
+        "online_first": "2024-10-16",
+        "issue_year": 2025
+      },
+      "code_url": "https://CRAN.R-project.org/package=sts",
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "blanchard-2025-new-tools-new-rules",
+      "title": "New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research",
+      "authors": [
+        "Simon J. Blanchard",
+        "Nofar Duani",
+        "Aaron M. Garvey",
+        "Oded Netzer",
+        "Travis Tae Oh"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Marketing",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability",
+        "human-ai-workflows"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "梳理生成式AI参与研究流程的用途与风险，重点讨论如何验证开放式回答的自动编码。为研究者连接编码规则、有效性检查与透明报告提供实践指导。",
+      "relevance_zh": "直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。",
+      "limitations_zh": "官方标Research article，但内容为实践指南和综述性讨论，不是新的通用性能保证。仅读摘要、版本及更正记录，付费正文和配套模板未审计、未运行。2026年5月更正涉及参考文献作者名字，不据此推断研究结论改变。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-05",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222429251349882",
+      "paper_url": "https://journals.sagepub.com/doi/10.1177/00222429251349882",
+      "doi": "10.1177/00222429251349882",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429251349882",
+          "purpose": "publication",
+          "checked_on": "2026-12-05",
+          "note_zh": "Sage原始页面确认五位作者、Research article、89(6):119–139。版本表区分6月2日接收稿、9月15日OnlineFirst与10月6日正式版；正文页总标签的6月2日与接收稿对应。更正记录为2026年5月参考文献姓名修正。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222429251349882",
+          "purpose": "content",
+          "checked_on": "2026-12-05",
+          "note_zh": "摘要明确讨论开放式回答的GenAI编码有效性与实践规范；未把摘要阅读当作全文检查。"
+        }
+      ],
+      "publication_dates": {
+        "first_accepted_manuscript": "2025-06-02",
+        "online_first": "2025-09-15",
+        "version_of_record": "2025-10-06",
+        "issue_year": 2025
+      },
+      "code_url": null,
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-94c5d1b3bae1",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -4780,7 +4970,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 29,
+    "edith_included_count": 32,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -4903,6 +5093,15 @@
         "hotz-behofsits-2025-nade"
       ],
       "scope_zh": "补入NADE正式期刊方法，按在线年2025归档、保留卷期2026及精确日期冲突；原检索基线不变。"
+    },
+    {
+      "checked_on": "2026-12-05",
+      "added_ids": [
+        "buschken-2025-formative-reflective-topics",
+        "chen-2024-structural-topic-sentiment-discourse",
+        "blanchard-2025-new-tools-new-rules"
+      ],
+      "scope_zh": "从EDITH三条定向命中核验后补入主题测量模型2篇、编码有效性实践指南1篇；保留原检索基线，明确在线/卷期和版本差异，未复现。"
     }
   ]
 }

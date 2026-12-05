@@ -6,16 +6,18 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（19 篇）
+## 主目录（21 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · MIS Quarterly · 期刊 | [AI-Augmented Content Validation in Behavioral Research: Development and Evaluation of the RATER System](https://aisel.aisnet.org/misq/vol50/iss1/7/)<br>[解读与来源](../topics/construct-operationalization.md#pillet-2026-rater) | 直接对应构念定义与语言表述之间的内容效度检验，可为文本测量的操作化设计提供参照。 |
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
+| 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
+| 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](../topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
@@ -98,6 +100,31 @@
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性 · 测量误差与下游推断
 
+<a id="buschken-2025-formative-reflective-topics"></a>
+### Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights
+
+**2025 · Journal of Marketing Research · 期刊** · 期刊研究 · 主目录
+
+**作者：** Joachim Büschken; Thomas Otter; Greg M. Allenby
+
+**研究内容：** 把解释评分理由的主题与仅用文字重复总体评价的主题分开建模，避免把评分重述当成独立解释信息。作者在酒店评论中报告更连贯的主题和更清晰的属性关联。
+
+**为什么读：** 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。
+
+**适用条件与限制：** 只读官方摘要与引言、方法概述选段，未审计完整估计或复现。formative与reflective是模型结构区分，不能据此直接认定产品属性具有因果作用；酒店样本结果不保证跨领域等值。出版社页面与Crossref的精确在线日期冲突，保留2025年，不采用EDITH的2023年。
+
+**本轮证据：** 部分正文；核验日期 2026-12-05。未独立复现实验。
+
+**来源：**
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222437251315745)：官方可读页面确认Research article、三位作者与62(6)；页面标首次在线2025-01-13，Crossref登记2025-04-21，年一致、日冲突。直接HTML请求403，使用原始页面可读索引及出版社登记交叉核对。（2026-12-05）
+- [content](https://journals.sagepub.com/doi/10.1177/00222437251315745)：阅读摘要、引言及结构评分-主题模型的概述；未读全部实验或附录。（2026-12-05）
+- [metadata](https://api.crossref.org/works/10.1177/00222437251315745)：出版社登记确认作者、DOI和在线/卷期年2025；精确在线日与网页不一致，未择一猜填。（2026-12-05）
+
+**年份与版本说明：** online_year：2025；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 <a id="de-kok-2025-chatgpt-textual-analysis"></a>
 ### ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research
 
@@ -167,6 +194,30 @@
 **年份与版本说明：** 首次在线：2025-08-13；卷期年：2026
 
 **主题：** 构念定义与操作化
+
+<a id="chen-2024-structural-topic-sentiment-discourse"></a>
+### A Structural Topic and Sentiment-Discourse Model for Text Analysis
+
+**2024 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Li Chen; Shawn Mankad
+
+**研究内容：** 为每个主题加入文档层面的情感或话语潜变量，并让文档协变量影响这些变量及主题组成，把探索性主题概括连接到文本回归分析。作者在调查、博客与评论语料中展示模型用途。
+
+**为什么读：** 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。
+
+**适用条件与限制：** 仅读官方摘要和书目信息，未核验完整模型假设、变量识别、区间性质或复现。潜变量的解释仍需领域证据；协变量回归及疫情评论应用不自动证明因果效应。官方链接的R包未安装或运行。
+
+**本轮证据：** 摘要；核验日期 2026-12-05。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)：INFORMS原始页面确认两位作者、2024-10-16在线、Management Science 71(7):5767–5787及2025年卷期；不采用DOI字符串或EDITH卷期年作为在线年。（2026-12-05）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)：读取摘要及Supplemental Material声明，代码链接由论文页面确认；没有读取完整论文。（2026-12-05）
+
+**年份与版本说明：** online_first：2024-10-16；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量误差与下游推断
 
 <a id="albert-2023-jangle-jingle"></a>
 ### Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action
