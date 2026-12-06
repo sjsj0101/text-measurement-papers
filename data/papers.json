@@ -4636,6 +4636,198 @@
           "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
         }
       ]
+    },
+    {
+      "id": "guzman-2022-measuring-founding-strategy",
+      "title": "Measuring Founding Strategy",
+      "authors": [
+        "Jorge Guzman",
+        "Aishen Li"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "social-science",
+        "economics"
+      ],
+      "summary_zh": "用创业初期网站的价值主张文本，与同期既有企业的文本距离构建战略差异化指标，再考察其与后续融资及退出结果的关系。为难直接观察的组织构念提供可复用的操作化方案。",
+      "relevance_zh": "收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。",
+      "limitations_zh": "网站表述是战略的代理，预测关联不能独立证明构念效度或因果作用。仅读正式版摘要；未审计网站缺失、文本处理或完整验证。早期作者稿与正式摘要的数值不同，本条不混用，未确认或运行代码。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-06",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369",
+      "doi": "10.1287/mnsc.2022.4369",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369",
+          "purpose": "publication",
+          "checked_on": "2026-12-06",
+          "note_zh": "INFORMS确认两位作者、2022-06-09在线及69(1):101–118、2023年卷期。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369",
+          "purpose": "content",
+          "checked_on": "2026-12-06",
+          "note_zh": "仅阅读正式版摘要，未通读正文或补充材料。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1287/mnsc.2022.4369",
+          "purpose": "metadata",
+          "checked_on": "2026-12-06",
+          "note_zh": "出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。"
+        }
+      ],
+      "publication_dates": {
+        "online_first": "2022-06-09",
+        "issue_year": 2023
+      },
+      "code_url": null,
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "luri-2023-metaphor-enabled-sentiment",
+      "title": "Metaphor-Enabled Marketplace Sentiment Analysis",
+      "authors": [
+        "Ignacio Luri",
+        "Hope Jensen Schau",
+        "Bikram Ghosh"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Journal of Marketing Research",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "human-ai-workflows"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "把研究者对隐喻语境的解释与词典式自动分析连接起来，使情感测量能够区分指向的对象及其关联含义，而不只汇总正负词。",
+      "relevance_zh": "为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。",
+      "limitations_zh": "仅读摘要，未核验完整词典、标注一致性或跨语料效度；方法可迁移不等于测量等值。Sage页面与Crossref的精确在线日期冲突，仅采用一致的2023在线年；卷期为2024，不采用EDITH的2022年。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-06",
+      "official_url": "https://journals.sagepub.com/doi/10.1177/00222437231191526",
+      "paper_url": "https://journals.sagepub.com/doi/10.1177/00222437231191526",
+      "doi": "10.1177/00222437231191526",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222437231191526",
+          "purpose": "publication",
+          "checked_on": "2026-12-06",
+          "note_zh": "Sage确认三位作者、Research article与61(3):496–516。页面首发2023-07-19，Crossref在线2023-10-09；日冲突保留。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。"
+        },
+        {
+          "url": "https://journals.sagepub.com/doi/10.1177/00222437231191526",
+          "purpose": "content",
+          "checked_on": "2026-12-06",
+          "note_zh": "仅阅读正式版摘要，未通读正文或补充材料。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1177/00222437231191526",
+          "purpose": "metadata",
+          "checked_on": "2026-12-06",
+          "note_zh": "出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。"
+        }
+      ],
+      "publication_dates": {
+        "online_year": 2023,
+        "issue_year": 2024
+      },
+      "code_url": null,
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "yang-2022-sdtm",
+      "title": "sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics",
+      "authors": [
+        "Yi Yang",
+        "Kunpeng Zhang",
+        "Yangyang Fan"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Information Systems Research",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "measurement-error-and-inference"
+      ],
+      "discipline": [
+        "is"
+      ],
+      "summary_zh": "将评论评分或帖子类别等辅助信息纳入深度主题模型，组合变分自编码器与循环神经网络，以改进作为实证变量使用的主题表征。作者在评论和知识社区案例中比较估计与预测表现。",
+      "relevance_zh": "直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。",
+      "limitations_zh": "仅读官方摘要，未审计模型假设、估计偏差或完整实验；辅助标签和预测表现不能替代理论构念效度。摘要中的估计改善不等于通用因果识别保证，代码未确认、未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-06",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1124",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1124",
+      "doi": "10.1287/isre.2022.1124",
+      "arxiv_id": null,
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1124",
+          "purpose": "publication",
+          "checked_on": "2026-12-06",
+          "note_zh": "INFORMS确认三位作者、2022-03-22在线及34(1):137–156、2023年卷期。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1124",
+          "purpose": "content",
+          "checked_on": "2026-12-06",
+          "note_zh": "仅阅读正式版摘要，未通读正文或补充材料。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1287/isre.2022.1124",
+          "purpose": "metadata",
+          "checked_on": "2026-12-06",
+          "note_zh": "出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。"
+        }
+      ],
+      "publication_dates": {
+        "online_first": "2022-03-22",
+        "issue_year": 2023
+      },
+      "code_url": null,
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -4970,7 +5162,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 32,
+    "edith_included_count": 35,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -5102,6 +5294,15 @@
         "blanchard-2025-new-tools-new-rules"
       ],
       "scope_zh": "从EDITH三条定向命中核验后补入主题测量模型2篇、编码有效性实践指南1篇；保留原检索基线，明确在线/卷期和版本差异，未复现。"
+    },
+    {
+      "checked_on": "2026-12-06",
+      "added_ids": [
+        "guzman-2022-measuring-founding-strategy",
+        "luri-2023-metaphor-enabled-sentiment",
+        "yang-2022-sdtm"
+      ],
+      "scope_zh": "从EDITH三条命中补入构念文本距离、隐喻情感和有监督主题模型；仅读正式摘要，保留在线/卷期差异及MEMSA精确日期冲突，原基线不变。"
     }
   ]
 }

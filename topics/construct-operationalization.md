@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（21 篇）
+## 主目录（24 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -20,8 +20,11 @@
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](../topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
+| 2023 · Journal of Marketing Research · 期刊 | [Metaphor-Enabled Marketplace Sentiment Analysis](https://journals.sagepub.com/doi/10.1177/00222437231191526)<br>[解读与来源](../topics/construct-operationalization.md#luri-2023-metaphor-enabled-sentiment) | 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
+| 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](../topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
+| 2022 · Information Systems Research · 期刊 | [sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-sdtm) | 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。 |
 | 2020 · Marketing Science · 期刊 | [Improving Text Analysis Using Sentence Conjunctions and Punctuation](https://pubsonline.informs.org/doi/10.1287/mksc.2019.1214)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2020-sentence-conjunctions) | 说明文本表示和预处理会改变可得到的测量信息，并为消费者评价主题测量提供结构化方法。 |
 | 2019 · MIS Quarterly · 期刊 | [Operationalizing Regulatory Focus in the Digital Age: Evidence from an E-Commerce Context](https://aisel.aisnet.org/misq/vol43/iss3/5/)<br>[解读与来源](../topics/construct-operationalization.md#wu-2019-regulatory-focus) | 提供理论构念、文本指标、独立问卷验证与下游分析相衔接的实证案例。 |
 | 2019 · Journal of Consumer Psychology · 期刊 | [The Importance of Construct Validity in Consumer Research](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1145)<br>[解读与来源](../topics/construct-operationalization.md#mochon-2019-construct-validity) | 为文本变量命名和解释提供概念警示：标签与理论术语相同，不代表测量对象一致。 |
@@ -265,6 +268,31 @@
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 合成数据与小模型适配
 
+<a id="luri-2023-metaphor-enabled-sentiment"></a>
+### Metaphor-Enabled Marketplace Sentiment Analysis
+
+**2023 · Journal of Marketing Research · 期刊** · 期刊研究 · 主目录
+
+**作者：** Ignacio Luri; Hope Jensen Schau; Bikram Ghosh
+
+**研究内容：** 把研究者对隐喻语境的解释与词典式自动分析连接起来，使情感测量能够区分指向的对象及其关联含义，而不只汇总正负词。
+
+**为什么读：** 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。
+
+**适用条件与限制：** 仅读摘要，未核验完整词典、标注一致性或跨语料效度；方法可迁移不等于测量等值。Sage页面与Crossref的精确在线日期冲突，仅采用一致的2023在线年；卷期为2024，不采用EDITH的2022年。
+
+**本轮证据：** 摘要；核验日期 2026-12-06。未独立复现实验。
+
+**来源：**
+
+- [publication](https://journals.sagepub.com/doi/10.1177/00222437231191526)：Sage确认三位作者、Research article与61(3):496–516。页面首发2023-07-19，Crossref在线2023-10-09；日冲突保留。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。（2026-12-06）
+- [content](https://journals.sagepub.com/doi/10.1177/00222437231191526)：仅阅读正式版摘要，未通读正文或补充材料。（2026-12-06）
+- [metadata](https://api.crossref.org/works/10.1177/00222437231191526)：出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。（2026-12-06）
+
+**年份与版本说明：** online_year：2023；卷期年：2024
+
+**主题：** 构念定义与操作化 · 人机协作与使用条件
+
 <a id="rocklage-2022-certainty-lexicon"></a>
 ### Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language
 
@@ -308,6 +336,56 @@
 - [metadata](https://api.crossref.org/works/10.1287/isre.2022.1111)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 合成数据与小模型适配 · 测量验证与可比性
+
+<a id="guzman-2022-measuring-founding-strategy"></a>
+### Measuring Founding Strategy
+
+**2022 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Jorge Guzman; Aishen Li
+
+**研究内容：** 用创业初期网站的价值主张文本，与同期既有企业的文本距离构建战略差异化指标，再考察其与后续融资及退出结果的关系。为难直接观察的组织构念提供可复用的操作化方案。
+
+**为什么读：** 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。
+
+**适用条件与限制：** 网站表述是战略的代理，预测关联不能独立证明构念效度或因果作用。仅读正式版摘要；未审计网站缺失、文本处理或完整验证。早期作者稿与正式摘要的数值不同，本条不混用，未确认或运行代码。
+
+**本轮证据：** 摘要；核验日期 2026-12-06。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)：INFORMS确认两位作者、2022-06-09在线及69(1):101–118、2023年卷期。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。（2026-12-06）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)：仅阅读正式版摘要，未通读正文或补充材料。（2026-12-06）
+- [metadata](https://api.crossref.org/works/10.1287/mnsc.2022.4369)：出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。（2026-12-06）
+
+**年份与版本说明：** online_first：2022-06-09；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="yang-2022-sdtm"></a>
+### sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics
+
+**2022 · Information Systems Research · 期刊** · 期刊研究 · 主目录
+
+**作者：** Yi Yang; Kunpeng Zhang; Yangyang Fan
+
+**研究内容：** 将评论评分或帖子类别等辅助信息纳入深度主题模型，组合变分自编码器与循环神经网络，以改进作为实证变量使用的主题表征。作者在评论和知识社区案例中比较估计与预测表现。
+
+**为什么读：** 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。
+
+**适用条件与限制：** 仅读官方摘要，未审计模型假设、估计偏差或完整实验；辅助标签和预测表现不能替代理论构念效度。摘要中的估计改善不等于通用因果识别保证，代码未确认、未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-06。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)：INFORMS确认三位作者、2022-03-22在线及34(1):137–156、2023年卷期。直接HTTP请求403，使用原始页面可读索引并与出版社登记交叉核对。（2026-12-06）
+- [content](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)：仅阅读正式版摘要，未通读正文或补充材料。（2026-12-06）
+- [metadata](https://api.crossref.org/works/10.1287/isre.2022.1124)：出版社登记确认作者、题名、DOI和卷期；在线日期以逐篇说明为准。（2026-12-06）
+
+**年份与版本说明：** online_first：2022-03-22；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量误差与下游推断
 
 <a id="buschken-2020-sentence-conjunctions"></a>
 ### Improving Text Analysis Using Sentence Conjunctions and Punctuation
