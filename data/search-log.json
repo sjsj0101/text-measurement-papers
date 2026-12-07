@@ -1743,6 +1743,29 @@
         "yang-2022-sdtm"
       ],
       "limitations_zh": "三篇均经正式出版摘要与元数据核验后纳入，累计EDITH收录35篇；原74查询/180记录基线保留。仅摘要级，MEMSA在线日冲突明确，历史队列继续。"
+    },
+    {
+      "checked_on": "2026-12-07",
+      "source": "EDITH current corpus + original INFORMS/Wiley/OUP records + Crossref publisher metadata",
+      "queries": [
+        "Consumer insights from text analysis",
+        "Using Text Analysis in Parallel Mediation",
+        "Collaborating with Generative AI in Consumer Culture"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 3,
+      "unique_returned_hits": 3,
+      "truncated_queries": 0,
+      "edith_new_included_count": 3,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "zhang-2024-text-parallel-mediation",
+        "packard-2023-consumer-text-insights",
+        "epp-2025-genai-consumer-culture"
+      ],
+      "limitations_zh": "三条均纳入，其中主目录1、补充2；累计EDITH收录38。内容为摘要或选段，原74查询/180记录与未完成候选保留。"
     }
   ]
 }

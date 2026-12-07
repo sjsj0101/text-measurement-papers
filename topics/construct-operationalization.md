@@ -588,12 +588,13 @@
 
 **主题：** 构念定义与操作化
 
-## 补充（2 篇）
+## 补充（3 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · arXiv · 预印本 | [When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation](https://arxiv.org/abs/2611.08846)<br>[解读与来源](../topics/construct-operationalization.md#tai-2026-codebook-audit) | 直接将研究定义、书面编码规则和标注验证连接起来，避免只凭整体F1决定更换模型或增加训练，而忽略测量工具本身的歧义。 |
 | 2026 · arXiv · 预印本 | [Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems](https://arxiv.org/abs/2611.19872)<br>[解读与来源](../topics/construct-operationalization.md#tamme-2026-who-writes-codebook) | 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。 |
+| 2023 · Journal of Consumer Psychology · 期刊 | [Consumer insights from text analysis](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-consumer-text-insights) | 适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。 |
 
 
 <a id="tai-2026-codebook-audit"></a>
@@ -644,10 +645,36 @@
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
 
+<a id="packard-2023-consumer-text-insights"></a>
+### Consumer insights from text analysis
+
+**2023 · Journal of Consumer Psychology · 期刊** · 观点／方法评论 · 补充
+
+**作者：** Grant Packard; Sarah G. Moore; Jonah Berger
+
+**研究内容：** 围绕专刊梳理字典、主题模型和语言模型的研究用途，展示文本作为预测变量、结果变量及实验辅助材料的不同角色，并提供构念工具与方法入口。
+
+**为什么读：** 适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。
+
+**适用条件与限制：** 官方类型为Editorial，在现有schema中记perspective；不是独立的新测量模型或效度实验。文中对其他论文的概述不替代逐篇核验，不把工具可用等同任何构念都可有效测量。只读选段、未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-07。未独立复现实验。
+
+**来源：**
+
+- [publication](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)：Wiley确认三位作者、Editorial、2023-09-26在线及33(4):615–620。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。（2026-12-07）
+- [content](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)：读取引言、专刊导读及构念工具介绍选段，未通读全部引用研究。（2026-12-07）
+- [metadata](https://api.crossref.org/works/10.1002/jcpy.1383)：出版社登记核对题名、作者、DOI及卷期。（2026-12-07）
+
+**年份与版本说明：** online_first：2023-09-26；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 ## 跨主题阅读
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · EMNLP System Demonstrations · System Demonstrations | [Prompt2Model: Generating Deployable Models from Natural Language Instructions](https://aclanthology.org/2023.emnlp-demo.38/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#viswanathan-2023-prompt2model) | 可作为把编码规则实现为小模型的系统入口，也便于讨论生成训练集和验证集的职责。 |
 | 2023 · Management Science · 期刊 | [Reciprocal Human-Machine Learning: A Theory and an Instantiation for the Case of Message Classification](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.03518)<br>[解读与来源](../topics/human-ai-workflows.md#teeni-2023-reciprocal-learning) | 将专家概念化、模型分类与反馈修订置于同一流程，可用于理解人工判断如何参与测量工具开发。 |
 | 2022 · TACL · 期刊 | [Investigating Reasons for Disagreement in Natural Language Inference](https://aclanthology.org/2022.tacl-1.78/)<br>[解读与来源](../topics/annotation-and-judgment.md#jiang-2022-nli-disagreement) | 提醒文本测量先诊断不一致来源，再决定修订规则、清洗错误或保留多种判断。 |

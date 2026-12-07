@@ -6,12 +6,13 @@
 
 研究生成变量的误分类、聚合误差及其对估计和不确定性的影响。
 
-## 主目录（6 篇）
+## 主目录（7 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |
+| 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · Science · 期刊 | [Prediction-powered inference](https://doi.org/10.1126/science.adi6000)<br>[解读与来源](../topics/measurement-error-and-inference.md#angelopoulos-2023-prediction-powered-inference) | 为文本变量的验证预算提供推断起点：独立标签既用于检查分类质量，也可用于校正估计。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |
 | 2021 · Information Systems Research · 期刊 | [Correcting Misclassification Bias in Regression Models with Variables Generated via Data Mining](https://pubsonline.informs.org/doi/10.1287/isre.2020.0977)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2021-misclassification-bias) | 直接处理从文本分类标签到回归推断的误差传播，区分预测指标与目标参数精度。 |
@@ -64,6 +65,31 @@
 - [metadata](https://api.crossref.org/works/10.25300/MISQ/2024/18026)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 测量误差与下游推断 · 测量验证与可比性
+
+<a id="zhang-2024-text-parallel-mediation"></a>
+### Using Text Analysis in Parallel Mediation Analysis
+
+**2024 · Marketing Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Judy (Zijing) Zhang; H. Alice Li; Greg M. Allenby
+
+**研究内容：** 在主题模型中联合纳入处理变量与结果，以主题概率表示多个潜在中介，并用词汇先验纳入研究者关心的路径。未设种子的主题允许发现其他解释线索。
+
+**为什么读：** 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。
+
+**适用条件与限制：** 仅读官方摘要，未审计模型识别、测量误差处理或因果中介假设。把文本主题称为中介或拟合处理—结果关系不自动证明因果机制；未确认或运行代码、未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-07。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)：INFORMS确认三位作者、2024-04-02在线及43(5):953–970。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。（2026-12-07）
+- [content](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)：读取摘要。（2026-12-07）
+- [metadata](https://api.crossref.org/works/10.1287/mksc.2023.0045)：出版社登记核对题名、作者、DOI及卷期。（2026-12-07）
+
+**年份与版本说明：** online_first：2024-04-02；卷期年：2024
+
+**主题：** 测量误差与下游推断 · 构念定义与操作化
 
 <a id="angelopoulos-2023-prediction-powered-inference"></a>
 ### Prediction-powered inference

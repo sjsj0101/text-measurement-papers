@@ -57,15 +57,43 @@
 
 **主题：** 人机协作与使用条件 · 文本标注与人工判断 · 构念定义与操作化
 
-## 补充（4 篇）
+## 补充（5 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2025 · Journal of Consumer Research · 期刊 | [Collaborating with Generative AI in Consumer Culture Research](https://academic.oup.com/jcr/article/52/1/32/8132295)<br>[解读与来源](../topics/human-ai-workflows.md#epp-2025-genai-consumer-culture) | 为文本分析中的研究者判断和语境保留提供邻近方法背景；尚不足以作为可重复文本变量或测量效度的验证，列补充。 |
 | 2021 · Proceedings of the ACM on Human-Computer Interaction · 期刊 | [To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making](https://doi.org/10.1145/3449287)<br>[解读与来源](../topics/human-ai-workflows.md#bucinca-2021-cognitive-forcing) | 为文本测量报告和人工复核流程提供辅助设计背景：解释的存在与用户是否核查证据应分别评价。 |
 | 2016 · CHI · 主会 | [How Much Information? Effects of Transparency on Trust in an Algorithmic Interface](https://doi.org/10.1145/2858036.2858402)<br>[解读与来源](../topics/human-ai-workflows.md#kizilcec-2016-transparency-trust) | 为测量验证报告提供辅助阅读：报告应说明有助于判断用途的信息，并独立检验理解与正确使用。 |
 | 2007 · Information Systems Research · 期刊 | [Decision-Centric Active Learning of Binary-Outcome Models](https://pubsonline.informs.org/doi/10.1287/isre.1070.0111)<br>[解读与来源](../topics/human-ai-workflows.md#saar-tsechansky-2007-decision-centric) | 作为补充方法背景，提醒有限标注预算的分配应围绕实际研究或决策目标，而非只追求统一准确率。 |
 | 2007 · Journal of Management Information Systems · 期刊 | [Recommendation Agents for Electronic Commerce: Effects of Explanation Facilities on Trusting Beliefs](https://doi.org/10.2753/MIS0742-1222230410)<br>[解读与来源](../topics/human-ai-workflows.md#wang-2007-explanation-trusting-beliefs) | 作为验证报告设计的辅助背景，提示分别衡量解释带来的信任与研究者实际识别错误的能力。 |
 
+
+<a id="epp-2025-genai-consumer-culture"></a>
+### Collaborating with Generative AI in Consumer Culture Research
+
+**2025 · Journal of Consumer Research · 期刊** · 期刊研究 · 补充
+
+**作者：** Amber M. Epp; Ashlee Humphreys
+
+**研究内容：** 基于研究者访谈讨论GenAI如何参与定性文本资料的分析，强调理论、身体经验、实证与历史语境对人机协作的影响，并提出实践建议。
+
+**为什么读：** 为文本分析中的研究者判断和语境保留提供邻近方法背景；尚不足以作为可重复文本变量或测量效度的验证，列补充。
+
+**适用条件与限制：** 仅读官方摘要与元数据，未审计访谈、具体协作步骤或生成结果。定性解释实践不同于统计有效性或测量等值保证；与LLM统计库保留跨库关联，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-07。未独立复现实验。
+
+**来源：**
+
+- [publication](https://academic.oup.com/jcr/article/52/1/32/8132295)：OUP原始记录确认两位作者、Journal Article、2025-05-15在线及52(1):32–48。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。（2026-12-07）
+- [content](https://academic.oup.com/jcr/article/52/1/32/8132295)：读取摘要。（2026-12-07）
+- [metadata](https://api.crossref.org/works/10.1093/jcr/ucaf014)：出版社登记核对题名、作者、DOI及卷期。（2026-12-07）
+
+**年份与版本说明：** online_first：2025-05-15；卷期年：2025
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml)
+
+**主题：** 人机协作与使用条件
 
 <a id="bucinca-2021-cognitive-forcing"></a>
 ### To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making

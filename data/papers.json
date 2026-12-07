@@ -4828,6 +4828,202 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "zhang-2024-text-parallel-mediation",
+      "title": "Using Text Analysis in Parallel Mediation Analysis",
+      "authors": [
+        "Judy (Zijing) Zhang",
+        "H. Alice Li",
+        "Greg M. Allenby"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Marketing Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "在主题模型中联合纳入处理变量与结果，以主题概率表示多个潜在中介，并用词汇先验纳入研究者关心的路径。未设种子的主题允许发现其他解释线索。",
+      "relevance_zh": "直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。",
+      "limitations_zh": "仅读官方摘要，未审计模型识别、测量误差处理或因果中介假设。把文本主题称为中介或拟合处理—结果关系不自动证明因果机制；未确认或运行代码、未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-07",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045",
+      "doi": "10.1287/mksc.2023.0045",
+      "arxiv_id": null,
+      "publication_dates": {
+        "online_first": "2024-04-02",
+        "issue_year": 2024
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045",
+          "purpose": "publication",
+          "checked_on": "2026-12-07",
+          "note_zh": "INFORMS确认三位作者、2024-04-02在线及43(5):953–970。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045",
+          "purpose": "content",
+          "checked_on": "2026-12-07",
+          "note_zh": "读取摘要。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1287/mksc.2023.0045",
+          "purpose": "metadata",
+          "checked_on": "2026-12-07",
+          "note_zh": "出版社登记核对题名、作者、DOI及卷期。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "packard-2023-consumer-text-insights",
+      "title": "Consumer insights from text analysis",
+      "authors": [
+        "Grant Packard",
+        "Sarah G. Moore",
+        "Jonah Berger"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Journal of Consumer Psychology",
+      "publication_type": "perspective",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "围绕专刊梳理字典、主题模型和语言模型的研究用途，展示文本作为预测变量、结果变量及实验辅助材料的不同角色，并提供构念工具与方法入口。",
+      "relevance_zh": "适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。",
+      "limitations_zh": "官方类型为Editorial，在现有schema中记perspective；不是独立的新测量模型或效度实验。文中对其他论文的概述不替代逐篇核验，不把工具可用等同任何构念都可有效测量。只读选段、未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-07",
+      "official_url": "https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383",
+      "paper_url": "https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383",
+      "doi": "10.1002/jcpy.1383",
+      "arxiv_id": null,
+      "publication_dates": {
+        "online_first": "2023-09-26",
+        "issue_year": 2023
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383",
+          "purpose": "publication",
+          "checked_on": "2026-12-07",
+          "note_zh": "Wiley确认三位作者、Editorial、2023-09-26在线及33(4):615–620。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383",
+          "purpose": "content",
+          "checked_on": "2026-12-07",
+          "note_zh": "读取引言、专刊导读及构念工具介绍选段，未通读全部引用研究。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1002/jcpy.1383",
+          "purpose": "metadata",
+          "checked_on": "2026-12-07",
+          "note_zh": "出版社登记核对题名、作者、DOI及卷期。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "epp-2025-genai-consumer-culture",
+      "title": "Collaborating with Generative AI in Consumer Culture Research",
+      "authors": [
+        "Amber M. Epp",
+        "Ashlee Humphreys"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Consumer Research",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "human-ai-workflows",
+      "topics": [
+        "human-ai-workflows"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "基于研究者访谈讨论GenAI如何参与定性文本资料的分析，强调理论、身体经验、实证与历史语境对人机协作的影响，并提出实践建议。",
+      "relevance_zh": "为文本分析中的研究者判断和语境保留提供邻近方法背景；尚不足以作为可重复文本变量或测量效度的验证，列补充。",
+      "limitations_zh": "仅读官方摘要与元数据，未审计访谈、具体协作步骤或生成结果。定性解释实践不同于统计有效性或测量等值保证；与LLM统计库保留跨库关联，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-07",
+      "official_url": "https://academic.oup.com/jcr/article/52/1/32/8132295",
+      "paper_url": "https://academic.oup.com/jcr/article/52/1/32/8132295",
+      "doi": "10.1093/jcr/ucaf014",
+      "arxiv_id": null,
+      "publication_dates": {
+        "online_first": "2025-05-15",
+        "issue_year": 2025
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://academic.oup.com/jcr/article/52/1/32/8132295",
+          "purpose": "publication",
+          "checked_on": "2026-12-07",
+          "note_zh": "OUP原始记录确认两位作者、Journal Article、2025-05-15在线及52(1):32–48。原始出版记录可读索引与出版社Crossref登记交叉核验；直接HTTP请求403。"
+        },
+        {
+          "url": "https://academic.oup.com/jcr/article/52/1/32/8132295",
+          "purpose": "content",
+          "checked_on": "2026-12-07",
+          "note_zh": "读取摘要。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1093/jcr/ucaf014",
+          "purpose": "metadata",
+          "checked_on": "2026-12-07",
+          "note_zh": "出版社登记核对题名、作者、DOI及卷期。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-5dc6f3e41809",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -5162,7 +5358,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 35,
+    "edith_included_count": 38,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -5303,6 +5499,15 @@
         "yang-2022-sdtm"
       ],
       "scope_zh": "从EDITH三条命中补入构念文本距离、隐喻情感和有监督主题模型；仅读正式摘要，保留在线/卷期差异及MEMSA精确日期冲突，原基线不变。"
+    },
+    {
+      "checked_on": "2026-12-07",
+      "added_ids": [
+        "zhang-2024-text-parallel-mediation",
+        "packard-2023-consumer-text-insights",
+        "epp-2025-genai-consumer-culture"
+      ],
+      "scope_zh": "EDITH三条命中经原始出版来源核验：文本中介方法进主目录，专刊社论和定性GenAI协作文章列补充；区分文章类型、统计方法与实践背景，原基线保持。"
     }
   ]
 }
