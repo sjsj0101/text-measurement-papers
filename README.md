@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**62 篇主目录 · 27 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**64 篇主目录 · 28 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,12 +28,12 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 62 |
-| 补充 | 27 |
+| 主目录 | 64 |
+| 补充 | 28 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 89 |
+| 去重收录总数 | 92 |
 | EDITH基线检索返回的唯一库记录 | 180 |
-| EDITH命中后累计收录的研究 | 38 |
+| EDITH命中后累计收录的研究 | 41 |
 
 ## How to Use
 
@@ -49,10 +49,10 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 24 | 3 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 25 | 3 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 7 | 4 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
-| [测量验证与可比性](topics/validation-and-comparability.md) | 9 | 8 |
+| [测量验证与可比性](topics/validation-and-comparability.md) | 10 | 9 |
 | [测量误差与下游推断](topics/measurement-error-and-inference.md) | 7 | 3 |
 | [人机协作与使用条件](topics/human-ai-workflows.md) | 2 | 5 |
 
@@ -75,6 +75,7 @@ Constructs → Text Variables → Measurement Validation
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
 | 2023 · Journal of Marketing Research · 期刊 | [Metaphor-Enabled Marketplace Sentiment Analysis](https://journals.sagepub.com/doi/10.1177/00222437231191526)<br>[解读与来源](topics/construct-operationalization.md#luri-2023-metaphor-enabled-sentiment) | 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。 |
+| 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
 | 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
@@ -128,6 +129,7 @@ Constructs → Text Variables → Measurement Validation
 | --- | --- | --- |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |
+| 2022 · American Economic Review · 期刊 | [Measuring Geopolitical Risk](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)<br>[解读与来源](topics/validation-and-comparability.md#caldara-2022-geopolitical-risk) | 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。 |
 | 2022 · NAACL · 主会 | [Time Waits for No One! Analysis and Challenges of Temporal Misalignment](https://aclanthology.org/2022.naacl-main.435/)<br>[解读与来源](topics/validation-and-comparability.md#luu-2022-temporal-misalignment) | 支持文本测量按时间外推单独验证，并把模型更新与跨期可比性问题纳入设计。 |
 | 2021 · EMNLP Findings · Findings | [Temporal Adaptation of BERT and Performance on Downstream Document Classification: Insights from Social Media](https://aclanthology.org/2021.findings-emnlp.206/)<br>[解读与来源](topics/validation-and-comparability.md#rottger-2021-temporal-adaptation) | 为纵向文本测量提供直接提醒：识别语言变化与维持分类可比性不是同一问题，应使用时间划分的任务验证。 |
 | 2020 · ACL · 主会 | [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](https://aclanthology.org/2020.acl-main.442/)<br>[解读与来源](topics/validation-and-comparability.md#ribeiro-2020-checklist) | 把文本测量验证从单一准确率扩展到预先定义的能力、应保持不变的改写与应改变判断的情形。 |

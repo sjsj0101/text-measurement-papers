@@ -6,12 +6,13 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（9 篇）
+## 主目录（10 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](../topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](../topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |
+| 2022 · American Economic Review · 期刊 | [Measuring Geopolitical Risk](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)<br>[解读与来源](../topics/validation-and-comparability.md#caldara-2022-geopolitical-risk) | 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。 |
 | 2022 · NAACL · 主会 | [Time Waits for No One! Analysis and Challenges of Temporal Misalignment](https://aclanthology.org/2022.naacl-main.435/)<br>[解读与来源](../topics/validation-and-comparability.md#luu-2022-temporal-misalignment) | 支持文本测量按时间外推单独验证，并把模型更新与跨期可比性问题纳入设计。 |
 | 2021 · EMNLP Findings · Findings | [Temporal Adaptation of BERT and Performance on Downstream Document Classification: Insights from Social Media](https://aclanthology.org/2021.findings-emnlp.206/)<br>[解读与来源](../topics/validation-and-comparability.md#rottger-2021-temporal-adaptation) | 为纵向文本测量提供直接提醒：识别语言变化与维持分类可比性不是同一问题，应使用时间划分的任务验证。 |
 | 2020 · ACL · 主会 | [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](https://aclanthology.org/2020.acl-main.442/)<br>[解读与来源](../topics/validation-and-comparability.md#ribeiro-2020-checklist) | 把文本测量验证从单一准确率扩展到预先定义的能力、应保持不变的改写与应改变判断的情形。 |
@@ -65,6 +66,32 @@
 **年份与版本说明：** 首次在线：2023-07-12
 
 **主题：** 测量验证与可比性
+
+<a id="caldara-2022-geopolitical-risk"></a>
+### Measuring Geopolitical Risk
+
+**2022 · American Economic Review · 期刊** · 期刊研究 · 主目录
+
+**作者：** Dario Caldara; Matteo Iacoviello
+
+**研究内容：** 从构念定义出发设计新闻检索规则，以相关报道占比形成地缘政治风险指标，并区分威胁与已发生事件。作者结合人工核查、叙事指标和历史事件比较来检验测量。
+
+**为什么读：** 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。
+
+**适用条件与限制：** 新闻指标反映媒体报道及其地理视角，不能直接等同客观事件概率或全球共同感知。仅读正式排印稿引言、定义与验证选段，未复核全部下游因果分析或运行复现包。
+
+**本轮证据：** 部分正文；核验日期 2026-12-08。未独立复现实验。
+
+**来源：**
+
+- [publication](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)：AEA确认两位作者、AER 112(4):1194–1225与DOI。AEA全文入口要求登录；另读作者公开的正式排印稿。（2026-12-08）
+- [content](https://www.matteoiacoviello.com/gpr_files/GPR_PAPER.pdf)：作者主页公开的32页AER排印稿，题名页与正式书目一致；阅读引言、定义及第II节验证选段，未通读全部论文。（2026-12-08）
+- [content](https://www.matteoiacoviello.com/gpr.htm)：作者维护的指标页说明文本占比、类别和复现资料入口；网页数据更新日期不作为论文发表日期。（2026-12-08）
+- [metadata](https://api.crossref.org/works/10.1257/aer.20191823)：出版社登记交叉核对作者、DOI、卷期和页码。（2026-12-08）
+
+**年份与版本说明：** 卷期年：2022；日期说明：AEA确认2022年4月卷期；未确定更早正式在线日，不填具体在线日期。
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
 
 <a id="luu-2022-temporal-misalignment"></a>
 ### Time Waits for No One! Analysis and Challenges of Temporal Misalignment
@@ -218,7 +245,7 @@
 
 **主题：** 测量验证与可比性 · 构念定义与操作化
 
-## 补充（8 篇）
+## 补充（9 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -230,6 +257,7 @@
 | 2026 · arXiv · 预印本 | [The Measurement Revolution? Credible Measurement and Inference in the Age of AI](https://arxiv.org/abs/2608.23524)<br>[解读与来源](../topics/validation-and-comparability.md#dell-2026-measurement-revolution) | 直接连接文本等非结构化材料的变量构造、构念判断、验证设计与下游推断，可作为阅读具体标注和误差校正方法之前的研究地图。 |
 | 2026 · Finance and Economics Discussion Series · 预印本 | [Validating Large Language Model Annotations](https://www.federalreserve.gov/econres/feds/files/2026020pap.pdf)<br>[解读与来源](../topics/validation-and-comparability.md#hansen-2026-validating-llm-annotations) | 提供一种探索性的无外部基准验证思路，可与独立人工基准及测量误差校正方法对照阅读。 |
 | 2026 · arXiv · 预印本 | [When the Text Is Silent: Memory Shortcuts and the Validity of LLM Annotation under Evidence Insufficiency](https://arxiv.org/abs/2611.02273)<br>[解读与来源](../topics/validation-and-comparability.md#wang-2026-text-silent-memory-shortcuts) | 直接检验文本变量的证据来源，说明标签在现实中正确不等于对给定文本的有效测量；验证集应同时测试证据冲突和证据缺失，而非仅核对外部事实。 |
+| 2022 · Journal of Consumer Psychology · 期刊 | [Scale use and abuse: Towards best practices in the deployment of scales](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320)<br>[解读与来源](../topics/validation-and-comparability.md#haws-2022-scale-use-abuse) | 作为文本构念测量的心理测量背景，提醒研究者把既有构念转成新工具时重新检验有效性；不是直接验证文本或LLM测量的方法。 |
 
 
 <a id="pita-2026-correct-codes"></a>
@@ -419,6 +447,31 @@
 
 **主题：** 测量验证与可比性 · 文本标注与人工判断 · 构念定义与操作化
 
+<a id="haws-2022-scale-use-abuse"></a>
+### Scale use and abuse: Towards best practices in the deployment of scales
+
+**2022 · Journal of Consumer Psychology · 期刊** · 观点／方法评论 · 补充
+
+**作者：** Kelly L. Haws; Kevin L. Sample; John Hulland
+
+**研究内容：** 讨论既有量表在措辞、长度和维度被调整后的使用问题，并提出适配、重新验证和报告建议。
+
+**为什么读：** 作为文本构念测量的心理测量背景，提醒研究者把既有构念转成新工具时重新检验有效性；不是直接验证文本或LLM测量的方法。
+
+**适用条件与限制：** 官方类型为Methods Dialogue，映射为方法评论。仅读摘要与出版记录，未审查全部建议及其经验依据；量表指南不证明文本变量与原量表等值。配套评论仅作为关联讨论来源，不另计论文。
+
+**本轮证据：** 摘要；核验日期 2026-12-08。未独立复现实验。
+
+**来源：**
+
+- [publication](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320)：Wiley确认三位作者、Methods Dialogue、首次在线日和33(1):226–243；直接HTTP403，使用原始页面可读记录。Crossref本轮请求429，未将其当作成功核验来源。（2026-12-08）
+- [content](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320)：读取摘要，范围为既有量表的使用、调整、验证及报告。（2026-12-08）
+- [content](https://myscp.onlinelibrary.wiley.com/doi/abs/10.1002/jcpy.1319)：另读配套评论摘要：跨语境使用、理论解释与量表验证的不同观点；不同DOI，作为关联讨论，不合并成同一论文。（2026-12-08）
+
+**年份与版本说明：** 首次在线：2022-07-16；卷期年：2023；日期说明：Wiley首次在线为2022-07-16（接收稿）；出版历史列最终版2022-09-15，卷期为2023。按首次在线年归档，不以卷期年覆盖。
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
+
 ## 跨主题阅读
 
 | 年份 / 来源 | 论文 | 阅读价值 |
@@ -437,6 +490,7 @@
 | 2024 · ACL Findings · Findings | [Don’t Augment, Rewrite? Assessing Abusive Language Detection with Synthetic Data](https://aclanthology.org/2024.findings-acl.669/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#casula-2024-rewrite-abusive-language) | 展示保留任务含义同时改变文本表面的数据改造策略，可用于讨论共享困难下的分类器训练和外部验证。 |
 | 2024 · ACL · 主会 | [VariErr NLI: Separating Annotation Error from Human Label Variation](https://aclanthology.org/2024.acl-long.123/)<br>[解读与来源](../topics/annotation-and-judgment.md#weber-genzel-2024-varierr) | 提供把低一致性拆成标注错误与有效观点差异的可操作程序，适用于构建更可靠的测量参照。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
+| 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](../topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
 | 2023 · EMNLP · 主会 | [TrueTeacher: Learning Factual Consistency Evaluation with Large Language Models](https://aclanthology.org/2023.emnlp-main.127/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#gekhman-2023-trueteacher) | 提供将昂贵的语言判断蒸馏为专用测量模型的实例，强调训练错误类型应接近实际待测文本。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |

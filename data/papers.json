@@ -5024,6 +5024,205 @@
           "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
         }
       ]
+    },
+    {
+      "id": "caldara-2022-geopolitical-risk",
+      "title": "Measuring Geopolitical Risk",
+      "authors": [
+        "Dario Caldara",
+        "Matteo Iacoviello"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "American Economic Review",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics"
+      ],
+      "summary_zh": "从构念定义出发设计新闻检索规则，以相关报道占比形成地缘政治风险指标，并区分威胁与已发生事件。作者结合人工核查、叙事指标和历史事件比较来检验测量。",
+      "relevance_zh": "提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。",
+      "limitations_zh": "新闻指标反映媒体报道及其地理视角，不能直接等同客观事件概率或全球共同感知。仅读正式排印稿引言、定义与验证选段，未复核全部下游因果分析或运行复现包。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-08",
+      "official_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20191823",
+      "paper_url": "https://www.aeaweb.org/articles?id=10.1257/aer.20191823",
+      "doi": "10.1257/aer.20191823",
+      "arxiv_id": null,
+      "publication_dates": {
+        "issue_year": 2022,
+        "date_note_zh": "AEA确认2022年4月卷期；未确定更早正式在线日，不填具体在线日期。"
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20191823",
+          "purpose": "publication",
+          "checked_on": "2026-12-08",
+          "note_zh": "AEA确认两位作者、AER 112(4):1194–1225与DOI。AEA全文入口要求登录；另读作者公开的正式排印稿。"
+        },
+        {
+          "url": "https://www.matteoiacoviello.com/gpr_files/GPR_PAPER.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-08",
+          "note_zh": "作者主页公开的32页AER排印稿，题名页与正式书目一致；阅读引言、定义及第II节验证选段，未通读全部论文。"
+        },
+        {
+          "url": "https://www.matteoiacoviello.com/gpr.htm",
+          "purpose": "content",
+          "checked_on": "2026-12-08",
+          "note_zh": "作者维护的指标页说明文本占比、类别和复现资料入口；网页数据更新日期不作为论文发表日期。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1257/aer.20191823",
+          "purpose": "metadata",
+          "checked_on": "2026-12-08",
+          "note_zh": "出版社登记交叉核对作者、DOI、卷期和页码。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "arts-2023-technology-space",
+      "title": "Position and Differentiation of Firms in Technology Space",
+      "authors": [
+        "Sam Arts",
+        "Bruno Cassiman",
+        "Jianan Hou"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "social-science",
+        "economics"
+      ],
+      "summary_zh": "以专利语义内容表征企业年度技术组合，用企业间余弦相似度构造技术位置和差异化指标，并与传统专利类别表征及企业后续表现比较。",
+      "relevance_zh": "直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。",
+      "limitations_zh": "仅读正式摘要与引言选段，未审计完整文本处理、样本选择或全部稳健性。作者明确关联估计不是因果效应；相对技术距离不自动等于普适创新质量，未运行代码。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-08",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282",
+      "doi": "10.1287/mnsc.2023.00282",
+      "arxiv_id": null,
+      "publication_dates": {
+        "first_online_date": "2023-09-21",
+        "issue_year": 2023
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282",
+          "purpose": "publication",
+          "checked_on": "2026-12-08",
+          "note_zh": "INFORMS原始页面可读记录确认三位作者、2023-09-21在线及69(12):7253–7265；直接HTTP访问403。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282",
+          "purpose": "content",
+          "checked_on": "2026-12-08",
+          "note_zh": "读取摘要和引言的企业年度语义向量、余弦相似度、对照表征与非因果限制说明。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1287/mnsc.2023.00282",
+          "purpose": "metadata",
+          "checked_on": "2026-12-08",
+          "note_zh": "出版社登记核对作者、DOI及2023年12月卷期；精确在线日依据INFORMS页面。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "haws-2022-scale-use-abuse",
+      "title": "Scale use and abuse: Towards best practices in the deployment of scales",
+      "authors": [
+        "Kelly L. Haws",
+        "Kevin L. Sample",
+        "John Hulland"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Journal of Consumer Psychology",
+      "publication_type": "perspective",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "讨论既有量表在措辞、长度和维度被调整后的使用问题，并提出适配、重新验证和报告建议。",
+      "relevance_zh": "作为文本构念测量的心理测量背景，提醒研究者把既有构念转成新工具时重新检验有效性；不是直接验证文本或LLM测量的方法。",
+      "limitations_zh": "官方类型为Methods Dialogue，映射为方法评论。仅读摘要与出版记录，未审查全部建议及其经验依据；量表指南不证明文本变量与原量表等值。配套评论仅作为关联讨论来源，不另计论文。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-08",
+      "official_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320",
+      "paper_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320",
+      "doi": "10.1002/jcpy.1320",
+      "arxiv_id": null,
+      "publication_dates": {
+        "first_online_date": "2022-07-16",
+        "issue_year": 2023,
+        "date_note_zh": "Wiley首次在线为2022-07-16（接收稿）；出版历史列最终版2022-09-15，卷期为2023。按首次在线年归档，不以卷期年覆盖。"
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320",
+          "purpose": "publication",
+          "checked_on": "2026-12-08",
+          "note_zh": "Wiley确认三位作者、Methods Dialogue、首次在线日和33(1):226–243；直接HTTP403，使用原始页面可读记录。Crossref本轮请求429，未将其当作成功核验来源。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320",
+          "purpose": "content",
+          "checked_on": "2026-12-08",
+          "note_zh": "读取摘要，范围为既有量表的使用、调整、验证及报告。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/abs/10.1002/jcpy.1319",
+          "purpose": "content",
+          "checked_on": "2026-12-08",
+          "note_zh": "另读配套评论摘要：跨语境使用、理论解释与量表验证的不同观点；不同DOI，作为关联讨论，不合并成同一论文。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -5358,7 +5557,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 38,
+    "edith_included_count": 41,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -5508,6 +5707,15 @@
         "epp-2025-genai-consumer-culture"
       ],
       "scope_zh": "EDITH三条命中经原始出版来源核验：文本中介方法进主目录，专刊社论和定性GenAI协作文章列补充；区分文章类型、统计方法与实践背景，原基线保持。"
+    },
+    {
+      "checked_on": "2026-12-08",
+      "added_ids": [
+        "caldara-2022-geopolitical-risk",
+        "arts-2023-technology-space",
+        "haws-2022-scale-use-abuse"
+      ],
+      "scope_zh": "EDITH命中后核验两篇直接文本测量方法，纳入主目录；量表部署方法评论作为补充。完成12月4日余下六条候选的本轮取舍，另有新命中的方法评论待原始来源核验；原基线保持。"
     }
   ]
 }
