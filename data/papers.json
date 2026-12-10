@@ -5223,6 +5223,73 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "furukawa-2026-downstream-rating-validation",
+      "title": "LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation",
+      "authors": [
+        "Yui Furukawa",
+        "Kyosuke Bunji",
+        "Kensuke Okada"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "AACL-IJCNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "annotation-and-judgment",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "cs",
+        "social-science",
+        "statistics"
+      ],
+      "summary_zh": "把LLM给题项的社会赞许性评分输入强迫选择问卷构建流程，再比较人类作答后的潜在特质估计。作者发现评分对应较强，但题项配对并不完全一致，说明需要逐层验证最终测量结果。",
+      "relevance_zh": "将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。",
+      "limitations_zh": "已读官方论文引言、方法及结论/限制选段。范围限于英语HEXACO题项、特定模型与构建规则；相关性不等于严格等值，尚未验证外部行为预测、跨群体等值或长期稳定性。人类完成最终问卷，LLM只提供题项评分；未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-10",
+      "official_url": "https://aclanthology.org/2026.aacl-long.179/",
+      "paper_url": "https://aclanthology.org/2026.aacl-long.179/",
+      "doi": "10.18653/2026.aacl-long.179",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026,
+        "date_note_zh": "正式论文集标注2026年11月；未把会议日期猜作精确在线发表日。"
+      },
+      "code_url": "https://osf.io/gmdf4/overview",
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.179/",
+          "purpose": "publication",
+          "checked_on": "2026-12-10",
+          "note_zh": "官方ACL Anthology确认AACL-IJCNLP2026长文主会、三位作者、DOI和3991–4020页。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.aacl-long.179.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-10",
+          "note_zh": "读取引言、方法和结论/限制选段，区分评分一致性与严格测量等值；文中列数据/代码链接，未下载执行。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers",
+          "note_zh": "同一研究在LLM统计库作为名单外会议补充，本库按直接测量验证贡献收入主目录。",
+          "id": "w-b2bed12e307e"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -5716,6 +5783,13 @@
         "haws-2022-scale-use-abuse"
       ],
       "scope_zh": "EDITH命中后核验两篇直接文本测量方法，纳入主目录；量表部署方法评论作为补充。完成12月4日余下六条候选的本轮取舍，另有新命中的方法评论待原始来源核验；原基线保持。"
+    },
+    {
+      "checked_on": "2026-12-10",
+      "added_ids": [
+        "furukawa-2026-downstream-rating-validation"
+      ],
+      "scope_zh": "补入LLM题项评分到人类问卷结果的三阶段验证；正式AACL-IJCNLP长文主会。原基线与阅读路线保持。"
     }
   ]
 }

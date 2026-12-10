@@ -6,10 +6,11 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（10 篇）
+## 主目录（11 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](../topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](../topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |
 | 2022 · American Economic Review · 期刊 | [Measuring Geopolitical Risk](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)<br>[解读与来源](../topics/validation-and-comparability.md#caldara-2022-geopolitical-risk) | 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。 |
@@ -21,6 +22,32 @@
 | 2001 · MIS Quarterly · 期刊 | [Validation in Information Systems Research: A State-of-the-Art Assessment](https://aisel.aisnet.org/misq/vol25/iss1/1/)<br>[解读与来源](../topics/validation-and-comparability.md#boudreau-2001-validation-is) | 提供评估测量论证是否完整的基础框架，可用于审查文本变量是否只有预测成绩而缺乏构念证据。 |
 | 2000 · Organizational Research Methods · 期刊 | [A Review and Synthesis of the Measurement Invariance Literature: Suggestions, Practices, and Recommendations for Organizational Research](https://journals.sagepub.com/doi/10.1177/109442810031002)<br>[解读与来源](../topics/validation-and-comparability.md#vandenberg-2000-measurement-invariance) | 为比较不同群体、时期或语言中的文本分数提供测量可比性基础，避免把测量机制差异误解为构念差异。 |
 
+
+<a id="furukawa-2026-downstream-rating-validation"></a>
+### LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation
+
+**2026 · AACL-IJCNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Yui Furukawa; Kyosuke Bunji; Kensuke Okada
+
+**研究内容：** 把LLM给题项的社会赞许性评分输入强迫选择问卷构建流程，再比较人类作答后的潜在特质估计。作者发现评分对应较强，但题项配对并不完全一致，说明需要逐层验证最终测量结果。
+
+**为什么读：** 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。
+
+**适用条件与限制：** 已读官方论文引言、方法及结论/限制选段。范围限于英语HEXACO题项、特定模型与构建规则；相关性不等于严格等值，尚未验证外部行为预测、跨群体等值或长期稳定性。人类完成最终问卷，LLM只提供题项评分；未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-10。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.aacl-long.179/)：官方ACL Anthology确认AACL-IJCNLP2026长文主会、三位作者、DOI和3991–4020页。（2026-12-10）
+- [content](https://aclanthology.org/2026.aacl-long.179.pdf)：读取引言、方法和结论/限制选段，区分评分一致性与严格测量等值；文中列数据/代码链接，未下载执行。（2026-12-10）
+
+**年份与版本说明：** 会议年：2026；日期说明：正式论文集标注2026年11月；未把会议日期猜作精确在线发表日。
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
+
+**主题：** 测量验证与可比性 · 文本标注与人工判断 · 构念定义与操作化
 
 <a id="yang-2023-stable-lda"></a>
 ### Extracting Actionable Insights from Text Data: A Stable Topic Model Approach

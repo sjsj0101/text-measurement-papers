@@ -1792,6 +1792,27 @@
         "haws-2022-scale-use-abuse"
       ],
       "limitations_zh": "10条记录中新增主目录2、补充1，5条未满足本目录直接测量范围，1条配套评论作为关联来源、1条待核验。累计EDITH收录41；原74查询/180记录基线和其他历史缺口保持。"
+    },
+    {
+      "checked_on": "2026-12-10",
+      "source": "EDITH current corpus + official ACL Anthology long-paper proceedings and selected PDF text",
+      "queries": [
+        "measurement science",
+        "psychological ratings",
+        "Beyond statistical significance"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 2,
+      "unique_returned_hits": 2,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 1,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "furukawa-2026-downstream-rating-validation"
+      ],
+      "limitations_zh": "EDITH两项通用统计报告材料本轮不独立收录：主文范围外、配套评论仅作背景来源。新增来自官方网络文献；原74查询/180记录与累计EDITH收录41保持。未审查全篇附录或复现。"
     }
   ]
 }
