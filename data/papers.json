@@ -5290,6 +5290,142 @@
           "id": "w-b2bed12e307e"
         }
       ]
+    },
+    {
+      "id": "michler-2026-mining-meaning",
+      "title": "Mining Meaning: Measurement Error in AI-Assisted Literature Reviews",
+      "authors": [
+        "Jeffrey D. Michler",
+        "Kieran Douglas",
+        "Anna Josephson"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "track": "preprint",
+      "publication_status": "preprint",
+      "collection": "supplement",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "validation-and-comparability",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "economics",
+        "social-science",
+        "statistics"
+      ],
+      "summary_zh": "把LLM辅助文献综述视为测量过程，在降雨工具变量文献中比较零样本、检索增强与监督微调生成的分类和关系抽取数据。作者发现粗粒度概括较稳定，但更细的变量与关系判断依赖测量系统，常用分类分数不足以支持下游推断。",
+      "relevance_zh": "直接检验文本抽取误差是否改变研究结论，说明测量验证需要对应最终变量与推断的粒度。",
+      "limitations_zh": "本轮核验arXiv v2并读取语料构建、模型实现、讨论和结论选段，未核验正式录用。结果来自特定经济学文献与标注设计；多个系统相互一致仍可能共同出错，不能据此认定测量有效或证明所有LLM任务均如此。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-13",
+      "official_url": "https://arxiv.org/abs/2609.27686",
+      "paper_url": "https://arxiv.org/abs/2609.27686",
+      "doi": null,
+      "arxiv_id": "2609.27686",
+      "publication_dates": {
+        "arxiv_original": "2026-09-23",
+        "arxiv_updated": "2026-12-02"
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2609.27686",
+          "purpose": "publication",
+          "checked_on": "2026-12-13",
+          "note_zh": "arXiv确认首发日期、三位作者及2026-12-02的v2；仅证明预印本身份。"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.27686v2",
+          "purpose": "content",
+          "checked_on": "2026-12-13",
+          "note_zh": "读取第3、4、7、8节选段；区分任务指标、系统间一致与下游有效性。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-6e55bab55811",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers",
+          "note_zh": "同一预印本在两个仓库均列补充，单库各计一篇。"
+        }
+      ]
+    },
+    {
+      "id": "chua-2026-hidden-consensus",
+      "title": "Hidden Consensus: Preference-Validity Compression in Human Feedback",
+      "authors": [
+        "Dorcas Chua",
+        "Karen Lee",
+        "Jiayue Tan",
+        "Zhen Xue Gue",
+        "Norzalena Binti Abdul Hamid",
+        "Azima Binti Azmi",
+        "Keat-Mei Yeong",
+        "Aizat Izyani",
+        "Hafsah Noor Azam",
+        "Chee Guo Khoo",
+        "Han Ying Lim",
+        "Chee Seng Chan"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "IJCNLP-AACL",
+      "publication_type": "conference-paper",
+      "track": "findings",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "cs",
+        "social-science",
+        "hci"
+      ],
+      "summary_zh": "以马来西亚多元情境中的回复可接受性标注为例，诊断把多种可接受解释压缩为单一赢家时丢失的判断信息。论文将这一聚合问题视为测量效度问题，主张评价信号应保留不同解释框架下的有效响应。",
+      "relevance_zh": "为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。",
+      "limitations_zh": "小规模诊断样本，不代表马来西亚人口偏好；每题仅三人评价，题目分配与模型生成候选均有限制。立场编码不是无争议真值；未测试新的端到端对齐算法，也未证明下游模型改善。仅读正文选段，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-13",
+      "official_url": "https://aclanthology.org/2026.findings-aacl.48/",
+      "paper_url": "https://aclanthology.org/2026.findings-aacl.48/",
+      "doi": "10.18653/2026.findings-aacl.48",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026,
+        "date_note_zh": "正式论文集标注2026年11月，未猜填精确在线发表日。"
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-aacl.48/",
+          "purpose": "publication",
+          "checked_on": "2026-12-13",
+          "note_zh": "ACL Anthology确认Findings、2026年、DOI及937–968页；网页作者名和顺序与PDF存在差异，作者字段按官方论文PDF首页署名记录。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-aacl.48.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-13",
+          "note_zh": "核对PDF首页作者顺序，读取摘要、讨论、结论和Limitations选段；遵循Anthology以PDF为权威的元数据说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -5790,6 +5926,14 @@
         "furukawa-2026-downstream-rating-validation"
       ],
       "scope_zh": "补入LLM题项评分到人类问卷结果的三阶段验证；正式AACL-IJCNLP长文主会。原基线与阅读路线保持。"
+    },
+    {
+      "checked_on": "2026-12-13",
+      "added_ids": [
+        "michler-2026-mining-meaning",
+        "chua-2026-hidden-consensus"
+      ],
+      "scope_zh": "新增文献抽取测量误差预印本补充1篇、正式Findings的人类反馈聚合测量诊断主目录1篇；基线、阅读路线与原候选映射保持。"
     }
   ]
 }

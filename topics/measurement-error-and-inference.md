@@ -181,12 +181,13 @@
 
 **主题：** 测量误差与下游推断 · 测量验证与可比性
 
-## 补充（3 篇）
+## 补充（4 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · SSRN · 预印本 | [Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538)<br>[解读与来源](../topics/measurement-error-and-inference.md#nagel-2026-completions-not-convictions) | 为生成变量的测量有效性与下游推断提供边界案例：回答看似合理，不等于保留目标群体的分布或变量关系。研究重点是生成预期的代理有效性，距从既有文本提取研究构念仍有一步，因此作为邻近测量方法列入补充，并与测量验证主题交叉阅读。 |
 | 2026 · arXiv · 预印本 | [Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text](https://arxiv.org/abs/2611.13215)<br>[解读与来源](../topics/measurement-error-and-inference.md#koomullil-2026-counting-disagreement) | 直接连接文本标签误差、总体加权估计和人工验证样本的选择，说明标注准确率、金额误差与区间有效性不是同一评价目标。 |
+| 2026 · arXiv · 预印本 | [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](https://arxiv.org/abs/2609.27686)<br>[解读与来源](../topics/measurement-error-and-inference.md#michler-2026-mining-meaning) | 直接检验文本抽取误差是否改变研究结论，说明测量验证需要对应最终变量与推断的粒度。 |
 | 2018 · The Annals of Applied Statistics · 期刊 | [Statistical paradises and paradoxes in big data (I): Law of large populations, big data paradox, and the 2016 US presidential election](https://doi.org/10.1214/18-AOAS1161SF)<br>[解读与来源](../topics/measurement-error-and-inference.md#meng-2018-big-data-paradox) | 作为辅助统计背景，帮助区分增加可编码文本数量与改善目标总体覆盖；低标注成本本身不是代表性证据。 |
 
 
@@ -241,6 +242,32 @@
 **年份与版本说明：** first_preprint：2026-11-09
 
 **主题：** 测量误差与下游推断 · 文本标注与人工判断 · 人机协作与使用条件
+
+<a id="michler-2026-mining-meaning"></a>
+### Mining Meaning: Measurement Error in AI-Assisted Literature Reviews
+
+**2026 · arXiv · 预印本** · 预印本／工作论文 · 补充
+
+**作者：** Jeffrey D. Michler; Kieran Douglas; Anna Josephson
+
+**研究内容：** 把LLM辅助文献综述视为测量过程，在降雨工具变量文献中比较零样本、检索增强与监督微调生成的分类和关系抽取数据。作者发现粗粒度概括较稳定，但更细的变量与关系判断依赖测量系统，常用分类分数不足以支持下游推断。
+
+**为什么读：** 直接检验文本抽取误差是否改变研究结论，说明测量验证需要对应最终变量与推断的粒度。
+
+**适用条件与限制：** 本轮核验arXiv v2并读取语料构建、模型实现、讨论和结论选段，未核验正式录用。结果来自特定经济学文献与标注设计；多个系统相互一致仍可能共同出错，不能据此认定测量有效或证明所有LLM任务均如此。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-13。未独立复现实验。
+
+**来源：**
+
+- [publication](https://arxiv.org/abs/2609.27686)：arXiv确认首发日期、三位作者及2026-12-02的v2；仅证明预印本身份。（2026-12-13）
+- [content](https://arxiv.org/html/2609.27686v2)：读取第3、4、7、8节选段；区分任务指标、系统间一致与下游有效性。（2026-12-13）
+
+**年份与版本说明：** arxiv_original：2026-09-23；arxiv_updated：2026-12-02
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
+
+**主题：** 测量误差与下游推断 · 测量验证与可比性 · 文本标注与人工判断
 
 <a id="meng-2018-big-data-paradox"></a>
 ### Statistical paradises and paradoxes in big data (I): Law of large populations, big data paradox, and the 2016 US presidential election

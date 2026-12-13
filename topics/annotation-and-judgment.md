@@ -6,10 +6,11 @@
 
 比较教师标签、独立人工判断及分歧来源，区分复制教师和测量目标构念。
 
-## 主目录（7 篇）
+## 主目录（8 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2025 · MIS Quarterly · 期刊 | [Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning](https://aisel.aisnet.org/misq/vol49/iss3/12/)<br>[解读与来源](../topics/annotation-and-judgment.md#liu-2025-fastsr) | 为高专业知识、少量标签场景的文本变量提取提供专家参与和多任务设计案例。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](../topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
 | 2025 · Journal of Marketing · 期刊 | [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](https://journals.sagepub.com/doi/10.1177/00222429251349882)<br>[解读与来源](../topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。 |
@@ -18,6 +19,30 @@
 | 2022 · EMNLP · 主会 | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://aclanthology.org/2022.emnlp-main.731/)<br>[解读与来源](../topics/annotation-and-judgment.md#plank-2022-human-label-variation) | 为主观文本测量为何保留分歧、如何选择标签聚合与评价目标提供概念框架。 |
 | 1991 · Journal of Consumer Research · 期刊 | [Content-Analysis Research: An Examination of Applications with Directives for Improving Research Reliability and Objectivity](https://academic.oup.com/jcr/article/18/2/243/1786851)<br>[解读与来源](../topics/annotation-and-judgment.md#kolbe-1991-content-analysis) | 为人工标注基准和编码流程的质量控制提供基础，提醒自动化测量也不能忽略参照标签的形成过程。 |
 
+
+<a id="chua-2026-hidden-consensus"></a>
+### Hidden Consensus: Preference-Validity Compression in Human Feedback
+
+**2026 · IJCNLP-AACL · Findings** · 会议论文 · 主目录
+
+**作者：** Dorcas Chua; Karen Lee; Jiayue Tan; Zhen Xue Gue; Norzalena Binti Abdul Hamid; Azima Binti Azmi; Keat-Mei Yeong; Aizat Izyani; Hafsah Noor Azam; Chee Guo Khoo; Han Ying Lim; Chee Seng Chan
+
+**研究内容：** 以马来西亚多元情境中的回复可接受性标注为例，诊断把多种可接受解释压缩为单一赢家时丢失的判断信息。论文将这一聚合问题视为测量效度问题，主张评价信号应保留不同解释框架下的有效响应。
+
+**为什么读：** 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。
+
+**适用条件与限制：** 小规模诊断样本，不代表马来西亚人口偏好；每题仅三人评价，题目分配与模型生成候选均有限制。立场编码不是无争议真值；未测试新的端到端对齐算法，也未证明下游模型改善。仅读正文选段，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-13。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.findings-aacl.48/)：ACL Anthology确认Findings、2026年、DOI及937–968页；网页作者名和顺序与PDF存在差异，作者字段按官方论文PDF首页署名记录。（2026-12-13）
+- [content](https://aclanthology.org/2026.findings-aacl.48.pdf)：核对PDF首页作者顺序，读取摘要、讨论、结论和Limitations选段；遵循Anthology以PDF为权威的元数据说明。（2026-12-13）
+
+**年份与版本说明：** 会议年：2026；日期说明：正式论文集标注2026年11月，未猜填精确在线发表日。
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性 · 构念定义与操作化
 
 <a id="liu-2025-fastsr"></a>
 ### Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning
@@ -295,6 +320,7 @@
 | 2020 · ACL · 主会 | [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](https://aclanthology.org/2020.acl-main.442/)<br>[解读与来源](../topics/validation-and-comparability.md#ribeiro-2020-checklist) | 把文本测量验证从单一准确率扩展到预先定义的能力、应保持不变的改写与应改变判断的情形。 |
 | 2013 · Political Analysis · 期刊 | [Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts](https://www.cambridge.org/core/journals/political-analysis/article/text-as-data-the-promise-and-pitfalls-of-automatic-content-analysis-methods-for-political-texts/F7AAC8B2909441603FEB25C156448F20)<br>[解读与来源](../topics/validation-and-comparability.md#grimmer-2013-text-as-data) | 为整条文本测量链提供方法论起点：统计拟合良好不能单独确定变量的理论含义。 |
 | 2026 · arXiv · 预印本 | [Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text](https://arxiv.org/abs/2611.13215)<br>[解读与来源](../topics/measurement-error-and-inference.md#koomullil-2026-counting-disagreement) | 直接连接文本标签误差、总体加权估计和人工验证样本的选择，说明标注准确率、金额误差与区间有效性不是同一评价目标。 |
+| 2026 · arXiv · 预印本 | [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](https://arxiv.org/abs/2609.27686)<br>[解读与来源](../topics/measurement-error-and-inference.md#michler-2026-mining-meaning) | 直接检验文本抽取误差是否改变研究结论，说明测量验证需要对应最终变量与推断的粒度。 |
 | 2026 · arXiv · 预印本 | [Reproducibility is not construct validity: LLM measurement of institutionally situated communication](https://arxiv.org/abs/2609.19866)<br>[解读与来源](../topics/validation-and-comparability.md#batzdorfer-2026-reproducibility-construct-validity) | 直接提醒文本变量研究：重复运行得到相同分数，不能替代对目标构念及跨来源对应关系的验证；需先明确要测量态度还是公开表达。 |
 | 2026 · arXiv · 预印本 | [Same Sentence, Different Construct: Identity-Swapped Rationales Reveal Measurement Non-Invariance in LLM Hate Speech Classifiers](https://arxiv.org/abs/2611.02491)<br>[解读与来源](../topics/validation-and-comparability.md#wang-2026-same-sentence-different-construct) | 把整体标签一致性与跨群体测量不变性分开，提供针对文本分类变量的身份控制审计思路，而非只看平均分类分数。 |
 | 2026 · MultiPsyche · Workshop | [The Label-Translation Fallacy: A Four-Layer Validity Protocol for Multilingual Mental Health NLP](https://aclanthology.org/2026.multipsyche-1.5/)<br>[解读与来源](../topics/validation-and-comparability.md#zaghouani-2026-label-translation-fallacy) | 将跨语言文本分类的预测分数与构念等价、量表适配和标注证据分开，直接服务文本变量的跨情境验证。 |

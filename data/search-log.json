@@ -1813,6 +1813,28 @@
         "furukawa-2026-downstream-rating-validation"
       ],
       "limitations_zh": "EDITH两项通用统计报告材料本轮不独立收录：主文范围外、配套评论仅作背景来源。新增来自官方网络文献；原74查询/180记录与累计EDITH收录41保持。未审查全篇附录或复现。"
+    },
+    {
+      "checked_on": "2026-12-13",
+      "source": "EDITH current corpus + official arXiv v2 and ACL Anthology proceedings/PDF",
+      "queries": [
+        "Mining Meaning",
+        "Hidden Consensus",
+        "measurement validity"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 0,
+      "unique_returned_hits": 0,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 1,
+      "web_new_supplement_count": 1,
+      "added_ids": [
+        "michler-2026-mining-meaning",
+        "chua-2026-hidden-consensus"
+      ],
+      "limitations_zh": "EDITH成功零命中，新增来自原始网络来源。仅定向接续候选，原基线、累计EDITH收录41及其他待核验队列保持；预印本不当作正式录用。"
     }
   ]
 }
