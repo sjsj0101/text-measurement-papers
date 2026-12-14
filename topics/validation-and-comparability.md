@@ -272,10 +272,11 @@
 
 **主题：** 测量验证与可比性 · 构念定义与操作化
 
-## 补充（9 篇）
+## 补充（10 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · arXiv · 预印本 | [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](https://arxiv.org/abs/2612.09959)<br>[解读与来源](../topics/validation-and-comparability.md#leger-2026-survey-response-audit) | 提供生成研究变量的效度审计参照；研究对象是模拟调查回答而非从既有文本提取构念，因此作为邻近测量方法列补充。 |
 | 2026 · arXiv · 预印本 | [Correct codes for the wrong reasons? validating LLMs as measurement instruments for theoretical constructs](https://arxiv.org/abs/2606.28574)<br>[解读与来源](../topics/validation-and-comparability.md#pita-2026-correct-codes) | 直接讨论编码一致性与构念效度的区别，为定义、证据提取及人工修订如何进入文本测量流程提供概念方法。 |
 | 2026 · arXiv · 预印本 | [Reproducibility is not construct validity: LLM measurement of institutionally situated communication](https://arxiv.org/abs/2609.19866)<br>[解读与来源](../topics/validation-and-comparability.md#batzdorfer-2026-reproducibility-construct-validity) | 直接提醒文本变量研究：重复运行得到相同分数，不能替代对目标构念及跨来源对应关系的验证；需先明确要测量态度还是公开表达。 |
 | 2026 · arXiv · 预印本 | [Same Sentence, Different Construct: Identity-Swapped Rationales Reveal Measurement Non-Invariance in LLM Hate Speech Classifiers](https://arxiv.org/abs/2611.02491)<br>[解读与来源](../topics/validation-and-comparability.md#wang-2026-same-sentence-different-construct) | 把整体标签一致性与跨群体测量不变性分开，提供针对文本分类变量的身份控制审计思路，而非只看平均分类分数。 |
@@ -286,6 +287,32 @@
 | 2026 · arXiv · 预印本 | [When the Text Is Silent: Memory Shortcuts and the Validity of LLM Annotation under Evidence Insufficiency](https://arxiv.org/abs/2611.02273)<br>[解读与来源](../topics/validation-and-comparability.md#wang-2026-text-silent-memory-shortcuts) | 直接检验文本变量的证据来源，说明标签在现实中正确不等于对给定文本的有效测量；验证集应同时测试证据冲突和证据缺失，而非仅核对外部事实。 |
 | 2022 · Journal of Consumer Psychology · 期刊 | [Scale use and abuse: Towards best practices in the deployment of scales](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1320)<br>[解读与来源](../topics/validation-and-comparability.md#haws-2022-scale-use-abuse) | 作为文本构念测量的心理测量背景，提醒研究者把既有构念转成新工具时重新检验有效性；不是直接验证文本或LLM测量的方法。 |
 
+
+<a id="leger-2026-survey-response-audit"></a>
+### Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration
+
+**2026 · arXiv · 预印本** · 预印本／工作论文 · 补充
+
+**作者：** Paul Leger; Agustín Olivares; Daniel San Martín; Dayana Jaque-Silva
+
+**研究内容：** 用真实调查的受访者资料生成缺失回答，并从不回应编码、个体资料错配、传统插补基线和重复生成多样性四方面审计。作者发现总体分布更接近并不等于回答与正确个体相连，提示需要分别验证边际分布、关联和不确定性。
+
+**为什么读：** 提供生成研究变量的效度审计参照；研究对象是模拟调查回答而非从既有文本提取构念，因此作为邻近测量方法列补充。
+
+**适用条件与限制：** 探索性预印本：部分模型、题项和条件在开发中自适应选择，GSS保留测试集尚未打开，传统插补比较为事后加入。单一提供商、模型别名与不同设置限制归因；记录级资料和软件链接未随盲审版本公开，无法仅凭公开文件完整重现。仅读方法、讨论及数据可用性选段，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-14。未独立复现实验。
+
+**来源：**
+
+- [publication](https://arxiv.org/abs/2612.09959)：arXiv确认四位作者、2026-12-06首发与v1；投稿声明不作为正式接收证据。（2026-12-14）
+- [content](https://arxiv.org/html/2612.09959v1)：读取方法、讨论/局限及数据可用性，保留探索性选择与材料未公开的边界。（2026-12-14）
+
+**年份与版本说明：** arxiv_original：2026-12-06
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
+
+**主题：** 测量验证与可比性 · 测量误差与下游推断 · 合成数据与小模型适配
 
 <a id="pita-2026-correct-codes"></a>
 ### Correct codes for the wrong reasons? validating LLMs as measurement instruments for theoretical constructs

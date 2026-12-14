@@ -1835,6 +1835,27 @@
         "chua-2026-hidden-consensus"
       ],
       "limitations_zh": "EDITH成功零命中，新增来自原始网络来源。仅定向接续候选，原基线、累计EDITH收录41及其他待核验队列保持；预印本不当作正式录用。"
+    },
+    {
+      "checked_on": "2026-12-14",
+      "source": "EDITH current corpus + official arXiv abstract and selected full text",
+      "queries": [
+        "measurement invariance",
+        "construct validation",
+        "LLM annotation"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 0,
+      "unique_returned_hits": 0,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 1,
+      "added_ids": [
+        "leger-2026-survey-response-audit"
+      ],
+      "limitations_zh": "EDITH成功零命中，新增来自网络；仅定向接续候选，原基线与累计EDITH收录41保持。"
     }
   ]
 }

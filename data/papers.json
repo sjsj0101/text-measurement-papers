@@ -5426,6 +5426,73 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "leger-2026-survey-response-audit",
+      "title": "Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration",
+      "authors": [
+        "Paul Leger",
+        "Agustín Olivares",
+        "Daniel San Martín",
+        "Dayana Jaque-Silva"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "track": "preprint",
+      "publication_status": "preprint",
+      "collection": "supplement",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "measurement-error-and-inference",
+        "synthetic-data-and-adaptation"
+      ],
+      "discipline": [
+        "statistics",
+        "social-science",
+        "cs"
+      ],
+      "summary_zh": "用真实调查的受访者资料生成缺失回答，并从不回应编码、个体资料错配、传统插补基线和重复生成多样性四方面审计。作者发现总体分布更接近并不等于回答与正确个体相连，提示需要分别验证边际分布、关联和不确定性。",
+      "relevance_zh": "提供生成研究变量的效度审计参照；研究对象是模拟调查回答而非从既有文本提取构念，因此作为邻近测量方法列补充。",
+      "limitations_zh": "探索性预印本：部分模型、题项和条件在开发中自适应选择，GSS保留测试集尚未打开，传统插补比较为事后加入。单一提供商、模型别名与不同设置限制归因；记录级资料和软件链接未随盲审版本公开，无法仅凭公开文件完整重现。仅读方法、讨论及数据可用性选段，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-14",
+      "official_url": "https://arxiv.org/abs/2612.09959",
+      "paper_url": "https://arxiv.org/abs/2612.09959",
+      "doi": null,
+      "arxiv_id": "2612.09959",
+      "publication_dates": {
+        "arxiv_original": "2026-12-06"
+      },
+      "code_url": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.09959",
+          "purpose": "publication",
+          "checked_on": "2026-12-14",
+          "note_zh": "arXiv确认四位作者、2026-12-06首发与v1；投稿声明不作为正式接收证据。"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.09959v1",
+          "purpose": "content",
+          "checked_on": "2026-12-14",
+          "note_zh": "读取方法、讨论/局限及数据可用性，保留探索性选择与材料未公开的边界。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-f23a45000c4d",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers",
+          "note_zh": "同一预印本在LLM统计库按合成调查有效性收录，两个仓库均列补充。"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -5934,6 +6001,13 @@
         "chua-2026-hidden-consensus"
       ],
       "scope_zh": "新增文献抽取测量误差预印本补充1篇、正式Findings的人类反馈聚合测量诊断主目录1篇；基线、阅读路线与原候选映射保持。"
+    },
+    {
+      "checked_on": "2026-12-14",
+      "added_ids": [
+        "leger-2026-survey-response-audit"
+      ],
+      "scope_zh": "新增生成调查回答有效性审计补充1篇；边际分布一致不等于个体关联有效，保留原基线。"
     }
   ]
 }
