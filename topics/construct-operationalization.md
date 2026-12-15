@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（25 篇）
+## 主目录（26 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -18,6 +18,7 @@
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
+| 2024 · Marketing Science · 期刊 | [Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149)<br>[解读与来源](../topics/construct-operationalization.md#chakraborty-2024-persuasion-skills) | 展示如何把理论中的互动、适应和说服能力操作化为可分析变量，适合比较文本特征与多模态测量。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](../topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
 | 2023 · Journal of Marketing Research · 期刊 | [Metaphor-Enabled Marketplace Sentiment Analysis](https://journals.sagepub.com/doi/10.1177/00222437231191526)<br>[解读与来源](../topics/construct-operationalization.md#luri-2023-metaphor-enabled-sentiment) | 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。 |
@@ -222,6 +223,32 @@
 **年份与版本说明：** online_first：2024-10-16；卷期年：2025
 
 **主题：** 构念定义与操作化 · 测量误差与下游推断
+
+<a id="chakraborty-2024-persuasion-skills"></a>
+### Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews
+
+**2024 · Marketing Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Ishita Chakraborty; Khai Chiong; Howard Dover; K. Sudhir
+
+**研究内容：** 从双向访谈中构建与说服能力有关的语言和非语言特征，再与专家量规评分关联，比较自动评价和人机联合评价。
+
+**为什么读：** 展示如何把理论中的互动、适应和说服能力操作化为可分析变量，适合比较文本特征与多模态测量。
+
+**适用条件与限制：** 仅核读正式摘要；专家评分本身是代理测量，不能把预测效果当作构念效度或真实工作表现。具体提示词、误差分析和迁移条件未核验，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-15。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149)：官方页面确认四位作者、2024-09-19在线与2025卷期44(1):30–53；按首次在线年归档。（2026-12-15）
+- [content](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149)：核读正式摘要；网页首次读取成功，后续直连403，未取得全文或附录。（2026-12-15）
+
+**年份与版本说明：** published_online：2024-09-19；卷期年：2025
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
+
+**主题：** 构念定义与操作化 · 测量验证与可比性 · 人机协作与使用条件
 
 <a id="albert-2023-jangle-jingle"></a>
 ### Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action

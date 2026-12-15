@@ -5493,6 +5493,72 @@
           "note_zh": "同一预印本在LLM统计库按合成调查有效性收录，两个仓库均列补充。"
         }
       ]
+    },
+    {
+      "id": "chakraborty-2024-persuasion-skills",
+      "title": "Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews",
+      "authors": [
+        "Ishita Chakraborty",
+        "Khai Chiong",
+        "Howard Dover",
+        "K. Sudhir"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Marketing Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability",
+        "human-ai-workflows"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "从双向访谈中构建与说服能力有关的语言和非语言特征，再与专家量规评分关联，比较自动评价和人机联合评价。",
+      "relevance_zh": "展示如何把理论中的互动、适应和说服能力操作化为可分析变量，适合比较文本特征与多模态测量。",
+      "limitations_zh": "仅核读正式摘要；专家评分本身是代理测量，不能把预测效果当作构念效度或真实工作表现。具体提示词、误差分析和迁移条件未核验，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-15",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149",
+      "doi": "10.1287/mksc.2023.0149",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2024-09-19",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149",
+          "purpose": "publication",
+          "checked_on": "2026-12-15",
+          "note_zh": "官方页面确认四位作者、2024-09-19在线与2025卷期44(1):30–53；按首次在线年归档。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149",
+          "purpose": "content",
+          "checked_on": "2026-12-15",
+          "note_zh": "核读正式摘要；网页首次读取成功，后续直连403，未取得全文或附录。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-6b71a87a9afc",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers",
+          "note_zh": "同一研究在LLM统计库按营销测量应用收录；本库关注构念操作化和评价参照。"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -5827,7 +5893,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 41,
+    "edith_included_count": 42,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6008,6 +6074,13 @@
         "leger-2026-survey-response-audit"
       ],
       "scope_zh": "新增生成调查回答有效性审计补充1篇；边际分布一致不等于个体关联有效，保留原基线。"
+    },
+    {
+      "checked_on": "2026-12-15",
+      "added_ids": [
+        "chakraborty-2024-persuasion-skills"
+      ],
+      "scope_zh": "EDITH候选经官方来源核验后新增说服力测量主目录1篇；首次在线2024、卷期2025，保留原检索基线。"
     }
   ]
 }

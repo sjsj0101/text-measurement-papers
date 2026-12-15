@@ -1856,6 +1856,27 @@
         "leger-2026-survey-response-audit"
       ],
       "limitations_zh": "EDITH成功零命中，新增来自网络；仅定向接续候选，原基线与累计EDITH收录41保持。"
+    },
+    {
+      "checked_on": "2026-12-15",
+      "source": "EDITH current corpus + official Marketing Science abstract and metadata",
+      "queries": [
+        "Can AI and AI-Hybrids Detect Persuasion Skills",
+        "construct measurement",
+        "text validity"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 2,
+      "unique_returned_hits": 2,
+      "truncated_queries": 0,
+      "edith_new_included_count": 1,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "chakraborty-2024-persuasion-skills"
+      ],
+      "limitations_zh": "本轮2条命中：说服力研究纳入1篇，构念过时研究保留方法范围待核验。累计EDITH收录42；原74查询/180记录基线不变，非全覆盖。"
     }
   ]
 }
