@@ -641,13 +641,14 @@
 
 **主题：** 构念定义与操作化
 
-## 补充（3 篇）
+## 补充（4 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · arXiv · 预印本 | [When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation](https://arxiv.org/abs/2611.08846)<br>[解读与来源](../topics/construct-operationalization.md#tai-2026-codebook-audit) | 直接将研究定义、书面编码规则和标注验证连接起来，避免只凭整体F1决定更换模型或增加训练，而忽略测量工具本身的歧义。 |
 | 2026 · arXiv · 预印本 | [Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems](https://arxiv.org/abs/2611.19872)<br>[解读与来源](../topics/construct-operationalization.md#tamme-2026-who-writes-codebook) | 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [Consumer insights from text analysis](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-consumer-text-insights) | 适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。 |
+| 2022 · MIS Quarterly · 期刊 | [When Constructs Become Obsolete: A Systematic Approach to Evaluating and Updating Constructs for Information Systems Research](https://misq.umn.edu/misq/article/46/2/679/1945/When-Constructs-Become-Obsolete-A-Systematic)<br>[解读与来源](../topics/construct-operationalization.md#compeau-2022-construct-obsolescence) | 为文本编码方案沿用旧构念时的定义审查和版本维护提供背景；研究本身是问卷构念更新，并未直接评价文本变量，因此列入补充。 |
 
 
 <a id="tai-2026-codebook-audit"></a>
@@ -720,6 +721,30 @@
 - [metadata](https://api.crossref.org/works/10.1002/jcpy.1383)：出版社登记核对题名、作者、DOI及卷期。（2026-12-07）
 
 **年份与版本说明：** online_first：2023-09-26；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="compeau-2022-construct-obsolescence"></a>
+### When Constructs Become Obsolete: A Systematic Approach to Evaluating and Updating Constructs for Information Systems Research
+
+**2022 · MIS Quarterly · 期刊** · 期刊研究 · 补充
+
+**作者：** Deborah Compeau; John Correia; Jason Bennett Thatcher
+
+**研究内容：** 讨论技术与使用环境变化时，既有构念是否需要更新，以及怎样兼顾新定义与累积研究。以计算机自我效能向信息技术自我效能的修订为例，组织分析、重新概念化和检验三个步骤。
+
+**为什么读：** 为文本编码方案沿用旧构念时的定义审查和版本维护提供背景；研究本身是问卷构念更新，并未直接评价文本变量，因此列入补充。
+
+**适用条件与限制：** 只核读官方摘要；未检查问卷条目、样本和完整效度分析。不能据此认定任何LLM文本测量已获验证，也不将问卷结果直接外推到文本编码。
+
+**本轮证据：** 摘要；核验日期 2026-12-16。未独立复现实验。
+
+**来源：**
+
+- [publication](https://api.crossref.org/works/10.25300/MISQ/2022/15516)：官方注册元数据确认完整作者、2022-06-01、MIS Quarterly46(2):679–711及规范出版入口。（2026-12-16）
+- [content](https://doi.org/10.25300/MISQ/2022/15516)：读取原始MISQ出版页面的可读索引及摘要，栏目Methods Article；出版商直连403，未取得全文。（2026-12-16）
+
+**年份与版本说明：** published_online：2022-06-01；卷期年：2022
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 

@@ -1877,6 +1877,27 @@
         "chakraborty-2024-persuasion-skills"
       ],
       "limitations_zh": "本轮2条命中：说服力研究纳入1篇，构念过时研究保留方法范围待核验。累计EDITH收录42；原74查询/180记录基线不变，非全覆盖。"
+    },
+    {
+      "checked_on": "2026-12-16",
+      "source": "EDITH current corpus + Crossref official registry and original MISQ indexed abstract",
+      "queries": [
+        "When Constructs Become Obsolete",
+        "construct validation",
+        "measurement invariance"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 1,
+      "unique_returned_hits": 1,
+      "truncated_queries": 0,
+      "edith_new_included_count": 1,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "compeau-2022-construct-obsolescence"
+      ],
+      "limitations_zh": "本轮唯一命中作为问卷构念维护背景纳入补充，不冒充直接文本测量方法。累计EDITH收录43；原74查询/180记录基线保持，未通读或复现。"
     }
   ]
 }

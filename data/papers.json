@@ -5559,6 +5559,63 @@
           "note_zh": "同一研究在LLM统计库按营销测量应用收录；本库关注构念操作化和评价参照。"
         }
       ]
+    },
+    {
+      "id": "compeau-2022-construct-obsolescence",
+      "title": "When Constructs Become Obsolete: A Systematic Approach to Evaluating and Updating Constructs for Information Systems Research",
+      "authors": [
+        "Deborah Compeau",
+        "John Correia",
+        "Jason Bennett Thatcher"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "MIS Quarterly",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "is"
+      ],
+      "summary_zh": "讨论技术与使用环境变化时，既有构念是否需要更新，以及怎样兼顾新定义与累积研究。以计算机自我效能向信息技术自我效能的修订为例，组织分析、重新概念化和检验三个步骤。",
+      "relevance_zh": "为文本编码方案沿用旧构念时的定义审查和版本维护提供背景；研究本身是问卷构念更新，并未直接评价文本变量，因此列入补充。",
+      "limitations_zh": "只核读官方摘要；未检查问卷条目、样本和完整效度分析。不能据此认定任何LLM文本测量已获验证，也不将问卷结果直接外推到文本编码。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-16",
+      "official_url": "https://misq.umn.edu/misq/article/46/2/679/1945/When-Constructs-Become-Obsolete-A-Systematic",
+      "paper_url": "https://misq.umn.edu/misq/article/46/2/679/1945/When-Constructs-Become-Obsolete-A-Systematic",
+      "doi": "10.25300/MISQ/2022/15516",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2022-06-01",
+        "issue_year": 2022
+      },
+      "sources": [
+        {
+          "url": "https://api.crossref.org/works/10.25300/MISQ/2022/15516",
+          "purpose": "publication",
+          "checked_on": "2026-12-16",
+          "note_zh": "官方注册元数据确认完整作者、2022-06-01、MIS Quarterly46(2):679–711及规范出版入口。"
+        },
+        {
+          "url": "https://doi.org/10.25300/MISQ/2022/15516",
+          "purpose": "content",
+          "checked_on": "2026-12-16",
+          "note_zh": "读取原始MISQ出版页面的可读索引及摘要，栏目Methods Article；出版商直连403，未取得全文。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -5893,7 +5950,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 42,
+    "edith_included_count": 43,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6081,6 +6138,13 @@
         "chakraborty-2024-persuasion-skills"
       ],
       "scope_zh": "EDITH候选经官方来源核验后新增说服力测量主目录1篇；首次在线2024、卷期2025，保留原检索基线。"
+    },
+    {
+      "checked_on": "2026-12-16",
+      "added_ids": [
+        "compeau-2022-construct-obsolescence"
+      ],
+      "scope_zh": "EDITH命中构念更新方法，经官方书目和摘要核验列补充1篇；原始快照不变。"
     }
   ]
 }

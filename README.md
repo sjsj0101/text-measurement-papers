@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**67 篇主目录 · 30 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**67 篇主目录 · 31 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -29,11 +29,11 @@ Constructs → Text Variables → Measurement Validation
 | 统计口径 | 数量 |
 | --- | ---: |
 | 主目录 | 67 |
-| 补充 | 30 |
+| 补充 | 31 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 97 |
+| 去重收录总数 | 98 |
 | EDITH基线检索返回的唯一库记录 | 180 |
-| EDITH命中后累计收录的研究 | 42 |
+| EDITH命中后累计收录的研究 | 43 |
 
 ## How to Use
 
@@ -49,7 +49,7 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 26 | 3 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 26 | 4 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 8 | 4 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
 | [测量验证与可比性](topics/validation-and-comparability.md) | 11 | 10 |
