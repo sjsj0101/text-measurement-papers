@@ -1898,6 +1898,27 @@
         "compeau-2022-construct-obsolescence"
       ],
       "limitations_zh": "本轮唯一命中作为问卷构念维护背景纳入补充，不冒充直接文本测量方法。累计EDITH收录43；原74查询/180记录基线保持，未通读或复现。"
+    },
+    {
+      "checked_on": "2026-12-17",
+      "source": "EDITH current corpus + official arXiv2608.08822v1",
+      "queries": [
+        "text as data",
+        "content analysis",
+        "construct measurement"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 7,
+      "unique_returned_hits": 7,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 1,
+      "added_ids": [
+        "doleh-2026-complexity-scenarios"
+      ],
+      "limitations_zh": "EDITH7条记录初筛：1条已收录、4条应用/范围外、2条待方法相关性核验；没有EDITH新增。网络补充1篇预印本，仅读摘要、未复现；累计EDITH收录仍43，原基线与候选映射保留。"
     }
   ]
 }

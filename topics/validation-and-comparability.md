@@ -272,11 +272,12 @@
 
 **主题：** 测量验证与可比性 · 构念定义与操作化
 
-## 补充（10 篇）
+## 补充（11 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · arXiv · 预印本 | [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](https://arxiv.org/abs/2612.09959)<br>[解读与来源](../topics/validation-and-comparability.md#leger-2026-survey-response-audit) | 提供生成研究变量的效度审计参照；研究对象是模拟调查回答而非从既有文本提取构念，因此作为邻近测量方法列补充。 |
+| 2026 · arXiv · 预印本 | [Automated Generation of Complexity-Validated Decision Scenarios Using Large Language Models](https://arxiv.org/abs/2608.08822v1)<br>[解读与来源](../topics/validation-and-comparability.md#doleh-2026-complexity-scenarios) | 关注如何把复杂度定义转成文本场景的可分析等级，以及怎样检查该变量；作为预印本方法案例列入补充。 |
 | 2026 · arXiv · 预印本 | [Correct codes for the wrong reasons? validating LLMs as measurement instruments for theoretical constructs](https://arxiv.org/abs/2606.28574)<br>[解读与来源](../topics/validation-and-comparability.md#pita-2026-correct-codes) | 直接讨论编码一致性与构念效度的区别，为定义、证据提取及人工修订如何进入文本测量流程提供概念方法。 |
 | 2026 · arXiv · 预印本 | [Reproducibility is not construct validity: LLM measurement of institutionally situated communication](https://arxiv.org/abs/2609.19866)<br>[解读与来源](../topics/validation-and-comparability.md#batzdorfer-2026-reproducibility-construct-validity) | 直接提醒文本变量研究：重复运行得到相同分数，不能替代对目标构念及跨来源对应关系的验证；需先明确要测量态度还是公开表达。 |
 | 2026 · arXiv · 预印本 | [Same Sentence, Different Construct: Identity-Swapped Rationales Reveal Measurement Non-Invariance in LLM Hate Speech Classifiers](https://arxiv.org/abs/2611.02491)<br>[解读与来源](../topics/validation-and-comparability.md#wang-2026-same-sentence-different-construct) | 把整体标签一致性与跨群体测量不变性分开，提供针对文本分类变量的身份控制审计思路，而非只看平均分类分数。 |
@@ -313,6 +314,30 @@
 **其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
 
 **主题：** 测量验证与可比性 · 测量误差与下游推断 · 合成数据与小模型适配
+
+<a id="doleh-2026-complexity-scenarios"></a>
+### Automated Generation of Complexity-Validated Decision Scenarios Using Large Language Models
+
+**2026 · arXiv · 预印本** · 预印本／工作论文 · 补充
+
+**作者：** Abdalla Doleh; Toni Somers; Ratna Babu Chinnam
+
+**研究内容：** 将决策场景的文本生成与复杂度评分结合，依据多套任务复杂度理论检查分级、模型间一致性和测量结构，为合成研究材料的构念验证提供案例。
+
+**为什么读：** 关注如何把复杂度定义转成文本场景的可分析等级，以及怎样检查该变量；作为预印本方法案例列入补充。
+
+**适用条件与限制：** 仅核读v1摘要。模型间一致性不能替代独立人类效度参照；作者报告复杂度与文本长度仍高度相关，构念区分有限。不据此宣称复杂度测量已普遍有效，也不外推模型速度比较；未核验正式录用、未通读或复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-17。未独立复现实验。
+
+**来源：**
+
+- [publication](https://arxiv.org/abs/2608.08822v1)：官方arXiv记录确认v1于2026-08-09提交、题名与三位作者顺序；这里只证明预印本身份。（2026-12-17）
+- [content](https://arxiv.org/abs/2608.08822v1)：读取摘要中的测量任务与长度混淆限制；未读正文，未将模型一致性解释为人类构念效度。（2026-12-17）
+
+**年份与版本说明：** arxiv_original：2026-08-09
+
+**主题：** 构念定义与操作化 · 合成数据与小模型适配 · 测量验证与可比性
 
 <a id="pita-2026-correct-codes"></a>
 ### Correct codes for the wrong reasons? validating LLMs as measurement instruments for theoretical constructs

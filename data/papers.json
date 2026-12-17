@@ -5616,6 +5616,63 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "doleh-2026-complexity-scenarios",
+      "title": "Automated Generation of Complexity-Validated Decision Scenarios Using Large Language Models",
+      "authors": [
+        "Abdalla Doleh",
+        "Toni Somers",
+        "Ratna Babu Chinnam"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "arXiv",
+      "publication_type": "preprint",
+      "track": "preprint",
+      "publication_status": "preprint",
+      "collection": "supplement",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "construct-operationalization",
+        "synthetic-data-and-adaptation",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "将决策场景的文本生成与复杂度评分结合，依据多套任务复杂度理论检查分级、模型间一致性和测量结构，为合成研究材料的构念验证提供案例。",
+      "relevance_zh": "关注如何把复杂度定义转成文本场景的可分析等级，以及怎样检查该变量；作为预印本方法案例列入补充。",
+      "limitations_zh": "仅核读v1摘要。模型间一致性不能替代独立人类效度参照；作者报告复杂度与文本长度仍高度相关，构念区分有限。不据此宣称复杂度测量已普遍有效，也不外推模型速度比较；未核验正式录用、未通读或复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-17",
+      "official_url": "https://arxiv.org/abs/2608.08822v1",
+      "paper_url": "https://arxiv.org/abs/2608.08822v1",
+      "doi": null,
+      "arxiv_id": "2608.08822",
+      "publication_dates": {
+        "arxiv_original": "2026-08-09"
+      },
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.08822v1",
+          "purpose": "publication",
+          "checked_on": "2026-12-17",
+          "note_zh": "官方arXiv记录确认v1于2026-08-09提交、题名与三位作者顺序；这里只证明预印本身份。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.08822v1",
+          "purpose": "content",
+          "checked_on": "2026-12-17",
+          "note_zh": "读取摘要中的测量任务与长度混淆限制；未读正文，未将模型一致性解释为人类构念效度。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6145,6 +6202,13 @@
         "compeau-2022-construct-obsolescence"
       ],
       "scope_zh": "EDITH命中构念更新方法，经官方书目和摘要核验列补充1篇；原始快照不变。"
+    },
+    {
+      "checked_on": "2026-12-17",
+      "added_ids": [
+        "doleh-2026-complexity-scenarios"
+      ],
+      "scope_zh": "新增合成文本场景复杂度验证预印本补充1篇，明确模型一致性与构念有效性的区别；基线保持。"
     }
   ]
 }
