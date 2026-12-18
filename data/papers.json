@@ -5673,6 +5673,135 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "ash-2025-legislative-provisions",
+      "title": "More Laws, More Growth? Evidence from US States",
+      "authors": [
+        "Elliott Ash",
+        "Massimo Morelli",
+        "Matia Vannoni"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Political Economy",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "研究者想测量各州制定了多少法律要求。文章解析法句中主语、动词、宾语和否定关系，用规则识别授权和约束等条款，按州和两年期汇总。这样能把表达同一类约束的不同句式归入同一计数单位。",
+      "relevance_zh": "展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。",
+      "limitations_zh": "条款数无法反映约束强度或实际执行。原文引用前期人工标注验证，本次未独立核查标注、附录或经济增长的因果识别。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-18",
+      "official_url": "https://www.journals.uchicago.edu/doi/10.1086/734874",
+      "paper_url": "https://www.journals.uchicago.edu/doi/10.1086/734874",
+      "doi": "10.1086/734874",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-05-08",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://www.journals.uchicago.edu/doi/10.1086/734874",
+          "purpose": "publication",
+          "checked_on": "2026-12-18",
+          "note_zh": "期刊页索引确认 2025 年 5 月 8 日在线发表，133 卷 7 期，2139–2179 页。直连受限。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1086/734874",
+          "purpose": "publication",
+          "checked_on": "2026-12-18",
+          "note_zh": "Crossref 核对出版社登记的 DOI、作者顺序和卷期页码。"
+        },
+        {
+          "url": "https://iris.unibocconi.it/retrieve/e9fb81be-3c96-4885-9881-2ccf4d9e1bb7/ash-et-al-2025-more-laws-more-growth-evidence-from-us-states.pdf#page=10",
+          "purpose": "content",
+          "checked_on": "2026-12-18",
+          "note_zh": "通过博科尼大学存档的可读索引核读排印稿第 2148 页选段，覆盖句法规则、州级计数与替代口径。未取得完整文件。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "ershov-2025-undisclosed-sponsorship",
+      "title": "Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter",
+      "authors": [
+        "Daniel Ershov",
+        "Yanting He",
+        "Stephan Seiler"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Marketing Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing",
+        "social-science"
+      ],
+      "summary_zh": "推文没有披露赞助时，研究者看不到真实的商业关系。作者用已披露赞助的帖子和筛选出的普通帖子构造训练样本，用文字特征识别潜在赞助，并考察误分类会怎样改变未披露比例的估计。",
+      "relevance_zh": "将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。",
+      "limitations_zh": "已披露与隐性赞助的语言可能不同，筛出的普通帖子也可能缺乏代表性。预测标签无法证明具体交易，换平台后需重新验证。方法依据作者稿选段，未逐项比对正式版或复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-18",
+      "official_url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838",
+      "paper_url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838",
+      "doi": "10.1287/mksc.2024.0838",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-03-24",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838",
+          "purpose": "publication",
+          "checked_on": "2026-12-18",
+          "note_zh": "出版商摘要页索引确认 2025 年 3 月 24 日在线发表，44 卷 3 期，505–515 页。直连受限。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1287/mksc.2024.0838",
+          "purpose": "publication",
+          "checked_on": "2026-12-18",
+          "note_zh": "Crossref 核对出版社登记的 DOI、作者顺序和卷期页码。"
+        },
+        {
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10207237/1/Ershov%2C_influencers_final.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-18",
+          "note_zh": "核读 UCL 存档的 2025 年 2 月 20 日作者稿第 6–10 页选段，含训练样本构造和误分类调整。发表身份据期刊页和登记信息。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6007,7 +6136,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 43,
+    "edith_included_count": 45,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6209,6 +6338,14 @@
         "doleh-2026-complexity-scenarios"
       ],
       "scope_zh": "新增合成文本场景复杂度验证预印本补充1篇，明确模型一致性与构念有效性的区别；基线保持。"
+    },
+    {
+      "checked_on": "2026-12-18",
+      "added_ids": [
+        "ash-2025-legislative-provisions",
+        "ershov-2025-undisclosed-sponsorship"
+      ],
+      "scope_zh": "新增法律条款计数与隐性赞助识别两篇主目录研究。分别说明句法编码和代理标签误差，基础快照保持。"
     }
   ]
 }

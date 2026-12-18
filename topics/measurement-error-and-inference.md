@@ -6,12 +6,13 @@
 
 研究生成变量的误分类、聚合误差及其对估计和不确定性的影响。
 
-## 主目录（7 篇）
+## 主目录（8 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |
+| 2025 · Marketing Science · 期刊 | [Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838)<br>[解读与来源](../topics/measurement-error-and-inference.md#ershov-2025-undisclosed-sponsorship) | 将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。 |
 | 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · Science · 期刊 | [Prediction-powered inference](https://doi.org/10.1126/science.adi6000)<br>[解读与来源](../topics/measurement-error-and-inference.md#angelopoulos-2023-prediction-powered-inference) | 为文本变量的验证预算提供推断起点：独立标签既用于检查分类质量，也可用于校正估计。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |
@@ -65,6 +66,31 @@
 - [metadata](https://api.crossref.org/works/10.25300/MISQ/2024/18026)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 测量误差与下游推断 · 测量验证与可比性
+
+<a id="ershov-2025-undisclosed-sponsorship"></a>
+### Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter
+
+**2025 · Marketing Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Daniel Ershov; Yanting He; Stephan Seiler
+
+**研究内容：** 推文没有披露赞助时，研究者看不到真实的商业关系。作者用已披露赞助的帖子和筛选出的普通帖子构造训练样本，用文字特征识别潜在赞助，并考察误分类会怎样改变未披露比例的估计。
+
+**为什么读：** 将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。
+
+**适用条件与限制：** 已披露与隐性赞助的语言可能不同，筛出的普通帖子也可能缺乏代表性。预测标签无法证明具体交易，换平台后需重新验证。方法依据作者稿选段，未逐项比对正式版或复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-18。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838)：出版商摘要页索引确认 2025 年 3 月 24 日在线发表，44 卷 3 期，505–515 页。直连受限。（2026-12-18）
+- [publication](https://api.crossref.org/works/10.1287/mksc.2024.0838)：Crossref 核对出版社登记的 DOI、作者顺序和卷期页码。（2026-12-18）
+- [content](https://discovery.ucl.ac.uk/id/eprint/10207237/1/Ershov%2C_influencers_final.pdf)：核读 UCL 存档的 2025 年 2 月 20 日作者稿第 6–10 页选段，含训练样本构造和误分类调整。发表身份据期刊页和登记信息。（2026-12-18）
+
+**年份与版本说明：** published_online：2025-03-24；卷期年：2025
+
+**主题：** 测量误差与下游推断 · 文本标注与人工判断 · 测量验证与可比性
 
 <a id="zhang-2024-text-parallel-mediation"></a>
 ### Using Text Analysis in Parallel Mediation Analysis

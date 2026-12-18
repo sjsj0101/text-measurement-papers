@@ -1919,6 +1919,29 @@
         "doleh-2026-complexity-scenarios"
       ],
       "limitations_zh": "EDITH7条记录初筛：1条已收录、4条应用/范围外、2条待方法相关性核验；没有EDITH新增。网络补充1篇预印本，仅读摘要、未复现；累计EDITH收录仍43，原基线与候选映射保留。"
+    },
+    {
+      "checked_on": "2026-12-18",
+      "source": "EDITH, Journal of Political Economy, Marketing Science, Crossref and institutional archives",
+      "queries": [
+        "More Laws More Growth",
+        "Social Media Sponsorship",
+        "textual measurement",
+        "text classification"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 6,
+      "unique_returned_hits": 6,
+      "truncated_queries": 0,
+      "edith_new_included_count": 2,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "ash-2025-legislative-provisions",
+        "ershov-2025-undisclosed-sponsorship"
+      ],
+      "limitations_zh": "六篇中两篇经网络交叉核对纳入主目录，两篇应用未收，两篇待查。期刊直连受限，依据出版商页面索引、登记及机构排印稿或作者稿选段，未复现。"
     }
   ]
 }

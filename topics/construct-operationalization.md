@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（26 篇）
+## 主目录（27 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
+| 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
@@ -151,6 +152,31 @@
 - [metadata](https://api.crossref.org/works/10.1287/mnsc.2023.03253)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="ash-2025-legislative-provisions"></a>
+### More Laws, More Growth? Evidence from US States
+
+**2025 · Journal of Political Economy · 期刊** · 期刊研究 · 主目录
+
+**作者：** Elliott Ash; Massimo Morelli; Matia Vannoni
+
+**研究内容：** 研究者想测量各州制定了多少法律要求。文章解析法句中主语、动词、宾语和否定关系，用规则识别授权和约束等条款，按州和两年期汇总。这样能把表达同一类约束的不同句式归入同一计数单位。
+
+**为什么读：** 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。
+
+**适用条件与限制：** 条款数无法反映约束强度或实际执行。原文引用前期人工标注验证，本次未独立核查标注、附录或经济增长的因果识别。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-18。未独立复现实验。
+
+**来源：**
+
+- [publication](https://www.journals.uchicago.edu/doi/10.1086/734874)：期刊页索引确认 2025 年 5 月 8 日在线发表，133 卷 7 期，2139–2179 页。直连受限。（2026-12-18）
+- [publication](https://api.crossref.org/works/10.1086/734874)：Crossref 核对出版社登记的 DOI、作者顺序和卷期页码。（2026-12-18）
+- [content](https://iris.unibocconi.it/retrieve/e9fb81be-3c96-4885-9881-2ccf4d9e1bb7/ash-et-al-2025-more-laws-more-growth-evidence-from-us-states.pdf#page=10)：通过博科尼大学存档的可读索引核读排印稿第 2148 页选段，覆盖句法规则、州级计数与替代口径。未取得完整文件。（2026-12-18）
+
+**年份与版本说明：** published_online：2025-05-08；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="hotz-behofsits-2025-nade"></a>
 ### Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text
