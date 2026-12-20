@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（29 篇）
+## 主目录（31 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
+| 2025 · Journal of Financial Economics · 期刊 | [Measuring regulatory complexity](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)<br>[解读与来源](../topics/construct-operationalization.md#colliard-2025-regulatory-complexity) | 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。 |
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
@@ -30,6 +31,7 @@
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
 | 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](../topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
 | 2022 · Information Systems Research · 期刊 | [sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-sdtm) | 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。 |
+| 2022 · Management Science · 期刊 | [“Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)<br>[解读与来源](../topics/construct-operationalization.md#barth-2022-nonanswers) | 把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。 |
 | 2020 · Marketing Science · 期刊 | [Improving Text Analysis Using Sentence Conjunctions and Punctuation](https://pubsonline.informs.org/doi/10.1287/mksc.2019.1214)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2020-sentence-conjunctions) | 说明文本表示和预处理会改变可得到的测量信息，并为消费者评价主题测量提供结构化方法。 |
 | 2019 · MIS Quarterly · 期刊 | [Operationalizing Regulatory Focus in the Digital Age: Evidence from an E-Commerce Context](https://aisel.aisnet.org/misq/vol43/iss3/5/)<br>[解读与来源](../topics/construct-operationalization.md#wu-2019-regulatory-focus) | 提供理论构念、文本指标、独立问卷验证与下游分析相衔接的实证案例。 |
 | 2019 · Journal of Consumer Psychology · 期刊 | [The Importance of Construct Validity in Consumer Research](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1145)<br>[解读与来源](../topics/construct-operationalization.md#mochon-2019-construct-validity) | 为文本变量命名和解释提供概念警示：标签与理论术语相同，不代表测量对象一致。 |
@@ -154,6 +156,30 @@
 - [metadata](https://api.crossref.org/works/10.1287/mnsc.2023.03253)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="colliard-2025-regulatory-complexity"></a>
+### Measuring regulatory complexity
+
+**2025 · Journal of Financial Economics · 期刊** · 期刊研究 · 主目录
+
+**作者：** Jean-Edouard Colliard; Co-Pierre Georg
+
+**研究内容：** 把法规看成一组根据输入决定监管行动的指令，区分运算、变量和参数，考察规则数量与适用对象如何影响复杂度。作者结合实验和银行合规调查，报告部分指标在文本长度之外仍有解释力。
+
+**为什么读：** 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。
+
+**适用条件与限制：** 规则拆分依赖解释和编码选择。所考察的监管制度与受访者有限，跨法域使用前还需检验。只读摘要和引言选段。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-20。未独立复现实验。
+
+**来源：**
+
+- [publication](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)：ScienceDirect 核对两位作者、题名、DOI、第 174 卷和文章号 104186。（2026-12-20）
+- [content](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)：出版商摘要与引言预览说明规则编码、实验与合规成本调查。未核读全部指标公式及附录。（2026-12-20）
+
+**年份与版本说明：** 卷期年：2025；日期说明：按 2025 年 12 月卷期确认年份，未核定首次在线日。
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="ash-2025-legislative-provisions"></a>
 ### More Laws, More Growth? Evidence from US States
@@ -516,6 +542,30 @@
 
 **主题：** 构念定义与操作化 · 测量误差与下游推断
 
+<a id="barth-2022-nonanswers"></a>
+### “Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers
+
+**2022 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Andreas Barth; Sasan Mansouri; Fabian Wöbbeking
+
+**研究内容：** 在业绩电话会的提问与回答上训练监督学习模型，筛出提示答非所问或回避作答的连续三词组合。作者再用电话会附近的股票收益和隐含波动率考察该指标的经济关联。
+
+**为什么读：** 把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。
+
+**适用条件与限制：** 相同短语在不同提问下含义可能改变。市场反应无法直接证明回答者有意隐瞒，跨场景使用仍需重新标注和验证。只读期刊摘要。未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-20。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)：INFORMS 核对三位作者和首次在线日期。2023 年第 69 卷第 10 期，第 6333–6348 页。（2026-12-20）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)：期刊摘要说明监督学习、三词组合词表与经济关联检验，未核读附录或训练样本。（2026-12-20）
+
+**年份与版本说明：** published_online：2022-11-16；卷期年：2023
+
+**主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
 <a id="buschken-2020-sentence-conjunctions"></a>
 ### Improving Text Analysis Using Sentence Conjunctions and Punctuation
 
@@ -830,6 +880,7 @@
 | --- | --- | --- |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
+| 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](../topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
 | 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · EMNLP System Demonstrations · System Demonstrations | [Prompt2Model: Generating Deployable Models from Natural Language Instructions](https://aclanthology.org/2023.emnlp-demo.38/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#viswanathan-2023-prompt2model) | 可作为把编码规则实现为小模型的系统入口，也便于讨论生成训练集和验证集的职责。 |

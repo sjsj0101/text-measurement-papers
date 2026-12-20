@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**73 篇主目录 · 32 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**76 篇主目录 · 32 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,12 +28,12 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 73 |
+| 主目录 | 76 |
 | 补充 | 32 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 105 |
+| 去重收录总数 | 108 |
 | EDITH基线检索返回的唯一库记录 | 180 |
-| EDITH命中后累计收录的研究 | 49 |
+| EDITH命中后累计收录的研究 | 52 |
 
 ## How to Use
 
@@ -49,10 +49,10 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 29 | 4 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 31 | 4 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 8 | 4 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
-| [测量验证与可比性](topics/validation-and-comparability.md) | 13 | 11 |
+| [测量验证与可比性](topics/validation-and-comparability.md) | 14 | 11 |
 | [测量误差与下游推断](topics/measurement-error-and-inference.md) | 8 | 4 |
 | [人机协作与使用条件](topics/human-ai-workflows.md) | 2 | 5 |
 
@@ -69,6 +69,7 @@ Constructs → Text Variables → Measurement Validation
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
+| 2025 · Journal of Financial Economics · 期刊 | [Measuring regulatory complexity](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)<br>[解读与来源](topics/construct-operationalization.md#colliard-2025-regulatory-complexity) | 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。 |
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
@@ -84,6 +85,7 @@ Constructs → Text Variables → Measurement Validation
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
 | 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
 | 2022 · Information Systems Research · 期刊 | [sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)<br>[解读与来源](topics/construct-operationalization.md#yang-2022-sdtm) | 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。 |
+| 2022 · Management Science · 期刊 | [“Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)<br>[解读与来源](topics/construct-operationalization.md#barth-2022-nonanswers) | 把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。 |
 | 2020 · Marketing Science · 期刊 | [Improving Text Analysis Using Sentence Conjunctions and Punctuation](https://pubsonline.informs.org/doi/10.1287/mksc.2019.1214)<br>[解读与来源](topics/construct-operationalization.md#buschken-2020-sentence-conjunctions) | 说明文本表示和预处理会改变可得到的测量信息，并为消费者评价主题测量提供结构化方法。 |
 | 2019 · MIS Quarterly · 期刊 | [Operationalizing Regulatory Focus in the Digital Age: Evidence from an E-Commerce Context](https://aisel.aisnet.org/misq/vol43/iss3/5/)<br>[解读与来源](topics/construct-operationalization.md#wu-2019-regulatory-focus) | 提供理论构念、文本指标、独立问卷验证与下游分析相衔接的实证案例。 |
 | 2019 · Journal of Consumer Psychology · 期刊 | [The Importance of Construct Validity in Consumer Research](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1145)<br>[解读与来源](topics/construct-operationalization.md#mochon-2019-construct-validity) | 为文本变量命名和解释提供概念警示：标签与理论术语相同，不代表测量对象一致。 |
@@ -133,6 +135,7 @@ Constructs → Text Variables → Measurement Validation
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
+| 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |

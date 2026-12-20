@@ -6032,6 +6032,189 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "colliard-2025-regulatory-complexity",
+      "title": "Measuring regulatory complexity",
+      "authors": [
+        "Jean-Edouard Colliard",
+        "Co-Pierre Georg"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Journal of Financial Economics",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "把法规看成一组根据输入决定监管行动的指令，区分运算、变量和参数，考察规则数量与适用对象如何影响复杂度。作者结合实验和银行合规调查，报告部分指标在文本长度之外仍有解释力。",
+      "relevance_zh": "为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。",
+      "limitations_zh": "规则拆分依赖解释和编码选择。所考察的监管制度与受访者有限，跨法域使用前还需检验。只读摘要和引言选段。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-20",
+      "official_url": "https://www.sciencedirect.com/science/article/pii/S0304405X25001941",
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0304405X25001941",
+      "doi": "10.1016/j.jfineco.2025.104186",
+      "arxiv_id": null,
+      "publication_dates": {
+        "issue_year": 2025,
+        "date_note_zh": "按 2025 年 12 月卷期确认年份，未核定首次在线日。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X25001941",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "ScienceDirect 核对两位作者、题名、DOI、第 174 卷和文章号 104186。"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X25001941",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "出版商摘要与引言预览说明规则编码、实验与合规成本调查。未核读全部指标公式及附录。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "barth-2022-nonanswers",
+      "title": "“Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers",
+      "authors": [
+        "Andreas Barth",
+        "Sasan Mansouri",
+        "Fabian Wöbbeking"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "在业绩电话会的提问与回答上训练监督学习模型，筛出提示答非所问或回避作答的连续三词组合。作者再用电话会附近的股票收益和隐含波动率考察该指标的经济关联。",
+      "relevance_zh": "把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。",
+      "limitations_zh": "相同短语在不同提问下含义可能改变。市场反应无法直接证明回答者有意隐瞒，跨场景使用仍需重新标注和验证。只读期刊摘要。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597",
+      "doi": "10.1287/mnsc.2022.4597",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2022-11-16",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "INFORMS 核对三位作者和首次在线日期。2023 年第 69 卷第 10 期，第 6333–6348 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "期刊摘要说明监督学习、三词组合词表与经济关联检验，未核读附录或训练样本。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "li-2025-stakeholder-culture",
+      "title": "Dissecting Corporate Culture Using Generative AI",
+      "authors": [
+        "Kai Li",
+        "Feng Mai",
+        "Rui Shen",
+        "Chelsea Yang",
+        "Tengfei Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "从分析师报告、电话会记录和员工评论中抽取企业文化类型及各方认为的成因和后果，用知识图谱表示这些联系。作者报告，不同群体对文化的判断差异与各自角色和激励相符。",
+      "relevance_zh": "展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。",
+      "limitations_zh": "不同群体使用的文本体裁也不同，评价差异可能混入表达习惯或取样差异。图谱记录的是各方看法，无法单独证明因果关系。只读期刊摘要与出版记录。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://academic.oup.com/rfs/article/39/1/253/8269787",
+      "paper_url": "https://academic.oup.com/rfs/article/39/1/253/8269787",
+      "doi": "10.1093/rfs/hhaf081",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-10-01",
+        "issue_year": 2026,
+        "date_note_zh": "出版商另列 2025 年 11 月 10 日校订排版。"
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article/39/1/253/8269787",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "Oxford Academic 核对五位作者、DOI、首次在线及校订排版日期。2026 年第 39 卷第 1 期，第 253–296 页。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article/39/1/253/8269787",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "期刊卷期目录与文章摘要交叉核对版本。正文受限，未核验完整抽取流程。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/issue/39/1",
+          "purpose": "metadata",
+          "checked_on": "2026-12-20",
+          "note_zh": "正式卷期目录确认作者顺序、页码和 DOI。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6366,7 +6549,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 49,
+    "edith_included_count": 52,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6586,6 +6769,15 @@
         "siano-2025-earnings-news"
       ],
       "scope_zh": "新增披露情绪、企业气候暴露、供应链风险和盈余公告信息四种文本测量研究。按首次在线年归档，保留原始检索基线。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "added_ids": [
+        "colliard-2025-regulatory-complexity",
+        "barth-2022-nonanswers",
+        "li-2025-stakeholder-culture"
+      ],
+      "scope_zh": "补核同日候选。新增法规复杂度、回避作答和多方文化评价三篇，分别注明可确认的卷期与在线年份。"
     }
   ]
 }

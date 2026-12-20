@@ -1968,6 +1968,31 @@
         "siano-2025-earnings-news"
       ],
       "limitations_zh": "56 条库记录归并 3 条重复版本后为 53 项研究。4 篇经期刊核对纳入，2 篇已有，19 篇领域应用未收，28 篇留待方法与来源核验。披露情绪研究的卷期年为 2022，按 2021 年首次在线归入方法基础。核读出版记录和摘要，未复现。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "source": "EDITH, ScienceDirect, INFORMS, Oxford Academic and AIS eLibrary",
+      "queries": [
+        "measuring regulatory complexity",
+        "measuring nonanswers",
+        "dissecting corporate culture",
+        "social media sponsorship",
+        "measurement invariance"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 5,
+      "unique_returned_hits": 5,
+      "truncated_queries": 0,
+      "edith_new_included_count": 3,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "colliard-2025-regulatory-complexity",
+        "barth-2022-nonanswers",
+        "li-2025-stakeholder-culture"
+      ],
+      "limitations_zh": "回查前批候选，五条中三篇经出版商核对纳入，一篇应用未收，赞助匹配研究的文本编码依据待查。仅核对出版信息、摘要或引言选段，未复现。"
     }
   ]
 }
