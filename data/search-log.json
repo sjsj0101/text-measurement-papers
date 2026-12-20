@@ -1942,6 +1942,32 @@
         "ershov-2025-undisclosed-sponsorship"
       ],
       "limitations_zh": "六篇中两篇经网络交叉核对纳入主目录，两篇应用未收，两篇待查。期刊直连受限，依据出版商页面索引、登记及机构排印稿或作者稿选段，未复现。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "source": "EDITH, Wiley, INFORMS and ACL Anthology",
+      "queries": [
+        "message classification",
+        "content similarity",
+        "textual analysis",
+        "text as measurement",
+        "text annotation"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 56,
+      "unique_returned_hits": 56,
+      "truncated_queries": 0,
+      "edith_new_included_count": 4,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "frankel-2021-disclosure-sentiment",
+        "sautner-2023-climate-exposure",
+        "wu-2023-supply-chain-risk",
+        "siano-2025-earnings-news"
+      ],
+      "limitations_zh": "56 条库记录归并 3 条重复版本后为 53 项研究。4 篇经期刊核对纳入，2 篇已有，19 篇领域应用未收，28 篇留待方法与来源核验。披露情绪研究的卷期年为 2022，按 2021 年首次在线归入方法基础。核读出版记录和摘要，未复现。"
     }
   ]
 }

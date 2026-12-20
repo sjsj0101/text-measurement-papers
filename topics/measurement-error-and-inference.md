@@ -321,6 +321,7 @@
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
+| 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](../topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2022 · Information Systems Research · 期刊 | [sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-sdtm) | 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。 |

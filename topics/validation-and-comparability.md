@@ -6,15 +6,17 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（11 篇）
+## 主目录（13 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
+| 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](../topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](../topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |
 | 2022 · American Economic Review · 期刊 | [Measuring Geopolitical Risk](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)<br>[解读与来源](../topics/validation-and-comparability.md#caldara-2022-geopolitical-risk) | 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。 |
 | 2022 · NAACL · 主会 | [Time Waits for No One! Analysis and Challenges of Temporal Misalignment](https://aclanthology.org/2022.naacl-main.435/)<br>[解读与来源](../topics/validation-and-comparability.md#luu-2022-temporal-misalignment) | 支持文本测量按时间外推单独验证，并把模型更新与跨期可比性问题纳入设计。 |
+| 2021 · Management Science · 期刊 | [Disclosure Sentiment: Machine Learning vs. Dictionary Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156)<br>[解读与来源](../topics/validation-and-comparability.md#frankel-2021-disclosure-sentiment) | 为金融词典法提供直接对照，帮助读者判断情绪指标换到另一类披露文本后能否保持效用。作为验证方法基础保留。 |
 | 2021 · EMNLP Findings · Findings | [Temporal Adaptation of BERT and Performance on Downstream Document Classification: Insights from Social Media](https://aclanthology.org/2021.findings-emnlp.206/)<br>[解读与来源](../topics/validation-and-comparability.md#rottger-2021-temporal-adaptation) | 为纵向文本测量提供直接提醒：识别语言变化与维持分类可比性不是同一问题，应使用时间划分的任务验证。 |
 | 2020 · ACL · 主会 | [Beyond Accuracy: Behavioral Testing of NLP Models with CheckList](https://aclanthology.org/2020.acl-main.442/)<br>[解读与来源](../topics/validation-and-comparability.md#ribeiro-2020-checklist) | 把文本测量验证从单一准确率扩展到预先定义的能力、应保持不变的改写与应改变判断的情形。 |
 | 2020 · EMNLP Findings · Findings | [Evaluating Models’ Local Decision Boundaries via Contrast Sets](https://aclanthology.org/2020.findings-emnlp.117/)<br>[解读与来源](../topics/validation-and-comparability.md#gardner-2020-contrast-sets) | 适合把构念边界转为成对测试：只有目标含义变化时，测量结果是否按预期改变。 |
@@ -48,6 +50,30 @@
 **其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
 
 **主题：** 测量验证与可比性 · 文本标注与人工判断 · 构念定义与操作化
+
+<a id="siano-2025-earnings-news"></a>
+### The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods
+
+**2025 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Federico Siano
+
+**研究内容：** 用语言模型结合上下文提取盈余公告中的信息，再比较它与词典、其他机器学习文本指标以及财务报表意外项对短窗口股价变化的解释力。作者报告，包含上下文的指标能解释更多变动。
+
+**为什么读：** 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。
+
+**适用条件与限制：** 短窗口回报可能受其他消息影响，解释力的提高无法单独证明投资者如何阅读公告或策略可以盈利。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-20。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)：INFORMS 核对单一作者、DOI、2025 年 4 月 7 日在线发表和当年第 71 卷第 11 期。（2026-12-20）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-20）
+
+**年份与版本说明：** published_online：2025-04-07；卷期年：2025
+
+**主题：** 测量验证与可比性 · 构念定义与操作化 · 测量误差与下游推断
 
 <a id="yang-2023-stable-lda"></a>
 ### Extracting Actionable Insights from Text Data: A Stable Topic Model Approach
@@ -140,6 +166,30 @@
 - [publication](https://aclanthology.org/2022.naacl-main.435/)：已访问官方页面，核对题名、作者、年份、发表身份与摘要。（2026-11-09）
 
 **主题：** 测量验证与可比性 · 合成数据与小模型适配
+
+<a id="frankel-2021-disclosure-sentiment"></a>
+### Disclosure Sentiment: Machine Learning vs. Dictionary Methods
+
+**2021 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Richard Frankel; Jared Jennings; Joshua Lee
+
+**研究内容：** 比较词典和机器学习方法提取的披露情绪，用年度报告提交日和业绩电话会附近的股票收益检验指标。作者报告，机器学习指标在所测样本中对收益的解释力更强。
+
+**为什么读：** 为金融词典法提供直接对照，帮助读者判断情绪指标换到另一类披露文本后能否保持效用。作为验证方法基础保留。
+
+**适用条件与限制：** 股价也会响应同期财务信息。更能解释收益的文本分数未必更接近说话者的真实情绪。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-20。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156)：INFORMS 核对 2021 年 11 月 11 日在线发表及 2022 年第 68 卷第 7 期第 5514–5532 页。按首次在线年归档。（2026-12-20）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-20）
+
+**年份与版本说明：** published_online：2021-11-11；卷期年：2022
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
 
 <a id="rottger-2021-temporal-adaptation"></a>
 ### Temporal Adaptation of BERT and Performance on Downstream Document Classification: Insights from Social Media
@@ -573,7 +623,9 @@
 | 2024 · ACL Findings · Findings | [Don’t Augment, Rewrite? Assessing Abusive Language Detection with Synthetic Data](https://aclanthology.org/2024.findings-acl.669/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#casula-2024-rewrite-abusive-language) | 展示保留任务含义同时改变文本表面的数据改造策略，可用于讨论共享困难下的分类器训练和外部验证。 |
 | 2024 · ACL · 主会 | [VariErr NLI: Separating Annotation Error from Human Label Variation](https://aclanthology.org/2024.acl-long.123/)<br>[解读与来源](../topics/annotation-and-judgment.md#weber-genzel-2024-varierr) | 提供把低一致性拆成标注错误与有效观点差异的可操作程序，适用于构建更可靠的测量参照。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
+| 2023 · The Journal of Finance · 期刊 | [Firm-Level Climate Change Exposure](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219)<br>[解读与来源](../topics/construct-operationalization.md#sautner-2023-climate-exposure) | 展示如何把宽泛的气候暴露拆成不同维度，再利用文本以外的结果检查指标是否有用。 |
 | 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](../topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
+| 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](../topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
 | 2023 · EMNLP · 主会 | [TrueTeacher: Learning Factual Consistency Evaluation with Large Language Models](https://aclanthology.org/2023.emnlp-main.127/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#gekhman-2023-trueteacher) | 提供将昂贵的语言判断蒸馏为专用测量模型的实例，强调训练错误类型应接近实际待测文本。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |

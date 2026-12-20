@@ -5802,6 +5802,236 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "frankel-2021-disclosure-sentiment",
+      "title": "Disclosure Sentiment: Machine Learning vs. Dictionary Methods",
+      "authors": [
+        "Richard Frankel",
+        "Jared Jennings",
+        "Joshua Lee"
+      ],
+      "authors_complete": true,
+      "year": 2021,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "比较词典和机器学习方法提取的披露情绪，用年度报告提交日和业绩电话会附近的股票收益检验指标。作者报告，机器学习指标在所测样本中对收益的解释力更强。",
+      "relevance_zh": "为金融词典法提供直接对照，帮助读者判断情绪指标换到另一类披露文本后能否保持效用。作为验证方法基础保留。",
+      "limitations_zh": "股价也会响应同期财务信息。更能解释收益的文本分数未必更接近说话者的真实情绪。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156",
+      "doi": "10.1287/mnsc.2021.4156",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2021-11-11",
+        "issue_year": 2022
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "INFORMS 核对 2021 年 11 月 11 日在线发表及 2022 年第 68 卷第 7 期第 5514–5532 页。按首次在线年归档。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "sautner-2023-climate-exposure",
+      "title": "Firm-Level Climate Change Exposure",
+      "authors": [
+        "Zacharias Sautner",
+        "Laurence van Lent",
+        "Grigory Vilkov",
+        "Ruishen Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "从业绩电话会中识别参与者对气候机会、物理冲击和监管冲击的关注。作者用机器学习扩展关键词，并用绿色技术岗位和专利等后续结果检验这些指标的预测用途。",
+      "relevance_zh": "展示如何把宽泛的气候暴露拆成不同维度，再利用文本以外的结果检查指标是否有用。",
+      "limitations_zh": "讨论热度可能同时反映披露策略和分析师偏好，不能直接等同于企业实际承受的物理风险。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219",
+      "paper_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219",
+      "doi": "10.1111/jofi.13219",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-02-28",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "Wiley 期刊页核对四位作者、2023 年 2 月 28 日首次在线及第 78 卷第 3 期第 1449–1498 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "wu-2023-supply-chain-risk",
+      "title": "Text-Based Measure of Supply Chain Risk Exposure",
+      "authors": [
+        "Di (Andrew) Wu"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "用种子词引导词向量扩展供应链词汇，再对业绩电话会中管理层与分析师的讨论做词袋分析。作者将指标与供应链事件和股票波动对照，检查其能否区分供应链风险与一般风险。",
+      "relevance_zh": "提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。",
+      "limitations_zh": "电话会内容取决于提问和披露选择。与波动相关仍不足以证明能识别每一次实际中断。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927",
+      "doi": "10.1287/mnsc.2023.4927",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-09-19",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "INFORMS 核对 2023 年 9 月 19 日在线发表及 2024 年第 70 卷第 7 期第 4781–4801 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "siano-2025-earnings-news",
+      "title": "The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods",
+      "authors": [
+        "Federico Siano"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization",
+        "measurement-error-and-inference"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "用语言模型结合上下文提取盈余公告中的信息，再比较它与词典、其他机器学习文本指标以及财务报表意外项对短窗口股价变化的解释力。作者报告，包含上下文的指标能解释更多变动。",
+      "relevance_zh": "展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。",
+      "limitations_zh": "短窗口回报可能受其他消息影响，解释力的提高无法单独证明投资者如何阅读公告或策略可以盈利。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-20",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417",
+      "doi": "10.1287/mnsc.2024.05417",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-04-07",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417",
+          "purpose": "publication",
+          "checked_on": "2026-12-20",
+          "note_zh": "INFORMS 核对单一作者、DOI、2025 年 4 月 7 日在线发表和当年第 71 卷第 11 期。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417",
+          "purpose": "content",
+          "checked_on": "2026-12-20",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6136,7 +6366,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 45,
+    "edith_included_count": 49,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6346,6 +6576,16 @@
         "ershov-2025-undisclosed-sponsorship"
       ],
       "scope_zh": "新增法律条款计数与隐性赞助识别两篇主目录研究。分别说明句法编码和代理标签误差，基础快照保持。"
+    },
+    {
+      "checked_on": "2026-12-20",
+      "added_ids": [
+        "frankel-2021-disclosure-sentiment",
+        "sautner-2023-climate-exposure",
+        "wu-2023-supply-chain-risk",
+        "siano-2025-earnings-news"
+      ],
+      "scope_zh": "新增披露情绪、企业气候暴露、供应链风险和盈余公告信息四种文本测量研究。按首次在线年归档，保留原始检索基线。"
     }
   ]
 }
