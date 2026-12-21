@@ -1993,6 +1993,33 @@
         "li-2025-stakeholder-culture"
       ],
       "limitations_zh": "回查前批候选，五条中三篇经出版商核对纳入，一篇应用未收，赞助匹配研究的文本编码依据待查。仅核对出版信息、摘要或引言选段，未复现。"
+    },
+    {
+      "checked_on": "2026-12-21",
+      "source": "EDITH, Wiley, Oxford Academic and INFORMS",
+      "queries": [
+        "business news and business cycles",
+        "does finance benefit society",
+        "measuring corporate misconduct",
+        "firm level exposure to epidemic",
+        "brexit uncertainty"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 5,
+      "unique_returned_hits": 5,
+      "truncated_queries": 0,
+      "edith_new_included_count": 5,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "bybee-2024-business-news",
+        "jha-2025-finance-sentiment",
+        "campbell-2021-employee-reviews",
+        "hassan-2023-epidemic-exposure",
+        "hassan-2023-brexit-uncertainty"
+      ],
+      "limitations_zh": "定向复查五篇候选，按期刊出版记录核对作者和首次在线日期。员工评论研究在 2022 年编入卷期，按 2021 年在线时间列入测量验证方法基础。仅核对出版记录和摘要，未复现。"
     }
   ]
 }

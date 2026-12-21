@@ -6215,6 +6215,299 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "bybee-2024-business-news",
+      "title": "Business News and Business Cycles",
+      "authors": [
+        "Leland Bybee",
+        "Bryan Kelly",
+        "Asaf Manela",
+        "Dacheng Xiu"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者用主题模型把商业新闻转成各主题随时间变化的报道份额。文中将这些序列与经济活动对照，并报告了对市场收益的预测信息。",
+      "relevance_zh": "用报道份额度量媒体注意力，再以外部经济序列检验其信息含量，适合研究怎样从长时段语料构造可解释的指标。",
+      "limitations_zh": "样本来自单一报纸，编辑选择和词汇变化也会影响主题份额，不能直接当作经济活动的真实占比。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-21",
+      "official_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377",
+      "paper_url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377",
+      "doi": "10.1111/jofi.13377",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2024-08-09",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377",
+          "purpose": "publication",
+          "checked_on": "2026-12-21",
+          "note_zh": "Wiley 核对 2024 年 8 月 9 日在线发表，79 卷 5 期，3105–3147 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377",
+          "purpose": "content",
+          "checked_on": "2026-12-21",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "jha-2025-finance-sentiment",
+      "title": "Does Finance Benefit Society? A Language Embedding Approach",
+      "authors": [
+        "Manish Jha",
+        "Hongyi Liu",
+        "Asaf Manela"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者通过语言模型从不同国家长期出版的书籍中度量对金融业的态度，并用内部和外部证据检验该指标。文中报告各国之间的态度差异长期存在。",
+      "relevance_zh": "展示如何用语义表示构造跨语言、跨时期的态度指标，以及为什么需要从语料内外分别验证。",
+      "limitations_zh": "出版选择、语言结构和书籍构成都会影响比较。书面表达与居民个人态度之间仍有距离。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-21",
+      "official_url": "https://academic.oup.com/rfs/article/39/5/1227/8045328",
+      "paper_url": "https://academic.oup.com/rfs/article/39/5/1227/8045328",
+      "doi": "10.1093/rfs/hhaf012",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-02-27",
+        "issue_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article/39/5/1227/8045328",
+          "purpose": "publication",
+          "checked_on": "2026-12-21",
+          "note_zh": "Oxford Academic 标注 2025 年 2 月 27 日发表，编入 2026 年 39 卷 5 期，1227–1266 页。按在线年份归档。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article/39/5/1227/8045328",
+          "purpose": "content",
+          "checked_on": "2026-12-21",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "campbell-2021-employee-reviews",
+      "title": "Tone at the Bottom: Measuring Corporate Misconduct Risk from the Text of Employee Reviews",
+      "authors": [
+        "Dennis W. Campbell",
+        "Ruidi Shang"
+      ],
+      "authors_complete": true,
+      "year": 2021,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从员工在 Glassdoor 的评论中提取企业违规风险信号，比较加入文本前后的样本外预测表现，并检验指标与后续举报的关系。",
+      "relevance_zh": "把难以观察的组织风险与后续行为记录相对照，可用于区分文本指标的增量预测价值和构念解释。",
+      "limitations_zh": "员工发帖和举报均可能有选择性，风险得分不能作为某家公司已经违规的证据。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-21",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4211",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4211",
+      "doi": "10.1287/mnsc.2021.4211",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2021-12-20",
+        "issue_year": 2022
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4211",
+          "purpose": "publication",
+          "checked_on": "2026-12-21",
+          "note_zh": "INFORMS 标注 2021 年 12 月 20 日首次在线，2022 年 68 卷 9 期。按在线年归入测量验证方法研究。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4211",
+          "purpose": "content",
+          "checked_on": "2026-12-21",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "hassan-2023-epidemic-exposure",
+      "title": "Firm-Level Exposure to Epidemic Diseases: COVID-19, SARS, and H1N1",
+      "authors": [
+        "Tarek A. Hassan",
+        "Stephan Hollander",
+        "Laurence van Lent",
+        "Markus Schwedeler",
+        "Ahmed Tahoun"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从上市公司讨论疫情的文本中提取预期受益或受损的方向，再把企业关注的问题拆成需求与供给两类，并考察各类信号与估值变化的关系。",
+      "relevance_zh": "同一个事件可以对应方向不同、渠道不同的暴露指标。把这些维度拆开有助于解释单纯提及次数遗漏的信息。",
+      "limitations_zh": "公司陈述反映感知和披露选择，各类担忧可能同时出现，无法据此直接测量实际损失。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-21",
+      "official_url": "https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147",
+      "paper_url": "https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147",
+      "doi": "10.1093/rfs/hhad044",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-05-17",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147",
+          "purpose": "publication",
+          "checked_on": "2026-12-21",
+          "note_zh": "Oxford Academic 标注 2023 年 5 月 17 日发表，36 卷 12 期，4919–4964 页。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147",
+          "purpose": "content",
+          "checked_on": "2026-12-21",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "hassan-2023-brexit-uncertainty",
+      "title": "The Global Impact of Brexit Uncertainty",
+      "authors": [
+        "Tarek A. Hassan",
+        "Stephan Hollander",
+        "Laurence van Lent",
+        "Ahmed Tahoun"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从业绩电话会议中分开度量英国脱欧给企业带来的预期成本、收益和不确定性，再将这些指标与市场估值、招聘和投资变化对照。",
+      "relevance_zh": "同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。",
+      "limitations_zh": "电话会议覆盖上市公司，披露动机和分析师提问都可能改变事件被讨论的程度。指标与投资变化的关系需结合研究设计解释。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-21",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293",
+      "paper_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293",
+      "doi": "10.1111/jofi.13293",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-11-02",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293",
+          "purpose": "publication",
+          "checked_on": "2026-12-21",
+          "note_zh": "Wiley 标注 2023 年 11 月 2 日首次在线，编入 2024 年 79 卷 1 期，413–458 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293",
+          "purpose": "content",
+          "checked_on": "2026-12-21",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6549,7 +6842,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 52,
+    "edith_included_count": 57,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -6778,6 +7071,17 @@
         "li-2025-stakeholder-culture"
       ],
       "scope_zh": "补核同日候选。新增法规复杂度、回避作答和多方文化评价三篇，分别注明可确认的卷期与在线年份。"
+    },
+    {
+      "checked_on": "2026-12-21",
+      "added_ids": [
+        "bybee-2024-business-news",
+        "jha-2025-finance-sentiment",
+        "campbell-2021-employee-reviews",
+        "hassan-2023-epidemic-exposure",
+        "hassan-2023-brexit-uncertainty"
+      ],
+      "scope_zh": "补核新闻注意力、金融态度、企业违规风险、疫情暴露和脱欧不确定性五种文本指标。按首次正式在线年份归档。"
     }
   ]
 }
