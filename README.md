@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**81 篇主目录 · 32 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**85 篇主目录 · 32 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,12 +28,12 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 81 |
+| 主目录 | 85 |
 | 补充 | 32 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 113 |
+| 去重收录总数 | 117 |
 | EDITH基线检索返回的唯一库记录 | 180 |
-| EDITH命中后累计收录的研究 | 57 |
+| EDITH命中后累计收录的研究 | 61 |
 
 ## How to Use
 
@@ -49,7 +49,7 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 34 | 4 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 38 | 4 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 8 | 4 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
 | [测量验证与可比性](topics/validation-and-comparability.md) | 16 | 11 |
@@ -73,15 +73,19 @@ Constructs → Text Variables → Measurement Validation
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
+| 2025 · The Journal of Finance · 期刊 | [War Discourse and the Cross Section of Expected Stock Returns](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)<br>[解读与来源](topics/construct-operationalization.md#hirshleifer-2025-war-cross-section) | 与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
 | 2024 · The Journal of Finance · 期刊 | [Business News and Business Cycles](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377)<br>[解读与来源](topics/construct-operationalization.md#bybee-2024-business-news) | 用报道份额度量媒体注意力，再以外部经济序列检验其信息含量，适合研究怎样从长时段语料构造可解释的指标。 |
 | 2024 · Marketing Science · 期刊 | [Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149)<br>[解读与来源](topics/construct-operationalization.md#chakraborty-2024-persuasion-skills) | 展示如何把理论中的互动、适应和说服能力操作化为可分析变量，适合比较文本特征与多模态测量。 |
+| 2024 · The Review of Financial Studies · 期刊 | [War Discourse and Disaster Premium: 160 Years of Evidence from the Stock Market](https://academic.oup.com/rfs/article-abstract/38/2/457/7907594)<br>[解读与来源](topics/construct-operationalization.md#hirshleifer-2024-war-disaster-premium) | 展示如何把稀少的灾难事件转成持续可观测的媒体讨论序列。研究关注同一市场随时间变化的风险溢价。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
 | 2023 · The Journal of Finance · 期刊 | [Firm-Level Climate Change Exposure](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219)<br>[解读与来源](topics/construct-operationalization.md#sautner-2023-climate-exposure) | 展示如何把宽泛的气候暴露拆成不同维度，再利用文本以外的结果检查指标是否有用。 |
 | 2023 · The Review of Financial Studies · 期刊 | [Firm-Level Exposure to Epidemic Diseases: COVID-19, SARS, and H1N1](https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147)<br>[解读与来源](topics/construct-operationalization.md#hassan-2023-epidemic-exposure) | 同一个事件可以对应方向不同、渠道不同的暴露指标。把这些维度拆开有助于解释单纯提及次数遗漏的信息。 |
 | 2023 · Journal of Marketing Research · 期刊 | [Metaphor-Enabled Marketplace Sentiment Analysis](https://journals.sagepub.com/doi/10.1177/00222437231191526)<br>[解读与来源](topics/construct-operationalization.md#luri-2023-metaphor-enabled-sentiment) | 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。 |
+| 2023 · The Review of Financial Studies · 期刊 | [Narrative Asset Pricing: Interpretable Systematic Risk Factors from News Text](https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712)<br>[解读与来源](topics/construct-operationalization.md#bybee-2023-narrative-factors) | 把文本主题和统计因子联系起来，再回到原始报道解释因子所代表的风险，展示了从词语分布到可解释变量的构建过程。 |
 | 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
+| 2023 · Journal of Consumer Psychology · 期刊 | [Style, content, and the success of ideas](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)<br>[解读与来源](topics/construct-operationalization.md#boghrati-2023-style-content) | 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。 |
 | 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
 | 2023 · The Journal of Finance · 期刊 | [The Global Impact of Brexit Uncertainty](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293)<br>[解读与来源](topics/construct-operationalization.md#hassan-2023-brexit-uncertainty) | 同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |

@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（34 篇）
+## 主目录（38 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -19,15 +19,19 @@
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
+| 2025 · The Journal of Finance · 期刊 | [War Discourse and the Cross Section of Expected Stock Returns](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)<br>[解读与来源](../topics/construct-operationalization.md#hirshleifer-2025-war-cross-section) | 与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
 | 2024 · The Journal of Finance · 期刊 | [Business News and Business Cycles](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377)<br>[解读与来源](../topics/construct-operationalization.md#bybee-2024-business-news) | 用报道份额度量媒体注意力，再以外部经济序列检验其信息含量，适合研究怎样从长时段语料构造可解释的指标。 |
 | 2024 · Marketing Science · 期刊 | [Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149)<br>[解读与来源](../topics/construct-operationalization.md#chakraborty-2024-persuasion-skills) | 展示如何把理论中的互动、适应和说服能力操作化为可分析变量，适合比较文本特征与多模态测量。 |
+| 2024 · The Review of Financial Studies · 期刊 | [War Discourse and Disaster Premium: 160 Years of Evidence from the Stock Market](https://academic.oup.com/rfs/article-abstract/38/2/457/7907594)<br>[解读与来源](../topics/construct-operationalization.md#hirshleifer-2024-war-disaster-premium) | 展示如何把稀少的灾难事件转成持续可观测的媒体讨论序列。研究关注同一市场随时间变化的风险溢价。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · MIS Quarterly · 期刊 | [Exploiting Expert Knowledge for Assigning Firms to Industries: A Novel Deep Learning Method](https://aisel.aisnet.org/misq/vol47/iss3/10/)<br>[解读与来源](../topics/construct-operationalization.md#zhao-2023-expert-industry-assignment) | 示范如何把显式类别定义、分类体系和专家标签同时纳入文本变量构建。 |
 | 2023 · The Journal of Finance · 期刊 | [Firm-Level Climate Change Exposure](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219)<br>[解读与来源](../topics/construct-operationalization.md#sautner-2023-climate-exposure) | 展示如何把宽泛的气候暴露拆成不同维度，再利用文本以外的结果检查指标是否有用。 |
 | 2023 · The Review of Financial Studies · 期刊 | [Firm-Level Exposure to Epidemic Diseases: COVID-19, SARS, and H1N1](https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147)<br>[解读与来源](../topics/construct-operationalization.md#hassan-2023-epidemic-exposure) | 同一个事件可以对应方向不同、渠道不同的暴露指标。把这些维度拆开有助于解释单纯提及次数遗漏的信息。 |
 | 2023 · Journal of Marketing Research · 期刊 | [Metaphor-Enabled Marketplace Sentiment Analysis](https://journals.sagepub.com/doi/10.1177/00222437231191526)<br>[解读与来源](../topics/construct-operationalization.md#luri-2023-metaphor-enabled-sentiment) | 为文本情感指标补入语境与指向对象，展示定性解释如何参与规模化变量构建。 |
+| 2023 · The Review of Financial Studies · 期刊 | [Narrative Asset Pricing: Interpretable Systematic Risk Factors from News Text](https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712)<br>[解读与来源](../topics/construct-operationalization.md#bybee-2023-narrative-factors) | 把文本主题和统计因子联系起来，再回到原始报道解释因子所代表的风险，展示了从词语分布到可解释变量的构建过程。 |
 | 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](../topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
+| 2023 · Journal of Consumer Psychology · 期刊 | [Style, content, and the success of ideas](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)<br>[解读与来源](../topics/construct-operationalization.md#boghrati-2023-style-content) | 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。 |
 | 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](../topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
 | 2023 · The Journal of Finance · 期刊 | [The Global Impact of Brexit Uncertainty](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293)<br>[解读与来源](../topics/construct-operationalization.md#hassan-2023-brexit-uncertainty) | 同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
@@ -257,6 +261,30 @@
 
 **主题：** 构念定义与操作化
 
+<a id="hirshleifer-2025-war-cross-section"></a>
+### War Discourse and the Cross Section of Expected Stock Returns
+
+**2025 · The Journal of Finance · 期刊** · 期刊研究 · 主目录
+
+**作者：** David Hirshleifer; Dat Mai; Kuntara Pukthuanthong
+
+**研究内容：** 作者把新闻中的战争主题转成风险因子，研究对这一因子敏感程度不同的资产是否呈现不同的预期收益。文中报告该因子能提供传统因子之外的信息。
+
+**为什么读：** 与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。
+
+**适用条件与限制：** 两篇研究的语料和方法有关联。收益差异存在风险对冲与估值偏离等多种解释，测量本身无法区分。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-23。未独立复现实验。
+
+**来源：**
+
+- [publication](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)：Wiley 标注首次在线为 2025 年 9 月 1 日，80 卷 6 期，3589–3637 页。（2026-12-23）
+- [content](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-23）
+
+**年份与版本说明：** published_online：2025-09-01；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 <a id="chen-2024-structural-topic-sentiment-discourse"></a>
 ### A Structural Topic and Sentiment-Discourse Model for Text Analysis
 
@@ -330,6 +358,30 @@
 **其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers)
 
 **主题：** 构念定义与操作化 · 测量验证与可比性 · 人机协作与使用条件
+
+<a id="hirshleifer-2024-war-disaster-premium"></a>
+### War Discourse and Disaster Premium: 160 Years of Evidence from the Stock Market
+
+**2024 · The Review of Financial Studies · 期刊** · 期刊研究 · 主目录
+
+**作者：** David Hirshleifer; Dat Mai; Kuntara Pukthuanthong
+
+**研究内容：** 作者用半监督主题模型从长期报刊语料中提取战争讨论强度，处理词义变化和未来信息泄漏，并考察该指标对市场整体超额收益的预测。
+
+**为什么读：** 展示如何把稀少的灾难事件转成持续可观测的媒体讨论序列。研究关注同一市场随时间变化的风险溢价。
+
+**适用条件与限制：** 媒体讨论也会受报道偏好影响。讨论强度与战争实际发生概率之间的对应关系仍需单独验证。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-23。未独立复现实验。
+
+**来源：**
+
+- [publication](https://academic.oup.com/rfs/article-abstract/38/2/457/7907594)：Oxford Academic 标注 2024 年 11 月 23 日在线，编入 2025 年 38 卷 2 期，457–506 页。（2026-12-23）
+- [content](https://academic.oup.com/rfs/article-abstract/38/2/457/7907594)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-23）
+
+**年份与版本说明：** published_online：2024-11-23；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="albert-2023-jangle-jingle"></a>
 ### Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action
@@ -450,6 +502,30 @@
 
 **主题：** 构念定义与操作化 · 人机协作与使用条件
 
+<a id="bybee-2023-narrative-factors"></a>
+### Narrative Asset Pricing: Interpretable Systematic Risk Factors from News Text
+
+**2023 · The Review of Financial Studies · 期刊** · 期刊研究 · 主目录
+
+**作者：** Leland Bybee; Bryan Kelly; Yinan Su
+
+**研究内容：** 作者先从商业新闻中识别主题，再用潜在因子模型和分组变量选择构造可追溯到新闻叙事的风险因子。作者报告，这些因子在样本外定价比较中表现较好。
+
+**为什么读：** 把文本主题和统计因子联系起来，再回到原始报道解释因子所代表的风险，展示了从词语分布到可解释变量的构建过程。
+
+**适用条件与限制：** 预测和定价表现只能检验部分用途，主题解释仍可能受报纸选材和估计窗口影响。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-23。未独立复现实验。
+
+**来源：**
+
+- [publication](https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712)：Oxford Academic 标注 2023 年 5 月 15 日在线，36 卷 12 期，4759–4787 页。（2026-12-23）
+- [content](https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-23）
+
+**年份与版本说明：** published_online：2023-05-15；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 <a id="arts-2023-technology-space"></a>
 ### Position and Differentiation of Firms in Technology Space
 
@@ -472,6 +548,30 @@
 - [metadata](https://api.crossref.org/works/10.1287/mnsc.2023.00282)：出版社登记核对作者、DOI及2023年12月卷期；精确在线日依据INFORMS页面。（2026-12-08）
 
 **年份与版本说明：** 首次在线：2023-09-21；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="boghrati-2023-style-content"></a>
+### Style, content, and the success of ideas
+
+**2023 · Journal of Consumer Psychology · 期刊** · 期刊研究 · 主目录
+
+**作者：** Reihane Boghrati; Jonah Berger; Grant Packard
+
+**研究内容：** 作者用功能词的使用模式刻画论文的表达风格，尝试将写作方式与研究主题分开，并考察风格与论文影响力之间的关系。作者报告风格能提供与影响力有关的信息。
+
+**为什么读：** 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。
+
+**适用条件与限制：** 功能词也受体裁和学科惯例影响，跨语料使用时需要重新检查指标可比性。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-23。未独立复现实验。
+
+**来源：**
+
+- [publication](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)：Wiley 标注首次在线为 2023 年 3 月 6 日，33 卷 4 期，688–700 页。（2026-12-23）
+- [content](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-23）
+
+**年份与版本说明：** published_online：2023-03-06；卷期年：2023
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 

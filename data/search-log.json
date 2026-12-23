@@ -2020,6 +2020,35 @@
         "hassan-2023-brexit-uncertainty"
       ],
       "limitations_zh": "定向复查五篇候选，按期刊出版记录核对作者和首次在线日期。员工评论研究在 2022 年编入卷期，按 2021 年在线时间列入测量验证方法基础。仅核对出版记录和摘要，未复现。"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "source": "EDITH, Wiley, Oxford Academic, ScienceDirect and INFORMS",
+      "queries": [
+        "political polarization in financial news",
+        "regulatory fragmentation",
+        "narrative asset pricing",
+        "real time price discovery via verbal",
+        "disclosure similarity and future",
+        "style content and the success",
+        "war discourse and disaster premium",
+        "war discourse and the cross section"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 10,
+      "unique_returned_hits": 10,
+      "truncated_queries": 0,
+      "edith_new_included_count": 4,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "bybee-2023-narrative-factors",
+        "hirshleifer-2024-war-disaster-premium",
+        "hirshleifer-2025-war-cross-section",
+        "boghrati-2023-style-content"
+      ],
+      "limitations_zh": "十条记录归并为九项研究。四篇收录，四篇待核方法或时间，一篇相邻应用未收。两篇战争话语论文有不同的预测对象，按各自首次在线年份归档。核读出版摘要、元数据及可读页面片段，未复现。"
     }
   ]
 }

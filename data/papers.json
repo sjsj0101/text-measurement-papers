@@ -6508,6 +6508,238 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "bybee-2023-narrative-factors",
+      "title": "Narrative Asset Pricing: Interpretable Systematic Risk Factors from News Text",
+      "authors": [
+        "Leland Bybee",
+        "Bryan Kelly",
+        "Yinan Su"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者先从商业新闻中识别主题，再用潜在因子模型和分组变量选择构造可追溯到新闻叙事的风险因子。作者报告，这些因子在样本外定价比较中表现较好。",
+      "relevance_zh": "把文本主题和统计因子联系起来，再回到原始报道解释因子所代表的风险，展示了从词语分布到可解释变量的构建过程。",
+      "limitations_zh": "预测和定价表现只能检验部分用途，主题解释仍可能受报纸选材和估计窗口影响。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "official_url": "https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712",
+      "paper_url": "https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712",
+      "doi": "10.1093/rfs/hhad042",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-05-15",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712",
+          "purpose": "publication",
+          "checked_on": "2026-12-23",
+          "note_zh": "Oxford Academic 标注 2023 年 5 月 15 日在线，36 卷 12 期，4759–4787 页。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/36/12/4759/7162712",
+          "purpose": "content",
+          "checked_on": "2026-12-23",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "hirshleifer-2024-war-disaster-premium",
+      "title": "War Discourse and Disaster Premium: 160 Years of Evidence from the Stock Market",
+      "authors": [
+        "David Hirshleifer",
+        "Dat Mai",
+        "Kuntara Pukthuanthong"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者用半监督主题模型从长期报刊语料中提取战争讨论强度，处理词义变化和未来信息泄漏，并考察该指标对市场整体超额收益的预测。",
+      "relevance_zh": "展示如何把稀少的灾难事件转成持续可观测的媒体讨论序列。研究关注同一市场随时间变化的风险溢价。",
+      "limitations_zh": "媒体讨论也会受报道偏好影响。讨论强度与战争实际发生概率之间的对应关系仍需单独验证。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "official_url": "https://academic.oup.com/rfs/article-abstract/38/2/457/7907594",
+      "paper_url": "https://academic.oup.com/rfs/article-abstract/38/2/457/7907594",
+      "doi": "10.1093/rfs/hhae081",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2024-11-23",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/38/2/457/7907594",
+          "purpose": "publication",
+          "checked_on": "2026-12-23",
+          "note_zh": "Oxford Academic 标注 2024 年 11 月 23 日在线，编入 2025 年 38 卷 2 期，457–506 页。"
+        },
+        {
+          "url": "https://academic.oup.com/rfs/article-abstract/38/2/457/7907594",
+          "purpose": "content",
+          "checked_on": "2026-12-23",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "hirshleifer-2025-war-cross-section",
+      "title": "War Discourse and the Cross Section of Expected Stock Returns",
+      "authors": [
+        "David Hirshleifer",
+        "Dat Mai",
+        "Kuntara Pukthuanthong"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者把新闻中的战争主题转成风险因子，研究对这一因子敏感程度不同的资产是否呈现不同的预期收益。文中报告该因子能提供传统因子之外的信息。",
+      "relevance_zh": "与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。",
+      "limitations_zh": "两篇研究的语料和方法有关联。收益差异存在风险对冲与估值偏离等多种解释，测量本身无法区分。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482",
+      "paper_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482",
+      "doi": "10.1111/jofi.13482",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-09-01",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482",
+          "purpose": "publication",
+          "checked_on": "2026-12-23",
+          "note_zh": "Wiley 标注首次在线为 2025 年 9 月 1 日，80 卷 6 期，3589–3637 页。"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482",
+          "purpose": "content",
+          "checked_on": "2026-12-23",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "boghrati-2023-style-content",
+      "title": "Style, content, and the success of ideas",
+      "authors": [
+        "Reihane Boghrati",
+        "Jonah Berger",
+        "Grant Packard"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Journal of Consumer Psychology",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing",
+        "social-science"
+      ],
+      "summary_zh": "作者用功能词的使用模式刻画论文的表达风格，尝试将写作方式与研究主题分开，并考察风格与论文影响力之间的关系。作者报告风格能提供与影响力有关的信息。",
+      "relevance_zh": "提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。",
+      "limitations_zh": "功能词也受体裁和学科惯例影响，跨语料使用时需要重新检查指标可比性。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-23",
+      "official_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346",
+      "paper_url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346",
+      "doi": "10.1002/jcpy.1346",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-03-06",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346",
+          "purpose": "publication",
+          "checked_on": "2026-12-23",
+          "note_zh": "Wiley 标注首次在线为 2023 年 3 月 6 日，33 卷 4 期，688–700 页。"
+        },
+        {
+          "url": "https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346",
+          "purpose": "content",
+          "checked_on": "2026-12-23",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -6842,7 +7074,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 57,
+    "edith_included_count": 61,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -7082,6 +7314,16 @@
         "hassan-2023-brexit-uncertainty"
       ],
       "scope_zh": "补核新闻注意力、金融态度、企业违规风险、疫情暴露和脱欧不确定性五种文本指标。按首次正式在线年份归档。"
+    },
+    {
+      "checked_on": "2026-12-23",
+      "added_ids": [
+        "bybee-2023-narrative-factors",
+        "hirshleifer-2024-war-disaster-premium",
+        "hirshleifer-2025-war-cross-section",
+        "boghrati-2023-style-content"
+      ],
+      "scope_zh": "补核新闻叙事因子、两篇战争话语研究及论文写作风格。区分整体市场的时间变化与不同资产之间的收益差异。"
     }
   ]
 }
