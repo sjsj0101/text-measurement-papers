@@ -6,13 +6,14 @@
 
 研究生成变量的误分类、聚合误差及其对估计和不确定性的影响。
 
-## 主目录（8 篇）
+## 主目录（9 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |
 | 2025 · Marketing Science · 期刊 | [Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838)<br>[解读与来源](../topics/measurement-error-and-inference.md#ershov-2025-undisclosed-sponsorship) | 将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。 |
+| 2024 · Management Science · 期刊 | [Measuring Investor Attention Using Google Search](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174)<br>[解读与来源](../topics/measurement-error-and-inference.md#dehaan-2024-ticker-search) | 用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。 |
 | 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · Science · 期刊 | [Prediction-powered inference](https://doi.org/10.1126/science.adi6000)<br>[解读与来源](../topics/measurement-error-and-inference.md#angelopoulos-2023-prediction-powered-inference) | 为文本变量的验证预算提供推断起点：独立标签既用于检查分类质量，也可用于校正估计。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |
@@ -91,6 +92,31 @@
 **年份与版本说明：** published_online：2025-03-24；卷期年：2025
 
 **主题：** 测量误差与下游推断 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="dehaan-2024-ticker-search"></a>
+### Measuring Investor Attention Using Google Search
+
+**2024 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Ed deHaan; Alastair Lawrence; Robin Litjens
+
+**研究内容：** 作者追踪搜索股票代码之后访问的网站，检查这些查询是否与投资相关。作者发现，单用股票代码容易混入同名词的其他含义，在查询中加上 stock 能减轻这类误差。
+
+**为什么读：** 用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。
+
+**适用条件与限制：** 搜索后的访问行为只是意图的间接证据，改写查询也可能漏掉未使用限定词的投资者。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174)：INFORMS 原站直连受限。按 Tilburg University 保存的正式排印稿确认 2024 年 10 月 29 日在线，出版登记为 2025 年 71 卷 7 期，6275–6297 页。（2026-12-24）
+- [content](https://research.tilburguniversity.edu/files/116296636/dehaan-et-al-2024-measuring-investor-attention-using-google-search.pdf)：机构保存的正式排印稿首页和摘要，结合出版登记核对作者、在线日期和测量误差的验证方法。（2026-12-24）
+- [publication](https://research.tilburguniversity.edu/en/publications/measuring-investor-attention-using-google-search/)：Tilburg University 的出版记录和正式版本入口。（2026-12-24）
+
+**年份与版本说明：** published_online：2024-10-29；卷期年：2025
+
+**主题：** 测量误差与下游推断 · 测量验证与可比性 · 构念定义与操作化
 
 <a id="zhang-2024-text-parallel-mediation"></a>
 ### Using Text Analysis in Parallel Mediation Analysis

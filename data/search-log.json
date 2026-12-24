@@ -2049,6 +2049,41 @@
         "boghrati-2023-style-content"
       ],
       "limitations_zh": "十条记录归并为九项研究。四篇收录，四篇待核方法或时间，一篇相邻应用未收。两篇战争话语论文有不同的预测对象，按各自首次在线年份归档。核读出版摘要、元数据及可读页面片段，未复现。"
+    },
+    {
+      "checked_on": "2026-12-24",
+      "source": "EDITH, Oxford Academic, INFORMS, ScienceDirect, Crossref and Tilburg University",
+      "queries": [
+        "enlightenment ideals and belief",
+        "intangible liabilities",
+        "measuring misreporting incentives",
+        "number of estimates in footnotes",
+        "measuring investor attention using google",
+        "news and asset pricing",
+        "diffusion of new technologies",
+        "opposing effects of complexity",
+        "climate change concerns and the performance",
+        "news as sources of jumps"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 10,
+      "unique_returned_hits": 10,
+      "truncated_queries": 0,
+      "edith_new_included_count": 8,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "almelhem-2025-enlightenment",
+        "kalyani-2025-technology-diffusion",
+        "boustanifar-2026-intangible-liabilities",
+        "cao-2025-misreporting-severity",
+        "chen-2023-footnote-estimates",
+        "bae-2022-complexity-information",
+        "ardia-2022-media-climate-concerns",
+        "dehaan-2024-ticker-search"
+      ],
+      "limitations_zh": "回查十篇候选。八篇纳入，一篇资产定价应用未收，一篇早期新闻研究尚待核实文本编码贡献。投资者关注度论文按机构保存的正式排印稿确认在线日期。仅核读出版摘要或部分正文，未复现。"
     }
   ]
 }

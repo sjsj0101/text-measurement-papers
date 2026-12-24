@@ -6,18 +6,22 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（38 篇）
+## 主目录（45 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · MIS Quarterly · 期刊 | [AI-Augmented Content Validation in Behavioral Research: Development and Evaluation of the RATER System](https://aisel.aisnet.org/misq/vol50/iss1/7/)<br>[解读与来源](../topics/construct-operationalization.md#pillet-2026-rater) | 直接对应构念定义与语言表述之间的内容效度检验，可为文本测量的操作化设计提供参照。 |
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
+| 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](../topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
+| 2025 · The Quarterly Journal of Economics · 期刊 | [Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis](https://academic.oup.com/qje/article/141/1/263/8361686)<br>[解读与来源](../topics/construct-operationalization.md#almelhem-2025-enlightenment) | 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。 |
+| 2025 · Management Science · 期刊 | [Measuring Misreporting Incentives and Severity](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160)<br>[解读与来源](../topics/construct-operationalization.md#cao-2025-misreporting-severity) | 将定性原因编码为类别，再检验这些类别对下游评分的增量价值，适合研究多维构念的合成。 |
 | 2025 · Journal of Financial Economics · 期刊 | [Measuring regulatory complexity](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)<br>[解读与来源](../topics/construct-operationalization.md#colliard-2025-regulatory-complexity) | 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。 |
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
+| 2025 · The Quarterly Journal of Economics · 期刊 | [The Diffusion of New Technologies](https://academic.oup.com/qje/article/140/2/1299/7959830)<br>[解读与来源](../topics/construct-operationalization.md#kalyani-2025-technology-diffusion) | 展示如何在不同用途的语料中追踪同一个技术概念，并把短语出现与岗位和地理信息相连。 |
 | 2025 · Information Systems Research · 期刊 | [The ITEM Ontology: A Tool to Elucidate the Anatomy of Psychometric Indicators](https://doi.org/10.1287/isre.2023.0257)<br>[解读与来源](../topics/construct-operationalization.md#larsen-2025-item-ontology) | 为构念定义与编码指南的语义拆解提供基础：先说明文本要支持什么判断，再评价分类器能否保留这些条件。 |
 | 2025 · The Journal of Finance · 期刊 | [War Discourse and the Cross Section of Expected Stock Returns](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)<br>[解读与来源](../topics/construct-operationalization.md#hirshleifer-2025-war-cross-section) | 与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
@@ -34,10 +38,13 @@
 | 2023 · Journal of Consumer Psychology · 期刊 | [Style, content, and the success of ideas](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)<br>[解读与来源](../topics/construct-operationalization.md#boghrati-2023-style-content) | 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。 |
 | 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](../topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
 | 2023 · The Journal of Finance · 期刊 | [The Global Impact of Brexit Uncertainty](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293)<br>[解读与来源](../topics/construct-operationalization.md#hassan-2023-brexit-uncertainty) | 同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。 |
+| 2023 · Management Science · 期刊 | [The Number of Estimates in Footnotes and Accruals](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659)<br>[解读与来源](../topics/construct-operationalization.md#chen-2023-footnote-estimates) | 展示了如何用限定文本位置和词义的简单计数构造代理变量，并用会计数据检验预期关系。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
+| 2022 · Management Science · 期刊 | [Climate Change Concerns and the Performance of Green vs. Brown Stocks](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636)<br>[解读与来源](../topics/construct-operationalization.md#ardia-2022-media-climate-concerns) | 在多来源新闻测量中，先检查各媒体的主题与语气分布，有助于减少来源构成变化对聚合指标的影响。 |
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
 | 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](../topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
 | 2022 · Information Systems Research · 期刊 | [sDTM: A Supervised Bayesian Deep Topic Model for Text Analytics](https://pubsonline.informs.org/doi/10.1287/isre.2022.1124)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-sdtm) | 直接讨论文本主题变量的构造误差如何影响后续分析，可用于比较无监督与有监督的操作化方式。 |
+| 2022 · Management Science · 期刊 | [The Opposing Effects of Complexity and Information Content on Uncertainty Dynamics: Evidence from 10-K Filings](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615)<br>[解读与来源](../topics/construct-operationalization.md#bae-2022-complexity-information) | 说明单一篇幅指标可能混合多种构念，可以通过章节功能、主题和披露后的时间变化来检验区分度。 |
 | 2022 · Management Science · 期刊 | [“Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)<br>[解读与来源](../topics/construct-operationalization.md#barth-2022-nonanswers) | 把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。 |
 | 2020 · Marketing Science · 期刊 | [Improving Text Analysis Using Sentence Conjunctions and Punctuation](https://pubsonline.informs.org/doi/10.1287/mksc.2019.1214)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2020-sentence-conjunctions) | 说明文本表示和预处理会改变可得到的测量信息，并为消费者评价主题测量提供结构化方法。 |
 | 2019 · MIS Quarterly · 期刊 | [Operationalizing Regulatory Focus in the Digital Age: Evidence from an E-Commerce Context](https://aisel.aisnet.org/misq/vol43/iss3/5/)<br>[解读与来源](../topics/construct-operationalization.md#wu-2019-regulatory-focus) | 提供理论构念、文本指标、独立问卷验证与下游分析相衔接的实证案例。 |
@@ -92,6 +99,30 @@
 - [publication](https://aclanthology.org/2026.acl-industry.137/)：已访问官方页面，核对题名、作者、年份、发表身份与摘要。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 合成数据与小模型适配
+
+<a id="boustanifar-2026-intangible-liabilities"></a>
+### Intangible Liabilities
+
+**2026 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Hamid Boustanifar; Arnt Verriest
+
+**研究内容：** 作者从公司披露中度量尚未在资产负债表上确认的潜在责任，再检查指标随行业变化的规律以及预测后续诉讼和声誉受损的能力。
+
+**为什么读：** 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。
+
+**适用条件与限制：** 披露程度也受企业规模与法律环境影响，指标无法直接给出潜在赔付金额。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)：INFORMS 列 2026 年 4 月 6 日首次在线，出版登记为 72 卷 11 期，9990–10019 页。（2026-12-24）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)：核读 INFORMS 摘要开头和出版商在 Crossref 登记的摘要，核对指标与后续事件的关联。（2026-12-24）
+
+**年份与版本说明：** published_online：2026-04-06；卷期年：2026
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="herderich-2026-complex-constructs"></a>
 ### Measuring complex constructs in large-scale text with computational social mixed methods
@@ -164,6 +195,54 @@
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
 
+<a id="almelhem-2025-enlightenment"></a>
+### Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis
+
+**2025 · The Quarterly Journal of Economics · 期刊** · 期刊研究 · 主目录
+
+**作者：** Ali Almelhem; Murat Iyigun; Austin Kennedy; Jared Rubin
+
+**研究内容：** 作者从英格兰长期出版物中追踪科学、宗教和政治经济学用语的变化，考察不同领域的表达怎样与进步观念相联系。作者报告，启蒙时期部分跨领域文本更常表现出进步取向。
+
+**为什么读：** 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。
+
+**适用条件与限制：** 词义、存世出版物构成和出版机会都会变化，书面倾向无法直接代表全体人口信念。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://academic.oup.com/qje/article/141/1/263/8361686)：Oxford Academic 标注 2025 年 11 月 29 日首次在线，编入 2026 年 141 卷 1 期，263–314 页。（2026-12-24）
+- [content](https://academic.oup.com/qje/article/141/1/263/8361686)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-24）
+
+**年份与版本说明：** published_online：2025-11-29；卷期年：2026
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="cao-2025-misreporting-severity"></a>
+### Measuring Misreporting Incentives and Severity
+
+**2025 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Wenjiao Cao; Yuping Jia; Yachang Zeng
+
+**研究内容：** 作者从美国证券监管部门的执法公告中区分管理层逐利、资本市场压力和监督不足引起的错报，再构造严重程度评分。作者报告，纳入动机信息有助于预测市场反应。
+
+**为什么读：** 将定性原因编码为类别，再检验这些类别对下游评分的增量价值，适合研究多维构念的合成。
+
+**适用条件与限制：** 执法公告只覆盖被发现并公开处置的案件。公告中的动机描述可能无法概括全部错报情形。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160)：INFORMS 列 2025 年 4 月 29 日首次在线，出版登记为 71 卷 12 期，10343–10370 页。（2026-12-24）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-24）
+
+**年份与版本说明：** published_online：2025-04-29；卷期年：2025
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 <a id="colliard-2025-regulatory-complexity"></a>
 ### Measuring regulatory complexity
 
@@ -235,6 +314,30 @@
 - [metadata](https://api.crossref.org/works/10.1177/00222429251315088)：核对作者、DOI、在线年2025与卷期年2026；精确在线日与页面不一致，不猜填唯一日期。（2026-12-03）
 
 **年份与版本说明：** online_year：2025；卷期年：2026
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="kalyani-2025-technology-diffusion"></a>
+### The Diffusion of New Technologies
+
+**2025 · The Quarterly Journal of Economics · 期刊** · 期刊研究 · 主目录
+
+**作者：** Aakash Kalyani; Nicholas Bloom; Marcela Carvalho; Tarek Hassan; Josh Lerner; Ahmed Tahoun
+
+**研究内容：** 作者从专利、招聘信息和业绩电话会议中识别与新技术相关的短语，再观察相应岗位如何跨地区和技能层次扩散。作者报告，初期招聘较为集中，随后向更多地区扩展。
+
+**为什么读：** 展示如何在不同用途的语料中追踪同一个技术概念，并把短语出现与岗位和地理信息相连。
+
+**适用条件与限制：** 专利用语、企业披露和招聘需求的含义各异，提及某项技术无法直接证明它已投入生产。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://academic.oup.com/qje/article/140/2/1299/7959830)：Oxford Academic 标注 2025 年 1 月 17 日首次在线，140 卷 2 期，1299–1365 页。（2026-12-24）
+- [content](https://academic.oup.com/qje/article/140/2/1299/7959830)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-24）
+
+**年份与版本说明：** published_online：2025-01-17；卷期年：2025
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 
@@ -623,6 +726,30 @@
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 
+<a id="chen-2023-footnote-estimates"></a>
+### The Number of Estimates in Footnotes and Accruals
+
+**2023 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Huafeng (Jason) Chen; Jason Victor Chen; Feng Li
+
+**研究内容：** 作者统计财务报表附注定性部分使用 estimate 一词的频率，用作应计项目依赖估计程度的指标。作者发现，该指标较高时，应计项目与未来收益的关联更弱。
+
+**为什么读：** 展示了如何用限定文本位置和词义的简单计数构造代理变量，并用会计数据检验预期关系。
+
+**适用条件与限制：** 重复措辞、附注篇幅和写作习惯都会改变词频，词数与独立估计事项数量并不一一对应。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659)：INFORMS 列 2023 年 1 月 17 日首次在线，编入 2024 年 70 卷 1 期，283–308 页。（2026-12-24）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-24）
+
+**年份与版本说明：** published_online：2023-01-17；卷期年：2024
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
 <a id="rocklage-2022-certainty-lexicon"></a>
 ### Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language
 
@@ -642,6 +769,30 @@
 
 - [publication](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)：已访问官方出版记录并核读摘要；未声称复现实验。 页面 First published online 2022-10-13；Crossref 给出的 2023-03-22 较晚，按出版页面首次日期归档。（2026-11-09）
 - [metadata](https://api.crossref.org/works/10.1177/00222437221134802)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="ardia-2022-media-climate-concerns"></a>
+### Climate Change Concerns and the Performance of Green vs. Brown Stocks
+
+**2022 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** David Ardia; Keven Bluteau; Kris Boudt; Koen Inghelbrecht
+
+**研究内容：** 作者对气候新闻中的负面语气和风险表述评分，按媒体来源分别标准化后汇总成每日气候担忧指数，再考察指数的意外变化与不同企业股票表现的关系。
+
+**为什么读：** 在多来源新闻测量中，先检查各媒体的主题与语气分布，有助于减少来源构成变化对聚合指标的影响。
+
+**适用条件与限制：** 媒体报道的担忧会受选题和报道方式影响，与个人风险认知存在差异。核读摘要和指数构造段落，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636)：INFORMS 列 2022 年 12 月 16 日首次在线，编入 2023 年 69 卷 12 期，7607–7632 页。（2026-12-24）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636)：核读论文中逐篇评分、比较不同新闻来源和按来源标准化的部分。（2026-12-24）
+
+**年份与版本说明：** published_online：2022-12-16；卷期年：2023
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 
@@ -716,6 +867,30 @@
 **年份与版本说明：** online_first：2022-03-22；卷期年：2023
 
 **主题：** 构念定义与操作化 · 测量误差与下游推断
+
+<a id="bae-2022-complexity-information"></a>
+### The Opposing Effects of Complexity and Information Content on Uncertainty Dynamics: Evidence from 10-K Filings
+
+**2022 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Joon Woo Bae; Frederico Belo; Jun Li; Xiaoji Lin; Xiaofei Zhao
+
+**研究内容：** 作者利用年报各章节的披露量和主题信息拆解文件大小，考察复杂度与信息含量对披露后不确定性的不同含义。风险因素和管理层讨论章节呈现不同的关联模式。
+
+**为什么读：** 说明单一篇幅指标可能混合多种构念，可以通过章节功能、主题和披露后的时间变化来检验区分度。
+
+**适用条件与限制：** 章节与构念的对应关系受披露制度影响，不能将所有风险因素章节都视为纯粹的复杂度来源。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-24。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615)：INFORMS 列 2022 年 12 月 6 日首次在线，编入 2023 年 69 卷 10 期。（2026-12-24）
+- [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-24）
+
+**年份与版本说明：** published_online：2022-12-06；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="barth-2022-nonanswers"></a>
 ### “Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers
@@ -1058,6 +1233,7 @@
 | 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](../topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Does Finance Benefit Society? A Language Embedding Approach](https://academic.oup.com/rfs/article/39/5/1227/8045328)<br>[解读与来源](../topics/validation-and-comparability.md#jha-2025-finance-sentiment) | 展示如何用语义表示构造跨语言、跨时期的态度指标，以及为什么需要从语料内外分别验证。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
+| 2024 · Management Science · 期刊 | [Measuring Investor Attention Using Google Search](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174)<br>[解读与来源](../topics/measurement-error-and-inference.md#dehaan-2024-ticker-search) | 用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。 |
 | 2024 · Marketing Science · 期刊 | [Using Text Analysis in Parallel Mediation Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0045)<br>[解读与来源](../topics/measurement-error-and-inference.md#zhang-2024-text-parallel-mediation) | 直接把开放式回答转为中介变量，并连接文本变量构建与下游统计分析。 |
 | 2023 · EMNLP System Demonstrations · System Demonstrations | [Prompt2Model: Generating Deployable Models from Natural Language Instructions](https://aclanthology.org/2023.emnlp-demo.38/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#viswanathan-2023-prompt2model) | 可作为把编码规则实现为小模型的系统入口，也便于讨论生成训练集和验证集的职责。 |
 | 2023 · Management Science · 期刊 | [Reciprocal Human-Machine Learning: A Theory and an Instantiation for the Case of Message Classification](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.03518)<br>[解读与来源](../topics/human-ai-workflows.md#teeni-2023-reciprocal-learning) | 将专家概念化、模型分类与反馈修订置于同一流程，可用于理解人工判断如何参与测量工具开发。 |

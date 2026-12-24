@@ -6740,6 +6740,483 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "almelhem-2025-enlightenment",
+      "title": "Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis",
+      "authors": [
+        "Ali Almelhem",
+        "Murat Iyigun",
+        "Austin Kennedy",
+        "Jared Rubin"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Quarterly Journal of Economics",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从英格兰长期出版物中追踪科学、宗教和政治经济学用语的变化，考察不同领域的表达怎样与进步观念相联系。作者报告，启蒙时期部分跨领域文本更常表现出进步取向。",
+      "relevance_zh": "提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。",
+      "limitations_zh": "词义、存世出版物构成和出版机会都会变化，书面倾向无法直接代表全体人口信念。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://academic.oup.com/qje/article/141/1/263/8361686",
+      "paper_url": "https://academic.oup.com/qje/article/141/1/263/8361686",
+      "doi": "10.1093/qje/qjaf054",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-11-29",
+        "issue_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/qje/article/141/1/263/8361686",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "Oxford Academic 标注 2025 年 11 月 29 日首次在线，编入 2026 年 141 卷 1 期，263–314 页。"
+        },
+        {
+          "url": "https://academic.oup.com/qje/article/141/1/263/8361686",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "kalyani-2025-technology-diffusion",
+      "title": "The Diffusion of New Technologies",
+      "authors": [
+        "Aakash Kalyani",
+        "Nicholas Bloom",
+        "Marcela Carvalho",
+        "Tarek Hassan",
+        "Josh Lerner",
+        "Ahmed Tahoun"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Quarterly Journal of Economics",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从专利、招聘信息和业绩电话会议中识别与新技术相关的短语，再观察相应岗位如何跨地区和技能层次扩散。作者报告，初期招聘较为集中，随后向更多地区扩展。",
+      "relevance_zh": "展示如何在不同用途的语料中追踪同一个技术概念，并把短语出现与岗位和地理信息相连。",
+      "limitations_zh": "专利用语、企业披露和招聘需求的含义各异，提及某项技术无法直接证明它已投入生产。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://academic.oup.com/qje/article/140/2/1299/7959830",
+      "paper_url": "https://academic.oup.com/qje/article/140/2/1299/7959830",
+      "doi": "10.1093/qje/qjaf002",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-01-17",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://academic.oup.com/qje/article/140/2/1299/7959830",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "Oxford Academic 标注 2025 年 1 月 17 日首次在线，140 卷 2 期，1299–1365 页。"
+        },
+        {
+          "url": "https://academic.oup.com/qje/article/140/2/1299/7959830",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "boustanifar-2026-intangible-liabilities",
+      "title": "Intangible Liabilities",
+      "authors": [
+        "Hamid Boustanifar",
+        "Arnt Verriest"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从公司披露中度量尚未在资产负债表上确认的潜在责任，再检查指标随行业变化的规律以及预测后续诉讼和声誉受损的能力。",
+      "relevance_zh": "把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。",
+      "limitations_zh": "披露程度也受企业规模与法律环境影响，指标无法直接给出潜在赔付金额。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619",
+      "doi": "10.1287/mnsc.2023.03619",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2026-04-06",
+        "issue_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 列 2026 年 4 月 6 日首次在线，出版登记为 72 卷 11 期，9990–10019 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "核读 INFORMS 摘要开头和出版商在 Crossref 登记的摘要，核对指标与后续事件的关联。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "cao-2025-misreporting-severity",
+      "title": "Measuring Misreporting Incentives and Severity",
+      "authors": [
+        "Wenjiao Cao",
+        "Yuping Jia",
+        "Yachang Zeng"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者从美国证券监管部门的执法公告中区分管理层逐利、资本市场压力和监督不足引起的错报，再构造严重程度评分。作者报告，纳入动机信息有助于预测市场反应。",
+      "relevance_zh": "将定性原因编码为类别，再检验这些类别对下游评分的增量价值，适合研究多维构念的合成。",
+      "limitations_zh": "执法公告只覆盖被发现并公开处置的案件。公告中的动机描述可能无法概括全部错报情形。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160",
+      "doi": "10.1287/mnsc.2022.00160",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-04-29",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 列 2025 年 4 月 29 日首次在线，出版登记为 71 卷 12 期，10343–10370 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "chen-2023-footnote-estimates",
+      "title": "The Number of Estimates in Footnotes and Accruals",
+      "authors": [
+        "Huafeng (Jason) Chen",
+        "Jason Victor Chen",
+        "Feng Li"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者统计财务报表附注定性部分使用 estimate 一词的频率，用作应计项目依赖估计程度的指标。作者发现，该指标较高时，应计项目与未来收益的关联更弱。",
+      "relevance_zh": "展示了如何用限定文本位置和词义的简单计数构造代理变量，并用会计数据检验预期关系。",
+      "limitations_zh": "重复措辞、附注篇幅和写作习惯都会改变词频，词数与独立估计事项数量并不一一对应。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659",
+      "doi": "10.1287/mnsc.2022.4659",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-01-17",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 列 2023 年 1 月 17 日首次在线，编入 2024 年 70 卷 1 期，283–308 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "bae-2022-complexity-information",
+      "title": "The Opposing Effects of Complexity and Information Content on Uncertainty Dynamics: Evidence from 10-K Filings",
+      "authors": [
+        "Joon Woo Bae",
+        "Frederico Belo",
+        "Jun Li",
+        "Xiaoji Lin",
+        "Xiaofei Zhao"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者利用年报各章节的披露量和主题信息拆解文件大小，考察复杂度与信息含量对披露后不确定性的不同含义。风险因素和管理层讨论章节呈现不同的关联模式。",
+      "relevance_zh": "说明单一篇幅指标可能混合多种构念，可以通过章节功能、主题和披露后的时间变化来检验区分度。",
+      "limitations_zh": "章节与构念的对应关系受披露制度影响，不能将所有风险因素章节都视为纯粹的复杂度来源。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615",
+      "doi": "10.1287/mnsc.2022.4615",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2022-12-06",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 列 2022 年 12 月 6 日首次在线，编入 2023 年 69 卷 10 期。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "依据出版商页面摘要核对测量对象、构建方法和验证依据。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "ardia-2022-media-climate-concerns",
+      "title": "Climate Change Concerns and the Performance of Green vs. Brown Stocks",
+      "authors": [
+        "David Ardia",
+        "Keven Bluteau",
+        "Kris Boudt",
+        "Koen Inghelbrecht"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者对气候新闻中的负面语气和风险表述评分，按媒体来源分别标准化后汇总成每日气候担忧指数，再考察指数的意外变化与不同企业股票表现的关系。",
+      "relevance_zh": "在多来源新闻测量中，先检查各媒体的主题与语气分布，有助于减少来源构成变化对聚合指标的影响。",
+      "limitations_zh": "媒体报道的担忧会受选题和报道方式影响，与个人风险认知存在差异。核读摘要和指数构造段落，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636",
+      "doi": "10.1287/mnsc.2022.4636",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2022-12-16",
+        "issue_year": 2023
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 列 2022 年 12 月 16 日首次在线，编入 2023 年 69 卷 12 期，7607–7632 页。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "核读论文中逐篇评分、比较不同新闻来源和按来源标准化的部分。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "dehaan-2024-ticker-search",
+      "title": "Measuring Investor Attention Using Google Search",
+      "authors": [
+        "Ed deHaan",
+        "Alastair Lawrence",
+        "Robin Litjens"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者追踪搜索股票代码之后访问的网站，检查这些查询是否与投资相关。作者发现，单用股票代码容易混入同名词的其他含义，在查询中加上 stock 能减轻这类误差。",
+      "relevance_zh": "用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。",
+      "limitations_zh": "搜索后的访问行为只是意图的间接证据，改写查询也可能漏掉未使用限定词的投资者。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-24",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174",
+      "doi": "10.1287/mnsc.2022.02174",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2024-10-29",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174",
+          "purpose": "publication",
+          "checked_on": "2026-12-24",
+          "note_zh": "INFORMS 原站直连受限。按 Tilburg University 保存的正式排印稿确认 2024 年 10 月 29 日在线，出版登记为 2025 年 71 卷 7 期，6275–6297 页。"
+        },
+        {
+          "url": "https://research.tilburguniversity.edu/files/116296636/dehaan-et-al-2024-measuring-investor-attention-using-google-search.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-24",
+          "note_zh": "机构保存的正式排印稿首页和摘要，结合出版登记核对作者、在线日期和测量误差的验证方法。"
+        },
+        {
+          "purpose": "publication",
+          "url": "https://research.tilburguniversity.edu/en/publications/measuring-investor-attention-using-google-search/",
+          "checked_on": "2026-12-24",
+          "note_zh": "Tilburg University 的出版记录和正式版本入口。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -7074,7 +7551,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 61,
+    "edith_included_count": 69,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -7324,6 +7801,20 @@
         "boghrati-2023-style-content"
       ],
       "scope_zh": "补核新闻叙事因子、两篇战争话语研究及论文写作风格。区分整体市场的时间变化与不同资产之间的收益差异。"
+    },
+    {
+      "checked_on": "2026-12-24",
+      "added_ids": [
+        "almelhem-2025-enlightenment",
+        "kalyani-2025-technology-diffusion",
+        "boustanifar-2026-intangible-liabilities",
+        "cao-2025-misreporting-severity",
+        "chen-2023-footnote-estimates",
+        "bae-2022-complexity-information",
+        "ardia-2022-media-climate-concerns",
+        "dehaan-2024-ticker-search"
+      ],
+      "scope_zh": "复核历史候选，新增八项文本指标研究，涵盖历史观念、技术扩散、企业披露、新闻与搜索意图。"
     }
   ]
 }
