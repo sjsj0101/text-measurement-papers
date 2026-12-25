@@ -6,7 +6,7 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（16 篇）
+## 主目录（19 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -14,8 +14,11 @@
 | 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](../topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Does Finance Benefit Society? A Language Embedding Approach](https://academic.oup.com/rfs/article/39/5/1227/8045328)<br>[解读与来源](../topics/validation-and-comparability.md#jha-2025-finance-sentiment) | 展示如何用语义表示构造跨语言、跨时期的态度指标，以及为什么需要从语料内外分别验证。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
+| 2024 · Journal of Financial Economics · 期刊 | [Political polarization in financial news](https://www.sciencedirect.com/science/article/pii/S0304405X24000394)<br>[解读与来源](../topics/validation-and-comparability.md#goldman-2024-financial-news-polarization) | 把选材和行文语气拆开，能看出只在已刊文章中统计正面词会遗漏哪些信息。 |
+| 2024 · Management Science · 期刊 | [The Use and Usefulness of Big Data in Finance: Evidence from Financial Analysts](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02659)<br>[解读与来源](../topics/validation-and-comparability.md#chi-2024-alternative-data-analysts) | 把关键词命中与人工确认分成两步，可以查出仅仅提到供应商造成的误判。 |
 | 2023 · MIS Quarterly · 期刊 | [Extracting Actionable Insights from Text Data: A Stable Topic Model Approach](https://aisel.aisnet.org/misq/vol47/iss3/3/)<br>[解读与来源](../topics/validation-and-comparability.md#yang-2023-stable-lda) | 连接文本变量的重复性与后续实证结论，是评估主题测量稳定性的直接方法文献。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [PassivePy: A tool to automatically identify passive voice in big text data](https://doi.org/10.1002/jcpy.1377)<br>[解读与来源](../topics/validation-and-comparability.md#sepehri-2023-passivepy) | 提供从明确语言特征、可复用工具到独立人工验证的实例，帮助区分可观测语言现象与更抽象的研究构念。 |
+| 2022 · The Review of Financial Studies · 期刊 | [Cybersecurity Risk](https://doi.org/10.1093/rfs/hhac024)<br>[解读与来源](../topics/validation-and-comparability.md#florackis-2022-cybersecurity-risk) | 可用行业差异与后续事件分别检查文本分数是否符合预期，以及它能否预测研究关心的事件。 |
 | 2022 · American Economic Review · 期刊 | [Measuring Geopolitical Risk](https://www.aeaweb.org/articles?id=10.1257/aer.20191823)<br>[解读与来源](../topics/validation-and-comparability.md#caldara-2022-geopolitical-risk) | 提供定义、词汇规则、文本聚合和独立核查相衔接的可复用测量案例；纳入依据是指标构造与验证贡献。 |
 | 2022 · NAACL · 主会 | [Time Waits for No One! Analysis and Challenges of Temporal Misalignment](https://aclanthology.org/2022.naacl-main.435/)<br>[解读与来源](../topics/validation-and-comparability.md#luu-2022-temporal-misalignment) | 支持文本测量按时间外推单独验证，并把模型更新与跨期可比性问题纳入设计。 |
 | 2021 · Management Science · 期刊 | [Disclosure Sentiment: Machine Learning vs. Dictionary Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2021.4156)<br>[解读与来源](../topics/validation-and-comparability.md#frankel-2021-disclosure-sentiment) | 为金融词典法提供直接对照，帮助读者判断情绪指标换到另一类披露文本后能否保持效用。作为验证方法基础保留。 |
@@ -127,6 +130,54 @@
 
 **主题：** 测量验证与可比性 · 构念定义与操作化 · 测量误差与下游推断
 
+<a id="goldman-2024-financial-news-polarization"></a>
+### Political polarization in financial news
+
+**2024 · Journal of Financial Economics · 期刊** · 期刊研究 · 主目录
+
+**作者：** Eitan Goldman; Nandini Gupta; Ryan Israelsen
+
+**研究内容：** 作者把同一家公司的新闻放在两家报纸之间比较，分别测量是否报道与报道时的正面措辞。作者报告，在政治立场更接近的企业上，两种指标都呈现差异，并用跨报社任职的记者样本检查语气变化。
+
+**为什么读：** 把选材和行文语气拆开，能看出只在已刊文章中统计正面词会遗漏哪些信息。
+
+**适用条件与限制：** 样本集中在两家美国报纸，报道语气与读者形成的信念仍有距离。仅核读摘要及部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-25。未独立复现实验。
+
+**来源：**
+
+- [publication](https://www.sciencedirect.com/science/article/pii/S0304405X24000394)：ScienceDirect 核对 2024 年 5 月第 155 卷、文章号 103816、作者与 DOI。（2026-12-25）
+- [content](https://www.sciencedirect.com/science/article/pii/S0304405X24000394)：正式论文引言关于报道概率、正面用词和记者换报社的比较。（2026-12-25）
+
+**年份与版本说明：** 卷期年：2024；日期说明：按已核实的正式卷期年归档，首次在线日期未单独确认。
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
+
+<a id="chi-2024-alternative-data-analysts"></a>
+### The Use and Usefulness of Big Data in Finance: Evidence from Financial Analysts
+
+**2024 · Management Science · 期刊** · 期刊研究 · 主目录
+
+**作者：** Feng Chi; Byoung-Hyoun Hwang; Yaping Zheng
+
+**研究内容：** 作者先在分析师报告中搜索数据供应商和团队的全称与简称，再阅读附近段落，判断报告是否真的使用了替代数据。作者报告，披露使用这些数据的分析师预测往往更准确。
+
+**为什么读：** 把关键词命中与人工确认分成两步，可以查出仅仅提到供应商造成的误判。
+
+**适用条件与限制：** 供应商名单之外的数据和未披露的使用行为可能漏计，预测差异也可能来自分析师本身。仅核读摘要及部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-25。未独立复现实验。
+
+**来源：**
+
+- [publication](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02659)：INFORMS 期刊页核实 2024 年 9 月 17 日上线、2025 年第 71 卷第 6 期。（2026-12-25）
+- [content](https://www.bhwang.com/pdf/big-data.pdf#page=10)：正式摘要核实研究对象。关键词及人工上下文复核步骤来自作者网站稿第 10 页，未假定所有版本细节相同。（2026-12-25）
+
+**年份与版本说明：** published_online：2024-09-17；卷期年：2025
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
+
 <a id="yang-2023-stable-lda"></a>
 ### Extracting Actionable Insights from Text Data: A Stable Topic Model Approach
 
@@ -171,6 +222,30 @@
 **年份与版本说明：** 首次在线：2023-07-12
 
 **主题：** 测量验证与可比性
+
+<a id="florackis-2022-cybersecurity-risk"></a>
+### Cybersecurity Risk
+
+**2022 · The Review of Financial Studies · 期刊** · 期刊研究 · 主目录
+
+**作者：** Chris Florackis; Christodoulos Louca; Roni Michaely; Michael Weber
+
+**研究内容：** 作者比较遭受过攻击与其他企业的风险披露，构造公司层面的网络安全风险指标。作者报告，该指标能预测后续攻击，在信息技术行业也较高。
+
+**为什么读：** 可用行业差异与后续事件分别检查文本分数是否符合预期，以及它能否预测研究关心的事件。
+
+**适用条件与限制：** 安全事件可能漏报，披露详尽程度也受公司报告习惯影响。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-25。未独立复现实验。
+
+**来源：**
+
+- [publication](https://doi.org/10.1093/rfs/hhac024)：Oxford Academic 显示 2022 年 5 月 14 日首发、6 月 20 日校订排版，编入 2023 年第 36 卷第 1 期。（2026-12-25）
+- [content](https://doi.org/10.1093/rfs/hhac024)：期刊摘要说明分组依据、行业差异与未来攻击事件检验。（2026-12-25）
+
+**年份与版本说明：** published_online：2022-05-14；卷期年：2023；日期说明：2022 年 6 月 20 日校订排版，卷期为 2023 年 1 月。
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
 
 <a id="caldara-2022-geopolitical-risk"></a>
 ### Measuring Geopolitical Risk
@@ -699,6 +774,7 @@
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · Journal of Marketing · 期刊 | [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](https://journals.sagepub.com/doi/10.1177/00222429251349882)<br>[解读与来源](../topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。 |
+| 2025 · The Journal of Finance · 期刊 | [Regulatory Fragmentation](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423?af=R)<br>[解读与来源](../topics/construct-operationalization.md#kalmenovitz-2025-regulatory-fragmentation) | 把监管文本先分主题，再识别每个主题涉及的机构，有助于区分同一问题的多头监管与企业涉及的议题多。 |
 | 2025 · The Quarterly Journal of Economics · 期刊 | [The Diffusion of New Technologies](https://academic.oup.com/qje/article/140/2/1299/7959830)<br>[解读与来源](../topics/construct-operationalization.md#kalyani-2025-technology-diffusion) | 展示如何在不同用途的语料中追踪同一个技术概念，并把短语出现与岗位和地理信息相连。 |
 | 2025 · The Journal of Finance · 期刊 | [War Discourse and the Cross Section of Expected Stock Returns](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13482)<br>[解读与来源](../topics/construct-operationalization.md#hirshleifer-2025-war-cross-section) | 与同组作者的市场总体时间序列研究配读，考察同一类文本信号转为资产暴露度以后，能否区分不同资产的平均收益。 |
 | 2024 · The Journal of Finance · 期刊 | [Business News and Business Cycles](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13377)<br>[解读与来源](../topics/construct-operationalization.md#bybee-2024-business-news) | 用报道份额度量媒体注意力，再以外部经济序列检验其信息含量，适合研究怎样从长时段语料构造可解释的指标。 |
@@ -707,6 +783,7 @@
 | 2024 · Management Science · 期刊 | [Measuring Investor Attention Using Google Search](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174)<br>[解读与来源](../topics/measurement-error-and-inference.md#dehaan-2024-ticker-search) | 用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。 |
 | 2024 · ACL · 主会 | [VariErr NLI: Separating Annotation Error from Human Label Variation](https://aclanthology.org/2024.acl-long.123/)<br>[解读与来源](../topics/annotation-and-judgment.md#weber-genzel-2024-varierr) | 提供把低一致性拆成标注错误与有效观点差异的可操作程序，适用于构建更可靠的测量参照。 |
 | 2024 · The Review of Financial Studies · 期刊 | [War Discourse and Disaster Premium: 160 Years of Evidence from the Stock Market](https://academic.oup.com/rfs/article-abstract/38/2/457/7907594)<br>[解读与来源](../topics/construct-operationalization.md#hirshleifer-2024-war-disaster-premium) | 展示如何把稀少的灾难事件转成持续可观测的媒体讨论序列。研究关注同一市场随时间变化的风险溢价。 |
+| 2023 · Management Science · 期刊 | [Disclosure Similarity and Future Stock Return Comovement](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4915)<br>[解读与来源](../topics/construct-operationalization.md#dyer-2023-disclosure-similarity) | 分析单位是一对公司。构造相似度时需要说明报告配对、文本清理与比较时点，这些决定会影响预测检验。 |
 | 2023 · Journal of Consumer Research · 期刊 | [Epistemological Jangle and Jingle Fallacies in the Consumer–Brand Relationship Subfield: A Call to Action](https://academic.oup.com/jcr/article-abstract/51/2/383/7281359)<br>[解读与来源](../topics/construct-operationalization.md#albert-2023-jangle-jingle) | 直接提供从题项文字检验构念重叠与含义分散的应用案例，帮助研究者在建文本变量前区分标签名称、操作定义与实际测量内容；并非只因其营销场景而收录。 |
 | 2023 · The Journal of Finance · 期刊 | [Firm-Level Climate Change Exposure](https://onlinelibrary.wiley.com/doi/abs/10.1111/jofi.13219)<br>[解读与来源](../topics/construct-operationalization.md#sautner-2023-climate-exposure) | 展示如何把宽泛的气候暴露拆成不同维度，再利用文本以外的结果检查指标是否有用。 |
 | 2023 · The Review of Financial Studies · 期刊 | [Firm-Level Exposure to Epidemic Diseases: COVID-19, SARS, and H1N1](https://academic.oup.com/rfs/article-abstract/36/12/4919/7169147)<br>[解读与来源](../topics/construct-operationalization.md#hassan-2023-epidemic-exposure) | 同一个事件可以对应方向不同、渠道不同的暴露指标。把这些维度拆开有助于解释单纯提及次数遗漏的信息。 |
@@ -722,6 +799,7 @@
 | 2022 · Management Science · 期刊 | [Climate Change Concerns and the Performance of Green vs. Brown Stocks](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4636)<br>[解读与来源](../topics/construct-operationalization.md#ardia-2022-media-climate-concerns) | 在多来源新闻测量中，先检查各媒体的主题与语气分布，有助于减少来源构成变化对聚合指标的影响。 |
 | 2022 · Information Systems Research · 期刊 | [Getting Personal: A Deep Learning Artifact for Text-Based Measurement of Personality](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)<br>[解读与来源](../topics/construct-operationalization.md#yang-2022-deepperson) | 直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。 |
 | 2022 · Management Science · 期刊 | [Measuring Founding Strategy](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4369)<br>[解读与来源](../topics/construct-operationalization.md#guzman-2022-measuring-founding-strategy) | 收录依据是构念到文本距离指标的明确映射及外部预测检验，不仅是创业应用场景。 |
+| 2022 · Journal of Financial Economics · 期刊 | [Real-time price discovery via verbal communication: Method and application to Fedspeak](https://www.sciencedirect.com/science/article/pii/S0304405X21005109)<br>[解读与来源](../topics/construct-operationalization.md#gomez-cram-2022-verbal-price-discovery) | 把语句指向的具体政策变化编码到时间窗口，可与词汇出现或语气指标比较，检验各指标捕捉的信息。 |
 | 2022 · Management Science · 期刊 | [The Opposing Effects of Complexity and Information Content on Uncertainty Dynamics: Evidence from 10-K Filings](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4615)<br>[解读与来源](../topics/construct-operationalization.md#bae-2022-complexity-information) | 说明单一篇幅指标可能混合多种构念，可以通过章节功能、主题和披露后的时间变化来检验区分度。 |
 | 2022 · EMNLP · 主会 | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://aclanthology.org/2022.emnlp-main.731/)<br>[解读与来源](../topics/annotation-and-judgment.md#plank-2022-human-label-variation) | 为主观文本测量为何保留分歧、如何选择标签聚合与评价目标提供概念框架。 |
 | 2022 · Management Science · 期刊 | [“Let Me Get Back to You”—A Machine Learning Approach to Measuring NonAnswers](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4597)<br>[解读与来源](../topics/construct-operationalization.md#barth-2022-nonanswers) | 把回答是否提供所问信息转化为可检查的短语词表，适合研究怎样从问答材料提取信息披露行为。 |

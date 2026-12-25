@@ -2084,6 +2084,36 @@
         "dehaan-2024-ticker-search"
       ],
       "limitations_zh": "回查十篇候选。八篇纳入，一篇资产定价应用未收，一篇早期新闻研究尚待核实文本编码贡献。投资者关注度论文按机构保存的正式排印稿确认在线日期。仅核读出版摘要或部分正文，未复现。"
+    },
+    {
+      "checked_on": "2026-12-25",
+      "source": "EDITH, Wiley, Oxford Academic, INFORMS, ScienceDirect, Crossref and author or institutional manuscripts",
+      "queries": [
+        "regulatory fragmentation",
+        "political polarization in financial news",
+        "cybersecurity risk",
+        "disclosure similarity and future",
+        "real time price discovery via verbal",
+        "use and usefulness of big data",
+        "news as sources of jumps"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 9,
+      "unique_returned_hits": 9,
+      "truncated_queries": 0,
+      "edith_new_included_count": 6,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "kalmenovitz-2025-regulatory-fragmentation",
+        "goldman-2024-financial-news-polarization",
+        "florackis-2022-cybersecurity-risk",
+        "dyer-2023-disclosure-similarity",
+        "gomez-cram-2022-verbal-price-discovery",
+        "chi-2024-alternative-data-analysts"
+      ],
+      "limitations_zh": "九项命中，六项纳入。分散申报渠道和企业特征预测未显示直接文本测量贡献，早期新闻跳跃研究未列为测量基础。两篇 JFE 论文按卷期年归档，四篇的部分方法参考早期版本。未复现。"
     }
   ]
 }

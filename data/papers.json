@@ -7217,6 +7217,355 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "kalmenovitz-2025-regulatory-fragmentation",
+      "title": "Regulatory Fragmentation",
+      "authors": [
+        "Joseph Kalmenovitz",
+        "Michelle Lowry",
+        "Ekaterina Volkova"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "The Journal of Finance",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "监管分散指多家机构共同管辖同一议题。作者从联邦公报识别主题，结合发文机构与企业年报估计企业面临的监管分散程度，报告指标较高的企业往往成本较高。",
+      "relevance_zh": "把监管文本先分主题，再识别每个主题涉及的机构，有助于区分同一问题的多头监管与企业涉及的议题多。",
+      "limitations_zh": "主题粒度影响机构重叠程度，年报提及议题也未必反映实际合规工作量。仅核读摘要及部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "official_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423?af=R",
+      "paper_url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423?af=R",
+      "doi": "10.1111/jofi.13423",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2025-01-30",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423?af=R",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "Wiley 期刊页核对首次发表日及第 80 卷第 2 期，摘要说明监管分散定义和联邦公报来源。"
+        },
+        {
+          "url": "https://www.aeaweb.org/conference/2023/program/paper/7r638aZ5#page=10",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "期刊摘要与美国经济学会保存的早期会议稿第 3 节对照。主题模型、发文机构和 10-K 匹配步骤据会议稿，未逐项核对终稿细节。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "goldman-2024-financial-news-polarization",
+      "title": "Political polarization in financial news",
+      "authors": [
+        "Eitan Goldman",
+        "Nandini Gupta",
+        "Ryan Israelsen"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Journal of Financial Economics",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者把同一家公司的新闻放在两家报纸之间比较，分别测量是否报道与报道时的正面措辞。作者报告，在政治立场更接近的企业上，两种指标都呈现差异，并用跨报社任职的记者样本检查语气变化。",
+      "relevance_zh": "把选材和行文语气拆开，能看出只在已刊文章中统计正面词会遗漏哪些信息。",
+      "limitations_zh": "样本集中在两家美国报纸，报道语气与读者形成的信念仍有距离。仅核读摘要及部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "official_url": "https://www.sciencedirect.com/science/article/pii/S0304405X24000394",
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0304405X24000394",
+      "doi": "10.1016/j.jfineco.2024.103816",
+      "arxiv_id": null,
+      "publication_dates": {
+        "issue_year": 2024,
+        "date_note_zh": "按已核实的正式卷期年归档，首次在线日期未单独确认。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X24000394",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "ScienceDirect 核对 2024 年 5 月第 155 卷、文章号 103816、作者与 DOI。"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X24000394",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "正式论文引言关于报道概率、正面用词和记者换报社的比较。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "florackis-2022-cybersecurity-risk",
+      "title": "Cybersecurity Risk",
+      "authors": [
+        "Chris Florackis",
+        "Christodoulos Louca",
+        "Roni Michaely",
+        "Michael Weber"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "The Review of Financial Studies",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者比较遭受过攻击与其他企业的风险披露，构造公司层面的网络安全风险指标。作者报告，该指标能预测后续攻击，在信息技术行业也较高。",
+      "relevance_zh": "可用行业差异与后续事件分别检查文本分数是否符合预期，以及它能否预测研究关心的事件。",
+      "limitations_zh": "安全事件可能漏报，披露详尽程度也受公司报告习惯影响。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-25",
+      "official_url": "https://doi.org/10.1093/rfs/hhac024",
+      "paper_url": "https://doi.org/10.1093/rfs/hhac024",
+      "doi": "10.1093/rfs/hhac024",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2022-05-14",
+        "issue_year": 2023,
+        "date_note_zh": "2022 年 6 月 20 日校订排版，卷期为 2023 年 1 月。"
+      },
+      "sources": [
+        {
+          "url": "https://doi.org/10.1093/rfs/hhac024",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "Oxford Academic 显示 2022 年 5 月 14 日首发、6 月 20 日校订排版，编入 2023 年第 36 卷第 1 期。"
+        },
+        {
+          "url": "https://doi.org/10.1093/rfs/hhac024",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "期刊摘要说明分组依据、行业差异与未来攻击事件检验。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "dyer-2023-disclosure-similarity",
+      "title": "Disclosure Similarity and Future Stock Return Comovement",
+      "authors": [
+        "Travis A. Dyer",
+        "Darren T. Roulstone",
+        "Andrew Van Buskirk"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者把公司申报文件表示成词向量，按企业对计算余弦相似度，再考察相似程度能否预测未来收益联动。作者报告，这些信息还有助于估计股票对市场的敏感程度。",
+      "relevance_zh": "分析单位是一对公司。构造相似度时需要说明报告配对、文本清理与比较时点，这些决定会影响预测检验。",
+      "limitations_zh": "行业共性与标准化表述都可能提高相似度，预测关联不足以辨认具体传导渠道。仅核读摘要及部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4915",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4915",
+      "doi": "10.1287/mnsc.2023.4915",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-09-19",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4915",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "INFORMS 期刊页核实上线日期，编入 2024 年第 70 卷第 7 期。"
+        },
+        {
+          "url": "https://business.unl.edu/academic-programs/departments/accounting/about/seminar-series/documents/Roulstone.pdf#page=16",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "正式摘要核对预测任务。10-K、10-Q 和余弦相似度依据内布拉斯加大学保存的研讨稿选段，未逐行比较出版版。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "gomez-cram-2022-verbal-price-discovery",
+      "title": "Real-time price discovery via verbal communication: Method and application to Fedspeak",
+      "authors": [
+        "Roberto Gómez-Cram",
+        "Marco Grotteria"
+      ],
+      "authors_complete": true,
+      "year": 2022,
+      "venue": "Journal of Financial Economics",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "研究把美联储记者会的发言按时间对齐到市场数据，识别主席解释新旧声明差异的时段。作者报告，这些时段的价格变动较大，单独看关键词无法完全重现这种关联。",
+      "relevance_zh": "把语句指向的具体政策变化编码到时间窗口，可与词汇出现或语气指标比较，检验各指标捕捉的信息。",
+      "limitations_zh": "问答、交易与其他信息可能在同一窗口内重叠，时间对齐不足以识别单句话的因果效应。仅核读摘要及部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "official_url": "https://www.sciencedirect.com/science/article/pii/S0304405X21005109",
+      "paper_url": "https://www.sciencedirect.com/science/article/pii/S0304405X21005109",
+      "doi": "10.1016/j.jfineco.2021.12.004",
+      "arxiv_id": null,
+      "publication_dates": {
+        "issue_year": 2022,
+        "date_note_zh": "按已核实的正式卷期年归档，首次在线日期未单独确认。"
+      },
+      "sources": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0304405X21005109",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "ScienceDirect 论文索引与出版登记核对第 143 卷第 3 期、993–1025 页。"
+        },
+        {
+          "url": "https://www.hec.edu/sites/default/files/documents/Fedspeak_gg.pdf#page=1",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "正式论文索引正文关于声明变化时段与词汇指标的比较。逐词时间戳和行情对齐另参照 HEC 保存的早期稿摘要。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "chi-2024-alternative-data-analysts",
+      "title": "The Use and Usefulness of Big Data in Finance: Evidence from Financial Analysts",
+      "authors": [
+        "Feng Chi",
+        "Byoung-Hyoun Hwang",
+        "Yaping Zheng"
+      ],
+      "authors_complete": true,
+      "year": 2024,
+      "venue": "Management Science",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "economics",
+        "social-science"
+      ],
+      "summary_zh": "作者先在分析师报告中搜索数据供应商和团队的全称与简称，再阅读附近段落，判断报告是否真的使用了替代数据。作者报告，披露使用这些数据的分析师预测往往更准确。",
+      "relevance_zh": "把关键词命中与人工确认分成两步，可以查出仅仅提到供应商造成的误判。",
+      "limitations_zh": "供应商名单之外的数据和未披露的使用行为可能漏计，预测差异也可能来自分析师本身。仅核读摘要及部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-25",
+      "official_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02659",
+      "paper_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02659",
+      "doi": "10.1287/mnsc.2022.02659",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2024-09-17",
+        "issue_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02659",
+          "purpose": "publication",
+          "checked_on": "2026-12-25",
+          "note_zh": "INFORMS 期刊页核实 2024 年 9 月 17 日上线、2025 年第 71 卷第 6 期。"
+        },
+        {
+          "url": "https://www.bhwang.com/pdf/big-data.pdf#page=10",
+          "purpose": "content",
+          "checked_on": "2026-12-25",
+          "note_zh": "正式摘要核实研究对象。关键词及人工上下文复核步骤来自作者网站稿第 10 页，未假定所有版本细节相同。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -7551,7 +7900,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 69,
+    "edith_included_count": 75,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -7815,6 +8164,18 @@
         "dehaan-2024-ticker-search"
       ],
       "scope_zh": "复核历史候选，新增八项文本指标研究，涵盖历史观念、技术扩散、企业披露、新闻与搜索意图。"
+    },
+    {
+      "checked_on": "2026-12-25",
+      "added_ids": [
+        "kalmenovitz-2025-regulatory-fragmentation",
+        "goldman-2024-financial-news-polarization",
+        "florackis-2022-cybersecurity-risk",
+        "dyer-2023-disclosure-similarity",
+        "gomez-cram-2022-verbal-price-discovery",
+        "chi-2024-alternative-data-analysts"
+      ],
+      "scope_zh": "新增六篇，涵盖监管议题、媒体选材、风险披露、文本相似度、发言时间对齐与替代数据使用。"
     }
   ]
 }
