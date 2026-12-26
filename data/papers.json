@@ -7566,6 +7566,242 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "sachdeva-2026-rating-raters",
+      "title": "Rating the Raters: Rasch Measurement Theory for LLM Evaluation",
+      "authors": [
+        "Pratik S. Sachdeva",
+        "Nathan Boudol"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者把仇恨言论语料上的有序评分拆成多个测量因素，比较人和模型的评分严厉程度、对不同题项的反应及量表使用习惯。作者发现，改变题目顺序或评论所指群体后，各评分者的反应也有差别。",
+      "relevance_zh": "多面向 Rasch 模型可以分别检查评分者和题项的差异，帮助判断两个标注来源的分数能否共用一个尺度。",
+      "limitations_zh": "证据来自特定语料与题项。换用新的构念和评分规范时，需要重新检验量表拟合。核读摘要和部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.735/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.735.pdf",
+      "doi": "10.18653/2026.emnlp-main.735",
+      "arxiv_id": "2608.27463",
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.735/",
+          "purpose": "publication",
+          "checked_on": "2026-12-26",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会、作者、DOI 与页码 17056–17072。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.735.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-26",
+          "note_zh": "出版摘要和正式 PDF 第 2 页关于评论语料、问序与目标群体的研究设计。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "hossain-2026-annotation-failures",
+      "title": "Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries",
+      "authors": [
+        "Nahid Hossain",
+        "Siam Rahman Karip",
+        "Md Faisal Kabir",
+        "Swakkhar Shatabda",
+        "Salekul Islam"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs"
+      ],
+      "summary_zh": "研究比较开放权重模型的文本分类错误，梳理把无害文本误报为有害、压缩强度差异和偏向蕴含判断等模式。作者发现，在多种提示共享同一偏差的任务上，筛选一致回答仍会留下系统性错误。",
+      "relevance_zh": "把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。",
+      "limitations_zh": "诊断依赖输出概率与运行精度，量化部署或更换标签体系后需要重新校验。核读摘要和部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.2037/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.2037.pdf",
+      "doi": "10.18653/2026.emnlp-main.2037",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2037/",
+          "purpose": "publication",
+          "checked_on": "2026-12-26",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会、作者、DOI 与页码 46409–46466。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2037.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-26",
+          "note_zh": "出版摘要和正式 PDF 第 9 页关于数值精度和诊断指标的局限。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "roy-2026-premise",
+      "title": "PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges",
+      "authors": [
+        "Swastik Roy",
+        "Rajkumar Pujari",
+        "Tharindu Kumarage",
+        "Charith Peris",
+        "Rahul Gupta",
+        "Anna Rumshisky",
+        "Pradeep Natarajan",
+        "Venkatesh Saligrama"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs"
+      ],
+      "summary_zh": "PReMISE 从人类成对偏好中提取评分规则，分开检查规则结构、评分一致性、偏好拟合与对投机答案的抵抗力。作者报告，按不同目标修改规则时，偏好匹配和抗投机表现的变化并不相同。",
+      "relevance_zh": "把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。",
+      "limitations_zh": "评价受人类偏好样本和所选评判模型限制，拟合偏好不足以证明答案真实。仅核读摘要，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-26",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.2653/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.2653/",
+      "doi": "10.18653/2026.emnlp-main.2653",
+      "arxiv_id": "2605.30803",
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2653/",
+          "purpose": "publication",
+          "checked_on": "2026-12-26",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会、作者、DOI 与页码 60382–60406。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2653/",
+          "purpose": "content",
+          "checked_on": "2026-12-26",
+          "note_zh": "核读正式出版摘要中的评分框架、比较条件和评价指标。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "kuznetsov-2026-review-quality",
+      "title": "Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time",
+      "authors": [
+        "Ilia Kuznetsov",
+        "Rohan Kumar Nayak",
+        "Alla Rozovskaya",
+        "Iryna Gurevych"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者把审稿质量拆成对作者和编辑的多项用途，比较语言模型评分与轻量文本指标，并用人工标注检查代理指标。作者报告，按这些指标估计的质量中位数没有呈现一致下降。",
+      "relevance_zh": "跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。",
+      "limitations_zh": "不同会议对审稿内容的要求可能变化。人工对照不能消除维度权重选择带来的不确定性。核读摘要和部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-26",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.1273/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.1273.pdf",
+      "doi": "10.18653/2026.emnlp-main.1273",
+      "arxiv_id": "2601.15172",
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1273/",
+          "purpose": "publication",
+          "checked_on": "2026-12-26",
+          "note_zh": "ACL Anthology 核实 EMNLP 2026 主会、作者、DOI 与页码 29017–29056。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.1273.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-26",
+          "note_zh": "出版摘要和正式 PDF 第 9 页关于指标聚合与人工评价的局限。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "science-of-science-papers",
+          "id": "kuznetsov-2026-review-quality",
+          "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -8176,6 +8412,16 @@
         "chi-2024-alternative-data-analysts"
       ],
       "scope_zh": "新增六篇，涵盖监管议题、媒体选材、风险披露、文本相似度、发言时间对齐与替代数据使用。"
+    },
+    {
+      "checked_on": "2026-12-26",
+      "added_ids": [
+        "sachdeva-2026-rating-raters",
+        "hossain-2026-annotation-failures",
+        "roy-2026-premise",
+        "kuznetsov-2026-review-quality"
+      ],
+      "scope_zh": "新增四篇 EMNLP 主会论文，涵盖评分尺度、自动标注失误、评分规则与审稿质量。"
     }
   ]
 }

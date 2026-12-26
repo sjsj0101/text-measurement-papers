@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（48 篇）
+## 主目录（49 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -14,6 +14,7 @@
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
 | 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](../topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
+| 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](../topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
 | 2025 · The Quarterly Journal of Economics · 期刊 | [Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis](https://academic.oup.com/qje/article/141/1/263/8361686)<br>[解读与来源](../topics/construct-operationalization.md#almelhem-2025-enlightenment) | 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。 |
@@ -150,6 +151,30 @@
 **年份与版本说明：** 首次在线：2026-07-21；卷期年：2026
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性 · 测量误差与下游推断
+
+<a id="roy-2026-premise"></a>
+### PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges
+
+**2026 · EMNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Swastik Roy; Rajkumar Pujari; Tharindu Kumarage; Charith Peris; Rahul Gupta; Anna Rumshisky; Pradeep Natarajan; Venkatesh Saligrama
+
+**研究内容：** PReMISE 从人类成对偏好中提取评分规则，分开检查规则结构、评分一致性、偏好拟合与对投机答案的抵抗力。作者报告，按不同目标修改规则时，偏好匹配和抗投机表现的变化并不相同。
+
+**为什么读：** 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。
+
+**适用条件与限制：** 评价受人类偏好样本和所选评判模型限制，拟合偏好不足以证明答案真实。仅核读摘要，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-26。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.emnlp-main.2653/)：ACL Anthology 核实 EMNLP 2026 主会、作者、DOI 与页码 60382–60406。（2026-12-26）
+- [content](https://aclanthology.org/2026.emnlp-main.2653/)：核读正式出版摘要中的评分框架、比较条件和评价指标。（2026-12-26）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
 
 <a id="buschken-2025-formative-reflective-topics"></a>
 ### Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights
@@ -1304,6 +1329,7 @@
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
+| 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](../topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Does Finance Benefit Society? A Language Embedding Approach](https://academic.oup.com/rfs/article/39/5/1227/8045328)<br>[解读与来源](../topics/validation-and-comparability.md#jha-2025-finance-sentiment) | 展示如何用语义表示构造跨语言、跨时期的态度指标，以及为什么需要从语料内外分别验证。 |

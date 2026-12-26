@@ -2114,6 +2114,33 @@
         "chi-2024-alternative-data-analysts"
       ],
       "limitations_zh": "九项命中，六项纳入。分散申报渠道和企业特征预测未显示直接文本测量贡献，早期新闻跳跃研究未列为测量基础。两篇 JFE 论文按卷期年归档，四篇的部分方法参考早期版本。未复现。"
+    },
+    {
+      "checked_on": "2026-12-26",
+      "source": "EDITH, INFORMS, MIS Quarterly, Journal of Political Economy, ACL Anthology and Crossref",
+      "queries": [
+        "social media sponsorship",
+        "textual measures",
+        "textual measure of",
+        "text classification model",
+        "dictionary based approach",
+        "text as data"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 4,
+      "unique_returned_hits": 4,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 4,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "sachdeva-2026-rating-raters",
+        "hossain-2026-annotation-failures",
+        "roy-2026-premise",
+        "kuznetsov-2026-review-quality"
+      ],
+      "limitations_zh": "EDITH 四项中，立法条款研究已收，赞助披露应用及 2021 年首发的新闻需求研究未收，创作者匹配研究仍需确认文本输入。另定向核实 EMNLP 评分、标注和构念测量论文四篇。PReMISE 仅核读摘要，其他三篇另核读部分正文。未复现。"
     }
   ]
 }
