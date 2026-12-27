@@ -233,12 +233,13 @@
 
 **主题：** 测量误差与下游推断 · 测量验证与可比性
 
-## 补充（4 篇）
+## 补充（5 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · SSRN · 预印本 | [Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538)<br>[解读与来源](../topics/measurement-error-and-inference.md#nagel-2026-completions-not-convictions) | 为生成变量的测量有效性与下游推断提供边界案例：回答看似合理，不等于保留目标群体的分布或变量关系。研究重点是生成预期的代理有效性，距从既有文本提取研究构念仍有一步，因此作为邻近测量方法列入补充，并与测量验证主题交叉阅读。 |
 | 2026 · arXiv · 预印本 | [Counting Under Disagreement: Dollar-Weighted Measurement, Selective Machine Labelling and Budgeted Human Review from Disagreeing AI Readers of Administrative Text](https://arxiv.org/abs/2611.13215)<br>[解读与来源](../topics/measurement-error-and-inference.md#koomullil-2026-counting-disagreement) | 直接连接文本标签误差、总体加权估计和人工验证样本的选择，说明标注准确率、金额误差与区间有效性不是同一评价目标。 |
+| 2026 · SSRN · 预印本 | [Generative Measurement Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858)<br>[解读与来源](../topics/measurement-error-and-inference.md#li-2026-generative-measurement-systems) | 以众筹项目披露的执行与履约风险为例，几套评分即使彼此一致，也可能共享同一种误差。本文展示了如何用受控案例检查这些评分反映目标特征的程度，以及共享误差怎样影响风险与融资成功之间的估计关系。 |
 | 2026 · arXiv · 预印本 | [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](https://arxiv.org/abs/2609.27686)<br>[解读与来源](../topics/measurement-error-and-inference.md#michler-2026-mining-meaning) | 直接检验文本抽取误差是否改变研究结论，说明测量验证需要对应最终变量与推断的粒度。 |
 | 2018 · The Annals of Applied Statistics · 期刊 | [Statistical paradises and paradoxes in big data (I): Law of large populations, big data paradox, and the 2016 US presidential election](https://doi.org/10.1214/18-AOAS1161SF)<br>[解读与来源](../topics/measurement-error-and-inference.md#meng-2018-big-data-paradox) | 作为辅助统计背景，帮助区分增加可编码文本数量与改善目标总体覆盖；低标注成本本身不是代表性证据。 |
 
@@ -294,6 +295,33 @@
 **年份与版本说明：** first_preprint：2026-11-09
 
 **主题：** 测量误差与下游推断 · 文本标注与人工判断 · 人机协作与使用条件
+
+<a id="li-2026-generative-measurement-systems"></a>
+### Generative Measurement Systems
+
+**2026 · SSRN · 预印本** · 预印本／工作论文 · 补充
+
+**作者：** Kun Li; Lin Hu; Bin Gu
+
+**研究内容：** 多种大语言模型评分流程读取同一份文本时，可能一起高估或低估某个难以直接观察的特征。作者让各流程同时评估真实文本和研究者预先设定特征水平的校准案例，估计各项评分的响应方向和误差相关性，再校正后续回归系数。作者报告，在已知真实系数的模拟和受控测试中，校正后的估计接近真值。
+
+**为什么读：** 以众筹项目披露的执行与履约风险为例，几套评分即使彼此一致，也可能共享同一种误差。本文展示了如何用受控案例检查这些评分反映目标特征的程度，以及共享误差怎样影响风险与融资成功之间的估计关系。
+
+**适用条件与限制：** 校准案例中的误差关系能否用于真实文本，需要结合应用场景检验。Kickstarter 项目披露的风险程度缺少可直接核对的真值。作者用留出的评分数据检查模型预测的相关性，这一步无法直接验证回归系数或确立因果关系。本轮仅核读摘要和书目。
+
+**本轮证据：** 摘要；核验日期 2026-12-28。未独立复现实验。
+
+**来源：**
+
+- [publication](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858)：SSRN 索引记录列出题名、三位作者和首次发布日。原始页面与全文未能直接打开。（2026-12-28）
+- [content](https://api.crossref.org/works/10.2139/ssrn.7441858)：读取出版方提交的摘要与注册信息，核对作者顺序、DOI、预印本类型、校准方法、受控测试及众筹应用。（2026-12-28）
+- [metadata](https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214)：WISE 2026 官方议程在 12 月 17 日第 2 场第 3 分会列出同题报告。议程中的作者顺序与 SSRN 有别，书目按 SSRN 和 Crossref 登记顺序排列。（2026-12-28）
+
+**年份与版本说明：** 预印本首发：2026-09-11
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml)
+
+**主题：** 测量误差与下游推断 · 测量验证与可比性
 
 <a id="michler-2026-mining-meaning"></a>
 ### Mining Meaning: Measurement Error in AI-Assisted Literature Reviews

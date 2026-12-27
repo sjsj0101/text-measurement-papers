@@ -6,7 +6,7 @@
 
 本目录围绕构念、文本编码和测量验证组织文献；LLM统计目录侧重统计与因果方法，量化目录要求直接投资决策贡献，科研Agent目录侧重科研系统，Science of Science目录侧重科研行为与制度。允许同一论文服务于不同阅读问题。
 
-本轮直接识别到 **12 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
+本轮直接识别到 **13 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
 
 | 本目录条目 | 其他目录与稳定 ID |
 | --- | --- |
@@ -20,6 +20,7 @@
 | [Prediction-powered inference](../topics/measurement-error-and-inference.md#angelopoulos-2023-prediction-powered-inference) | [good_llm_stats_papers · w-38a49de3cebf](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 | [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](../topics/validation-and-comparability.md#leger-2026-survey-response-audit) | [good_llm_stats_papers · w-f23a45000c4d](https://github.com/sjsj0101/good_llm_stats_papers) |
 | [Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?](../topics/measurement-error-and-inference.md#nagel-2026-completions-not-convictions) | [good_llm_stats_papers · w-80fc1332fb32](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
+| [Generative Measurement Systems](../topics/measurement-error-and-inference.md#li-2026-generative-measurement-systems) | [good_llm_stats_papers · w-4b47900b3ca3](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 | [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](../topics/measurement-error-and-inference.md#michler-2026-mining-meaning) | [good_llm_stats_papers · w-6e55bab55811](https://github.com/sjsj0101/good_llm_stats_papers) |
 | [Collaborating with Generative AI in Consumer Culture Research](../topics/human-ai-workflows.md#epp-2025-genai-consumer-culture) | [good_llm_stats_papers · w-5dc6f3e41809](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml) |
 

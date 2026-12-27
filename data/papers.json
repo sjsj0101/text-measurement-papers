@@ -8174,6 +8174,75 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "li-2026-generative-measurement-systems",
+      "title": "Generative Measurement Systems",
+      "authors": [
+        "Kun Li",
+        "Lin Hu",
+        "Bin Gu"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "SSRN",
+      "publication_type": "preprint",
+      "track": "preprint",
+      "publication_status": "preprint",
+      "collection": "supplement",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "is",
+        "statistics",
+        "social-science"
+      ],
+      "summary_zh": "多种大语言模型评分流程读取同一份文本时，可能一起高估或低估某个难以直接观察的特征。作者让各流程同时评估真实文本和研究者预先设定特征水平的校准案例，估计各项评分的响应方向和误差相关性，再校正后续回归系数。作者报告，在已知真实系数的模拟和受控测试中，校正后的估计接近真值。",
+      "relevance_zh": "以众筹项目披露的执行与履约风险为例，几套评分即使彼此一致，也可能共享同一种误差。本文展示了如何用受控案例检查这些评分反映目标特征的程度，以及共享误差怎样影响风险与融资成功之间的估计关系。",
+      "limitations_zh": "校准案例中的误差关系能否用于真实文本，需要结合应用场景检验。Kickstarter 项目披露的风险程度缺少可直接核对的真值。作者用留出的评分数据检查模型预测的相关性，这一步无法直接验证回归系数或确立因果关系。本轮仅核读摘要和书目。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-28",
+      "official_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858",
+      "doi": "10.2139/ssrn.7441858",
+      "arxiv_id": null,
+      "publication_dates": {
+        "preprint_date": "2026-09-11"
+      },
+      "sources": [
+        {
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858",
+          "purpose": "publication",
+          "checked_on": "2026-12-28",
+          "note_zh": "SSRN 索引记录列出题名、三位作者和首次发布日。原始页面与全文未能直接打开。"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.2139/ssrn.7441858",
+          "purpose": "content",
+          "checked_on": "2026-12-28",
+          "note_zh": "读取出版方提交的摘要与注册信息，核对作者顺序、DOI、预印本类型、校准方法、受控测试及众筹应用。"
+        },
+        {
+          "url": "https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214",
+          "purpose": "metadata",
+          "checked_on": "2026-12-28",
+          "note_zh": "WISE 2026 官方议程在 12 月 17 日第 2 场第 3 分会列出同题报告。议程中的作者顺序与 SSRN 有别，书目按 SSRN 和 Crossref 登记顺序排列。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-4b47900b3ca3",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -8223,11 +8292,12 @@
     {
       "id": "inference",
       "title": "从生成变量到回归推断",
-      "description_zh": "沿个体误分类、聚合误差和验证标签的推断用途阅读；最后用生成预期代理人类测量的案例检查任务特有假设。",
+      "description_zh": "先看个体误分类、聚合误差和多项评分的共同误差如何影响回归，再看验证标签的用途，最后用生成预期的案例检查推断所需的假设。",
       "paper_ids": [
         "yang-2018-mind-the-gap",
         "qiao-2021-misclassification-bias",
         "qiao-2025-aggregated-measurement-error",
+        "li-2026-generative-measurement-systems",
         "egami-2023-imperfect-surrogates",
         "angelopoulos-2023-prediction-powered-inference",
         "nagel-2026-completions-not-convictions"
@@ -8806,6 +8876,13 @@
         "packard-2023-language-evolution"
       ],
       "scope_zh": "新增五篇关于连续构念、标注差异、报告质量与因果表述的研究，另补充一篇消费语言综述。"
+    },
+    {
+      "checked_on": "2026-12-28",
+      "added_ids": [
+        "li-2026-generative-measurement-systems"
+      ],
+      "scope_zh": "补充收录 Generative Measurement Systems，讨论多种文本测量流程共享误差时的校准与回归推断。"
     }
   ]
 }

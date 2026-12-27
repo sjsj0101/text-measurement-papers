@@ -2170,6 +2170,35 @@
         "packard-2023-language-evolution"
       ],
       "limitations_zh": "EDITH 六项中，三篇已收，两篇领域应用未收，一篇消费语言研究综述作为补充。另从 ACL Anthology 收录三篇主会、两篇 Findings 论文。标签与解释差异研究仅核读摘要，其他论文核读摘要与部分正文。未复现。"
+    },
+    {
+      "checked_on": "2026-12-28",
+      "source": "EDITH, SSRN indexed abstract, Crossref registration and abstract, WISE 2026 program",
+      "queries": [
+        "\"Generative Measurement Systems\"",
+        "\"Generative Measurement\" AND \"construct\"",
+        "\"Kun Li\" AND \"Lin Hu\" AND \"Bin Gu\"",
+        "\"calibration bank\" AND \"measurement\"",
+        "\"LLM\" AND \"construct loadings\""
+      ],
+      "identity_cross_check": {
+        "title_like": "%generative%measurement%system%",
+        "doi": "10.2139/ssrn.7441858",
+        "hit_count": 0
+      },
+      "year_from": null,
+      "year_to": null,
+      "journal_filter": null,
+      "summed_query_hits": 0,
+      "unique_returned_hits": 0,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 0,
+      "web_new_supplement_count": 1,
+      "added_ids": [
+        "li-2026-generative-measurement-systems"
+      ],
+      "limitations_zh": "EDITH 全部期刊和年份的元数据定向查询均成功，未命中。按 SSRN 和 Crossref 的预印本记录纳入，WISE 议程只用于核对身份。仅读摘要，未复现。"
     }
   ]
 }

@@ -57,3 +57,11 @@
 本轮重新查询当前EDITH文献库的全部配置期刊与年份：四项FTS元数据查询分别为`"Completions" AND "Convictions"`、`"LLM Outputs" AND "Human Expectations"`、`"LLM Probabilities" AND "Human Beliefs"`及`"Nagel" AND "Tseng" AND "Xiu"`，另按题名片段和DOI核对。查询全部成功、零命中、无截断，EDITH最终纳入0篇；经网络来源核验的跨库候选纳入1篇。此次定向身份查询不改变基础快照、累计EDITH收录数或历史覆盖缺口；公开记录见[增量检索摘要](../data/search-log.json)。
 
 [SSRN原始记录](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538)的可读检索内容支持当前题名、三位作者、DOI、2026-08-13首发及2026-11-09修订；直接访问返回403。[Chicago Booth官方页](https://www.chicagobooth.edu/research/fama-miller/finance-research/working-papers/2026/completions-not-convictions)交叉确认当前摘要与工作论文身份。本轮证据限于摘要与书目，未取得最新修订版全文或确认正式录用，未复现实验；继承的旧题名仅用于版本去重，不把旧稿局部阅读当作新版全文证据。
+
+## 2026-12-28 多项文本评分的共同误差
+
+将 [Generative Measurement Systems](../topics/measurement-error-and-inference.md#li-2026-generative-measurement-systems) 收入补充文献，放在“测量误差与下游推断”主题。几套评分流程使用同一份文本时，误差可能相关。该研究用受控案例考察评分如何随目标特征变化，再将校准信息用于真实样本的回归分析。
+
+[SSRN 索引记录](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858)列出 2026 年 9 月 11 日首发。[Crossref 注册信息与摘要](https://api.crossref.org/works/10.2139/ssrn.7441858)确认预印本类型与署名顺序。[WISE 2026 议程](https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214)列出同题报告，三位作者的排列顺序有别。按 SSRN 版本计为一项研究。全文未取得，短评依据摘要，未复现实验。
+
+本轮在 EDITH 全部期刊与年份中执行五项元数据查询，另核对题名和 DOI，均成功且无命中。EDITH 纳入 0 篇，网络核验后新增 1 篇补充。[检索摘要](../data/search-log.json)记录了查询条件和结果。
