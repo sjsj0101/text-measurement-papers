@@ -7802,6 +7802,378 @@
           "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
         }
       ]
+    },
+    {
+      "id": "licht-2025-scalar-constructs",
+      "title": "Measuring scalar constructs in social science with LLMs",
+      "authors": [
+        "Hauke Licht",
+        "Rupak Sarkar",
+        "Patrick Y. Wu",
+        "Pranav Goel",
+        "Niklas Stoehr",
+        "Elliott Ash",
+        "Alexander Miserlis Hoyle"
+      ],
+      "authors_complete": true,
+      "year": 2025,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者用政治学文本比较直接打分、成对比较、按分数词元概率加权和微调。直接打分容易堆在少数数字上。作者报告，成对比较有所改善，而在所测数据上按概率加权的分数表现更好。",
+      "relevance_zh": "测量情绪强度等连续概念时，可以把排序是否合理与分数是否堆积拆开检查，重点复核评分方法分歧最大的文本对。",
+      "limitations_zh": "概率加权需要获得候选分数的输出概率，换语料和构念后仍要用人工判断校验。核读摘要与部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "official_url": "https://aclanthology.org/2025.emnlp-main.1635/",
+      "paper_url": "https://aclanthology.org/2025.emnlp-main.1635.pdf",
+      "doi": "10.18653/v1/2025.emnlp-main.1635",
+      "arxiv_id": "2509.03116",
+      "publication_dates": {
+        "conference_year": 2025
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2025.emnlp-main.1635/",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 及页码 32144–32171。"
+        },
+        {
+          "url": "https://aclanthology.org/2025.emnlp-main.1635.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "核读正式摘要和 PDF 附录 C 第 17 页关于分数冲突样本的人工配对检验。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "kunilovskaya-2026-annotation-reporting",
+      "title": "Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025",
+      "authors": [
+        "Maria Kunilovskaya",
+        "Gagan Bhatia",
+        "Lisa Sophie Albertelli",
+        "Yanran Chen",
+        "Christian Greisinger",
+        "Lotta Kiefer",
+        "Christoph Leiter",
+        "Subhadeep Roy",
+        "Tewodros Achamaleh Bizuneh",
+        "Muhammad Arslan Manzoor",
+        "Sebastian Pohl",
+        "Yufang Hou",
+        "Steffen Eger"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "论文提出标注过程的报告清单，先用人工裁决的样本检验模型抽取，再统计不同任务中哪些信息经常缺失。作者发现，人员训练、语言能力和分歧处理等内容常交代不足。",
+      "relevance_zh": "可按任务核对评判者的资格、培训与裁决程序，判断两批标签是否有足够依据合并。",
+      "limitations_zh": "报告不完整与操作不到位是两个问题。部分分类需要解释含糊文字，自动抽取也可能误判。核读摘要与部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.396/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.396.pdf",
+      "doi": "10.18653/2026.emnlp-main.396",
+      "arxiv_id": "2606.02255",
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.396/",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 及页码 9085–9120。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.396.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "核读正式摘要和 PDF 第 9 页的报告分类体系局限。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "science-of-science-papers",
+          "id": "kunilovskaya-2026-annotation-reporting",
+          "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
+        }
+      ]
+    },
+    {
+      "id": "kulmizev-2026-label-variation",
+      "title": "Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference",
+      "authors": [
+        "Artur Kulmizev",
+        "Erika Lombart",
+        "Patrick Watrin",
+        "Marie-Catherine de Marneffe"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ACL",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs"
+      ],
+      "summary_zh": "作者让模型按人类标注指引判断文本蕴含关系，比较调整采样参数、改变同系列模型规模和混合不同模型。模型集成有时能接近人类标签分布，但具体分歧和解释风格仍有差别。",
+      "relevance_zh": "评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。",
+      "limitations_zh": "证据来自自然语言推断任务。模型输出变化未必能代表人群的真实意见差异。仅核读摘要，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-27",
+      "official_url": "https://aclanthology.org/2026.acl-long.752/",
+      "paper_url": "https://aclanthology.org/2026.acl-long.752/",
+      "doi": "10.18653/v1/2026.acl-long.752",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.acl-long.752/",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "ACL Anthology 核对 ACL 主会、作者、DOI 及页码 16526–16543。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.acl-long.752/",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "核读出版摘要中的采样方式与判断差异。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "ke-2026-annotator-consistency",
+      "title": "Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge",
+      "authors": [
+        "Xiaopeng Ke",
+        "Zhixin Wang",
+        "Xuebo Liu",
+        "Xinyu Ma",
+        "Xing Zheng",
+        "Bowen Song",
+        "Weiqiang Wang",
+        "Min Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "publication_type": "conference-paper",
+      "track": "findings",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs"
+      ],
+      "summary_zh": "研究保留同一条样本的多份人工标签，比较模型与人类判断分布的一致程度。作者报告，从正反反馈提炼判别规则的多智能体流程，在所测任务中更贴近人工标注。",
+      "relevance_zh": "可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。",
+      "limitations_zh": "现有基准只覆盖部分任务，长文本和开放式专家判断的表现有待验证。核读摘要与部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "official_url": "https://aclanthology.org/2026.findings-emnlp.1182/",
+      "paper_url": "https://aclanthology.org/2026.findings-emnlp.1182.pdf",
+      "doi": "10.18653/2026.findings-emnlp.1182",
+      "arxiv_id": "2610.32415",
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1182.bib",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "单篇网页未能直读。核对 EMNLP Findings 正式 BibTeX 记录和论文 PDF 首页，24970–25003 页。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.1182.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "核读正式摘要和 PDF 首页和第 9 页的基准覆盖限制。"
+        },
+        {
+          "url": "https://aclanthology.org/volumes/2026.findings-emnlp/",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "官方分卷目录核对题名、署名和摘要。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "ko-2026-causal-conclusions",
+      "title": "Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation",
+      "authors": [
+        "Young Soo Ko",
+        "Nadia Sharief",
+        "Xuan Lu"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "publication_type": "conference-paper",
+      "track": "findings",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "研究把论文摘要是否陈述因果结论编码成标签。作者按学科和提示方式检查人工参照下的错误，发现模型会把部分非因果摘要判为因果，且误差随领域变化。",
+      "relevance_zh": "若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。",
+      "limitations_zh": "只检查英文摘要，结果无法代表正文中完整的论证，也无法判定因果识别是否成立。核读摘要与部分正文，未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-27",
+      "official_url": "https://aclanthology.org/2026.findings-emnlp.597/",
+      "paper_url": "https://aclanthology.org/2026.findings-emnlp.597.pdf",
+      "doi": "10.18653/2026.findings-emnlp.597",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.597/",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "ACL Anthology 核对 EMNLP Findings、作者、DOI 及页码 12592–12609。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.597.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "核读正式摘要和 PDF 第 9 页关于英文摘要范围的说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-47a9bc98706c",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml"
+        }
+      ]
+    },
+    {
+      "id": "packard-2023-language-evolution",
+      "title": "The Emergence and Evolution of Consumer Language Research",
+      "authors": [
+        "Grant Packard",
+        "Jonah Berger"
+      ],
+      "authors_complete": true,
+      "year": 2023,
+      "venue": "Journal of Consumer Research",
+      "publication_type": "review",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "marketing"
+      ],
+      "summary_zh": "作者梳理消费语言研究如何从修辞等宽泛概念走向更细的语言特征，又从单向广告扩展到顾客与服务人员的对话。",
+      "relevance_zh": "选择研究单位时，可检查要测的是孤立词句、说话方式还是交谈双方的互动。作为确定编码对象的背景综述，列入补充。",
+      "limitations_zh": "文章提供领域梳理，具体量表和文本指标仍需单独验证。仅核读摘要和出版记录，未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2026-12-27",
+      "official_url": "https://doi.org/10.1093/jcr/ucad013",
+      "paper_url": "https://doi.org/10.1093/jcr/ucad013",
+      "doi": "10.1093/jcr/ucad013",
+      "arxiv_id": null,
+      "publication_dates": {
+        "published_online": "2023-02-17",
+        "issue_year": 2024
+      },
+      "sources": [
+        {
+          "url": "https://doi.org/10.1093/jcr/ucad013",
+          "purpose": "publication",
+          "checked_on": "2026-12-27",
+          "note_zh": "Oxford Academic 列明 2023 年 2 月 17 日首次上线，编入 2024 年第 51 卷第 1 期。"
+        },
+        {
+          "url": "https://doi.org/10.1093/jcr/ucad013",
+          "purpose": "content",
+          "checked_on": "2026-12-27",
+          "note_zh": "期刊摘要对研究单位、传播方向与交流方式变化的回顾。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "edith",
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -8136,7 +8508,7 @@
     "query_count": 74,
     "summed_query_hits": 263,
     "unique_returned_hits": 180,
-    "edith_included_count": 75,
+    "edith_included_count": 76,
     "edith_new_included_count": 4,
     "truncated_queries": 1
   },
@@ -8422,6 +8794,18 @@
         "kuznetsov-2026-review-quality"
       ],
       "scope_zh": "新增四篇 EMNLP 主会论文，涵盖评分尺度、自动标注失误、评分规则与审稿质量。"
+    },
+    {
+      "checked_on": "2026-12-27",
+      "added_ids": [
+        "licht-2025-scalar-constructs",
+        "kunilovskaya-2026-annotation-reporting",
+        "kulmizev-2026-label-variation",
+        "ke-2026-annotator-consistency",
+        "ko-2026-causal-conclusions",
+        "packard-2023-language-evolution"
+      ],
+      "scope_zh": "新增五篇关于连续构念、标注差异、报告质量与因果表述的研究，另补充一篇消费语言综述。"
     }
   ]
 }

@@ -6,11 +6,13 @@
 
 比较教师标签、独立人工判断及分歧来源，区分复制教师和测量目标构念。
 
-## 主目录（9 篇）
+## 主目录（11 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP Findings · Findings | [Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)<br>[解读与来源](../topics/annotation-and-judgment.md#ke-2026-annotator-consistency) | 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
+| 2026 · ACL · 主会 | [Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference](https://aclanthology.org/2026.acl-long.752/)<br>[解读与来源](../topics/annotation-and-judgment.md#kulmizev-2026-label-variation) | 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。 |
 | 2026 · EMNLP · 主会 | [Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries](https://aclanthology.org/2026.emnlp-main.2037/)<br>[解读与来源](../topics/annotation-and-judgment.md#hossain-2026-annotation-failures) | 把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。 |
 | 2025 · MIS Quarterly · 期刊 | [Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning](https://aisel.aisnet.org/misq/vol49/iss3/12/)<br>[解读与来源](../topics/annotation-and-judgment.md#liu-2025-fastsr) | 为高专业知识、少量标签场景的文本变量提取提供专家参与和多任务设计案例。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](../topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
@@ -20,6 +22,31 @@
 | 2022 · EMNLP · 主会 | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://aclanthology.org/2022.emnlp-main.731/)<br>[解读与来源](../topics/annotation-and-judgment.md#plank-2022-human-label-variation) | 为主观文本测量为何保留分歧、如何选择标签聚合与评价目标提供概念框架。 |
 | 1991 · Journal of Consumer Research · 期刊 | [Content-Analysis Research: An Examination of Applications with Directives for Improving Research Reliability and Objectivity](https://academic.oup.com/jcr/article/18/2/243/1786851)<br>[解读与来源](../topics/annotation-and-judgment.md#kolbe-1991-content-analysis) | 为人工标注基准和编码流程的质量控制提供基础，提醒自动化测量也不能忽略参照标签的形成过程。 |
 
+
+<a id="ke-2026-annotator-consistency"></a>
+### Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge
+
+**2026 · EMNLP Findings · Findings** · 会议论文 · 主目录
+
+**作者：** Xiaopeng Ke; Zhixin Wang; Xuebo Liu; Xinyu Ma; Xing Zheng; Bowen Song; Weiqiang Wang; Min Zhang
+
+**研究内容：** 研究保留同一条样本的多份人工标签，比较模型与人类判断分布的一致程度。作者报告，从正反反馈提炼判别规则的多智能体流程，在所测任务中更贴近人工标注。
+
+**为什么读：** 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。
+
+**适用条件与限制：** 现有基准只覆盖部分任务，长文本和开放式专家判断的表现有待验证。核读摘要与部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.findings-emnlp.1182.bib)：单篇网页未能直读。核对 EMNLP Findings 正式 BibTeX 记录和论文 PDF 首页，24970–25003 页。（2026-12-27）
+- [content](https://aclanthology.org/2026.findings-emnlp.1182.pdf)：核读正式摘要和 PDF 首页和第 9 页的基准覆盖限制。（2026-12-27）
+- [publication](https://aclanthology.org/volumes/2026.findings-emnlp/)：官方分卷目录核对题名、署名和摘要。（2026-12-27）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
 
 <a id="chua-2026-hidden-consensus"></a>
 ### Hidden Consensus: Preference-Validity Compression in Human Feedback
@@ -44,6 +71,30 @@
 **年份与版本说明：** 会议年：2026；日期说明：正式论文集标注2026年11月，未猜填精确在线发表日。
 
 **主题：** 文本标注与人工判断 · 测量验证与可比性 · 构念定义与操作化
+
+<a id="kulmizev-2026-label-variation"></a>
+### Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference
+
+**2026 · ACL · 主会** · 会议论文 · 主目录
+
+**作者：** Artur Kulmizev; Erika Lombart; Patrick Watrin; Marie-Catherine de Marneffe
+
+**研究内容：** 作者让模型按人类标注指引判断文本蕴含关系，比较调整采样参数、改变同系列模型规模和混合不同模型。模型集成有时能接近人类标签分布，但具体分歧和解释风格仍有差别。
+
+**为什么读：** 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。
+
+**适用条件与限制：** 证据来自自然语言推断任务。模型输出变化未必能代表人群的真实意见差异。仅核读摘要，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.acl-long.752/)：ACL Anthology 核对 ACL 主会、作者、DOI 及页码 16526–16543。（2026-12-27）
+- [content](https://aclanthology.org/2026.acl-long.752/)：核读出版摘要中的采样方式与判断差异。（2026-12-27）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
 
 <a id="hossain-2026-annotation-failures"></a>
 ### Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries
@@ -331,10 +382,12 @@
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
+| 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](../topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](../topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
 | 2026 · EMNLP · 主会 | [Rating the Raters: Rasch Measurement Theory for LLM Evaluation](https://aclanthology.org/2026.emnlp-main.735/)<br>[解读与来源](../topics/validation-and-comparability.md#sachdeva-2026-rating-raters) | 多面向 Rasch 模型可以分别检查评分者和题项的差异，帮助判断两个标注来源的分数能否共用一个尺度。 |
+| 2026 · EMNLP · 主会 | [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](https://aclanthology.org/2026.emnlp-main.396/)<br>[解读与来源](../topics/validation-and-comparability.md#kunilovskaya-2026-annotation-reporting) | 可按任务核对评判者的资格、培训与裁决程序，判断两批标签是否有足够依据合并。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
 | 2025 · Marketing Science · 期刊 | [Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838)<br>[解读与来源](../topics/measurement-error-and-inference.md#ershov-2025-undisclosed-sponsorship) | 将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。 |
 | 2025 · ACL Findings · Findings | [Just Put a Human in the Loop? Investigating LLM-Assisted Annotation for Subjective Tasks](https://aclanthology.org/2025.findings-acl.1323/)<br>[解读与来源](../topics/human-ai-workflows.md#schroeder-2025-human-loop-annotation) | 直接说明人工复核未必形成独立的测量标准，适合设计盲审、独立金标准和避免评估循环的工作流。 |

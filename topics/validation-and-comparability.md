@@ -6,13 +6,15 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（21 篇）
+## 主目录（23 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](../topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
 | 2026 · EMNLP · 主会 | [Rating the Raters: Rasch Measurement Theory for LLM Evaluation](https://aclanthology.org/2026.emnlp-main.735/)<br>[解读与来源](../topics/validation-and-comparability.md#sachdeva-2026-rating-raters) | 多面向 Rasch 模型可以分别检查评分者和题项的差异，帮助判断两个标注来源的分数能否共用一个尺度。 |
+| 2026 · EMNLP · 主会 | [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](https://aclanthology.org/2026.emnlp-main.396/)<br>[解读与来源](../topics/validation-and-comparability.md#kunilovskaya-2026-annotation-reporting) | 可按任务核对评判者的资格、培训与裁决程序，判断两批标签是否有足够依据合并。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Dissecting Corporate Culture Using Generative AI](https://academic.oup.com/rfs/article/39/1/253/8269787)<br>[解读与来源](../topics/validation-and-comparability.md#li-2025-stakeholder-culture) | 展示如何保留评价者的身份以及评价理由，再比较同一企业在不同文本来源中的文化描述。读者可以据此判断合并多方评价会丢失哪些信息。 |
 | 2025 · The Review of Financial Studies · 期刊 | [Does Finance Benefit Society? A Language Embedding Approach](https://academic.oup.com/rfs/article/39/5/1227/8045328)<br>[解读与来源](../topics/validation-and-comparability.md#jha-2025-finance-sentiment) | 展示如何用语义表示构造跨语言、跨时期的态度指标，以及为什么需要从语料内外分别验证。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
@@ -32,6 +34,32 @@
 | 2001 · MIS Quarterly · 期刊 | [Validation in Information Systems Research: A State-of-the-Art Assessment](https://aisel.aisnet.org/misq/vol25/iss1/1/)<br>[解读与来源](../topics/validation-and-comparability.md#boudreau-2001-validation-is) | 提供评估测量论证是否完整的基础框架，可用于审查文本变量是否只有预测成绩而缺乏构念证据。 |
 | 2000 · Organizational Research Methods · 期刊 | [A Review and Synthesis of the Measurement Invariance Literature: Suggestions, Practices, and Recommendations for Organizational Research](https://journals.sagepub.com/doi/10.1177/109442810031002)<br>[解读与来源](../topics/validation-and-comparability.md#vandenberg-2000-measurement-invariance) | 为比较不同群体、时期或语言中的文本分数提供测量可比性基础，避免把测量机制差异误解为构念差异。 |
 
+
+<a id="ko-2026-causal-conclusions"></a>
+### Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation
+
+**2026 · EMNLP Findings · Findings** · 会议论文 · 主目录
+
+**作者：** Young Soo Ko; Nadia Sharief; Xuan Lu
+
+**研究内容：** 研究把论文摘要是否陈述因果结论编码成标签。作者按学科和提示方式检查人工参照下的错误，发现模型会把部分非因果摘要判为因果，且误差随领域变化。
+
+**为什么读：** 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。
+
+**适用条件与限制：** 只检查英文摘要，结果无法代表正文中完整的论证，也无法判定因果识别是否成立。核读摘要与部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.findings-emnlp.597/)：ACL Anthology 核对 EMNLP Findings、作者、DOI 及页码 12592–12609。（2026-12-27）
+- [content](https://aclanthology.org/2026.findings-emnlp.597.pdf)：核读正式摘要和 PDF 第 9 页关于英文摘要范围的说明。（2026-12-27）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/supplementary.yaml)
+
+**主题：** 测量验证与可比性 · 文本标注与人工判断
 
 <a id="kuznetsov-2026-review-quality"></a>
 ### Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time
@@ -106,6 +134,32 @@
 - [content](https://aclanthology.org/2026.emnlp-main.735.pdf)：出版摘要和正式 PDF 第 2 页关于评论语料、问序与目标群体的研究设计。（2026-12-26）
 
 **年份与版本说明：** 会议年：2026
+
+**主题：** 测量验证与可比性 · 文本标注与人工判断
+
+<a id="kunilovskaya-2026-annotation-reporting"></a>
+### Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025
+
+**2026 · EMNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Maria Kunilovskaya; Gagan Bhatia; Lisa Sophie Albertelli; Yanran Chen; Christian Greisinger; Lotta Kiefer; Christoph Leiter; Subhadeep Roy; Tewodros Achamaleh Bizuneh; Muhammad Arslan Manzoor; Sebastian Pohl; Yufang Hou; Steffen Eger
+
+**研究内容：** 论文提出标注过程的报告清单，先用人工裁决的样本检验模型抽取，再统计不同任务中哪些信息经常缺失。作者发现，人员训练、语言能力和分歧处理等内容常交代不足。
+
+**为什么读：** 可按任务核对评判者的资格、培训与裁决程序，判断两批标签是否有足够依据合并。
+
+**适用条件与限制：** 报告不完整与操作不到位是两个问题。部分分类需要解释含糊文字，自动抽取也可能误判。核读摘要与部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.emnlp-main.396/)：ACL Anthology 核对 EMNLP 主会、作者、DOI 及页码 9085–9120。（2026-12-27）
+- [content](https://aclanthology.org/2026.emnlp-main.396.pdf)：核读正式摘要和 PDF 第 9 页的报告分类体系局限。（2026-12-27）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [science-of-science-papers](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json)
 
 **主题：** 测量验证与可比性 · 文本标注与人工判断
 
@@ -810,9 +864,11 @@
 | --- | --- | --- |
 | 2026 · MIS Quarterly · 期刊 | [AI-Augmented Content Validation in Behavioral Research: Development and Evaluation of the RATER System](https://aisel.aisnet.org/misq/vol50/iss1/7/)<br>[解读与来源](../topics/construct-operationalization.md#pillet-2026-rater) | 直接对应构念定义与语言表述之间的内容效度检验，可为文本测量的操作化设计提供参照。 |
 | 2026 · EACL Findings · Findings | [Better as Generators Than Classifiers: Leveraging LLMs and Synthetic Data for Low-Resource Multilingual Classification](https://aclanthology.org/2026.findings-eacl.148/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#pecher-2026-generators-classifiers) | 连接低资源语言的文本变量构造与小模型部署，也为跨语言测量流程选择提供方法证据。 |
+| 2026 · EMNLP Findings · Findings | [Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)<br>[解读与来源](../topics/annotation-and-judgment.md#ke-2026-annotator-consistency) | 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。 |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](../topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
+| 2026 · ACL · 主会 | [Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference](https://aclanthology.org/2026.acl-long.752/)<br>[解读与来源](../topics/annotation-and-judgment.md#kulmizev-2026-label-variation) | 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](../topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
 | 2026 · EMNLP · 主会 | [Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries](https://aclanthology.org/2026.emnlp-main.2037/)<br>[解读与来源](../topics/annotation-and-judgment.md#hossain-2026-annotation-failures) | 把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。 |
@@ -824,6 +880,7 @@
 | 2025 · ACL Findings · Findings | [Just Put a Human in the Loop? Investigating LLM-Assisted Annotation for Subjective Tasks](https://aclanthology.org/2025.findings-acl.1323/)<br>[解读与来源](../topics/human-ai-workflows.md#schroeder-2025-human-loop-annotation) | 直接说明人工复核未必形成独立的测量标准，适合设计盲审、独立金标准和避免评估循环的工作流。 |
 | 2025 · Management Science · 期刊 | [Measuring Misreporting Incentives and Severity](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160)<br>[解读与来源](../topics/construct-operationalization.md#cao-2025-misreporting-severity) | 将定性原因编码为类别，再检验这些类别对下游评分的增量价值，适合研究多维构念的合成。 |
 | 2025 · Journal of Financial Economics · 期刊 | [Measuring regulatory complexity](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)<br>[解读与来源](../topics/construct-operationalization.md#colliard-2025-regulatory-complexity) | 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。 |
+| 2025 · EMNLP · 主会 | [Measuring scalar constructs in social science with LLMs](https://aclanthology.org/2025.emnlp-main.1635/)<br>[解读与来源](../topics/construct-operationalization.md#licht-2025-scalar-constructs) | 测量情绪强度等连续概念时，可以把排序是否合理与分数是否堆积拆开检查，重点复核评分方法分歧最大的文本对。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](../topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
@@ -874,4 +931,5 @@
 | 2026 · arXiv · 预印本 | [When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation](https://arxiv.org/abs/2611.08846)<br>[解读与来源](../topics/construct-operationalization.md#tai-2026-codebook-audit) | 直接将研究定义、书面编码规则和标注验证连接起来，避免只凭整体F1决定更换模型或增加训练，而忽略测量工具本身的歧义。 |
 | 2026 · arXiv · 预印本 | [Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems](https://arxiv.org/abs/2611.19872)<br>[解读与来源](../topics/construct-operationalization.md#tamme-2026-who-writes-codebook) | 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [Consumer insights from text analysis](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-consumer-text-insights) | 适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。 |
+| 2023 · Journal of Consumer Research · 期刊 | [The Emergence and Evolution of Consumer Language Research](https://doi.org/10.1093/jcr/ucad013)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-language-evolution) | 选择研究单位时，可检查要测的是孤立词句、说话方式还是交谈双方的互动。作为确定编码对象的背景综述，列入补充。 |
 | 2022 · MIS Quarterly · 期刊 | [When Constructs Become Obsolete: A Systematic Approach to Evaluating and Updating Constructs for Information Systems Research](https://misq.umn.edu/misq/article/46/2/679/1945/When-Constructs-Become-Obsolete-A-Systematic)<br>[解读与来源](../topics/construct-operationalization.md#compeau-2022-construct-obsolescence) | 为文本编码方案沿用旧构念时的定义审查和版本维护提供背景；研究本身是问卷构念更新，并未直接评价文本变量，因此列入补充。 |

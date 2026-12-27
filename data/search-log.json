@@ -2141,6 +2141,35 @@
         "kuznetsov-2026-review-quality"
       ],
       "limitations_zh": "EDITH 四项中，立法条款研究已收，赞助披露应用及 2021 年首发的新闻需求研究未收，创作者匹配研究仍需确认文本输入。另定向核实 EMNLP 评分、标注和构念测量论文四篇。PReMISE 仅核读摘要，其他三篇另核读部分正文。未复现。"
+    },
+    {
+      "checked_on": "2026-12-27",
+      "source": "EDITH, Oxford Academic, ACL Anthology and Crossref",
+      "queries": [
+        "construct measurement",
+        "measurement of constructs",
+        "automated text analysis",
+        "textual sentiment",
+        "machine learning for text classification",
+        "human annotations"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 6,
+      "unique_returned_hits": 6,
+      "truncated_queries": 0,
+      "edith_new_included_count": 1,
+      "web_new_main_count": 5,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "licht-2025-scalar-constructs",
+        "kunilovskaya-2026-annotation-reporting",
+        "kulmizev-2026-label-variation",
+        "ke-2026-annotator-consistency",
+        "ko-2026-causal-conclusions",
+        "packard-2023-language-evolution"
+      ],
+      "limitations_zh": "EDITH 六项中，三篇已收，两篇领域应用未收，一篇消费语言研究综述作为补充。另从 ACL Anthology 收录三篇主会、两篇 Findings 论文。标签与解释差异研究仅核读摘要，其他论文核读摘要与部分正文。未复现。"
     }
   ]
 }

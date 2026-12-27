@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（49 篇）
+## 主目录（50 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -20,6 +20,7 @@
 | 2025 · The Quarterly Journal of Economics · 期刊 | [Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis](https://academic.oup.com/qje/article/141/1/263/8361686)<br>[解读与来源](../topics/construct-operationalization.md#almelhem-2025-enlightenment) | 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。 |
 | 2025 · Management Science · 期刊 | [Measuring Misreporting Incentives and Severity](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00160)<br>[解读与来源](../topics/construct-operationalization.md#cao-2025-misreporting-severity) | 将定性原因编码为类别，再检验这些类别对下游评分的增量价值，适合研究多维构念的合成。 |
 | 2025 · Journal of Financial Economics · 期刊 | [Measuring regulatory complexity](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)<br>[解读与来源](../topics/construct-operationalization.md#colliard-2025-regulatory-complexity) | 为法规编码提供具体思路。两份篇幅相近的文件可能分别由同一规则的反复使用和多套不同条件组成，使用字数会掩盖这种差别。 |
+| 2025 · EMNLP · 主会 | [Measuring scalar constructs in social science with LLMs](https://aclanthology.org/2025.emnlp-main.1635/)<br>[解读与来源](../topics/construct-operationalization.md#licht-2025-scalar-constructs) | 测量情绪强度等连续概念时，可以把排序是否合理与分数是否堆积拆开检查，重点复核评分方法分歧最大的文本对。 |
 | 2025 · Journal of Political Economy · 期刊 | [More Laws, More Growth? Evidence from US States](https://www.journals.uchicago.edu/doi/10.1086/734874)<br>[解读与来源](../topics/construct-operationalization.md#ash-2025-legislative-provisions) | 展示如何把抽象的立法产出落实到逐句可检查的编码规则，并用词数和页数作为替代口径。适用于需要区分文本长度与实质规定数量的研究。 |
 | 2025 · Journal of Marketing · 期刊 | [Natural Affect DEtection (NADE): Using Emojis to Infer Emotions from Text](https://journals.sagepub.com/doi/10.1177/00222429251315088)<br>[解读与来源](../topics/construct-operationalization.md#hotz-behofsits-2025-nade) | 把情绪强度与简单正负情感区分，连接操作化、弱标记及独立测量验证。 |
 | 2025 · The Journal of Finance · 期刊 | [Regulatory Fragmentation](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13423?af=R)<br>[解读与来源](../topics/construct-operationalization.md#kalmenovitz-2025-regulatory-fragmentation) | 把监管文本先分主题，再识别每个主题涉及的机构，有助于区分同一问题的多头监管与企业涉及的议题多。 |
@@ -292,6 +293,30 @@
 - [content](https://www.sciencedirect.com/science/article/pii/S0304405X25001941)：出版商摘要与引言预览说明规则编码、实验与合规成本调查。未核读全部指标公式及附录。（2026-12-20）
 
 **年份与版本说明：** 卷期年：2025；日期说明：按 2025 年 12 月卷期确认年份，未核定首次在线日。
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="licht-2025-scalar-constructs"></a>
+### Measuring scalar constructs in social science with LLMs
+
+**2025 · EMNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Hauke Licht; Rupak Sarkar; Patrick Y. Wu; Pranav Goel; Niklas Stoehr; Elliott Ash; Alexander Miserlis Hoyle
+
+**研究内容：** 作者用政治学文本比较直接打分、成对比较、按分数词元概率加权和微调。直接打分容易堆在少数数字上。作者报告，成对比较有所改善，而在所测数据上按概率加权的分数表现更好。
+
+**为什么读：** 测量情绪强度等连续概念时，可以把排序是否合理与分数是否堆积拆开检查，重点复核评分方法分歧最大的文本对。
+
+**适用条件与限制：** 概率加权需要获得候选分数的输出概率，换语料和构念后仍要用人工判断校验。核读摘要与部分正文，未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2025.emnlp-main.1635/)：ACL Anthology 核对 EMNLP 主会、作者、DOI 及页码 32144–32171。（2026-12-27）
+- [content](https://aclanthology.org/2025.emnlp-main.1635.pdf)：核读正式摘要和 PDF 附录 C 第 17 页关于分数冲突样本的人工配对检验。（2026-12-27）
+
+**年份与版本说明：** 会议年：2025
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 
@@ -1217,13 +1242,14 @@
 
 **主题：** 构念定义与操作化
 
-## 补充（4 篇）
+## 补充（5 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · arXiv · 预印本 | [When F1 Is Not Enough: Auditing Codebooks for LLM-Assisted Annotation](https://arxiv.org/abs/2611.08846)<br>[解读与来源](../topics/construct-operationalization.md#tai-2026-codebook-audit) | 直接将研究定义、书面编码规则和标注验证连接起来，避免只凭整体F1决定更换模型或增加训练，而忽略测量工具本身的歧义。 |
 | 2026 · arXiv · 预印本 | [Who Writes the Codebook? An Eight-Step Framework for Auditing LLM-Generated Category Systems](https://arxiv.org/abs/2611.19872)<br>[解读与来源](../topics/construct-operationalization.md#tamme-2026-who-writes-codebook) | 把类别系统本身也作为测量工具审计，而非只在固定标签下评分；与既有部署前规则修订审计互补，不是同一研究重复版本。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [Consumer insights from text analysis](https://myscp.onlinelibrary.wiley.com/doi/full/10.1002/jcpy.1383)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-consumer-text-insights) | 适合作为研究设计和文本操作化的导读，帮助寻找具体测量工具；本篇是背景入口，列补充。 |
+| 2023 · Journal of Consumer Research · 期刊 | [The Emergence and Evolution of Consumer Language Research](https://doi.org/10.1093/jcr/ucad013)<br>[解读与来源](../topics/construct-operationalization.md#packard-2023-language-evolution) | 选择研究单位时，可检查要测的是孤立词句、说话方式还是交谈双方的互动。作为确定编码对象的背景综述，列入补充。 |
 | 2022 · MIS Quarterly · 期刊 | [When Constructs Become Obsolete: A Systematic Approach to Evaluating and Updating Constructs for Information Systems Research](https://misq.umn.edu/misq/article/46/2/679/1945/When-Constructs-Become-Obsolete-A-Systematic)<br>[解读与来源](../topics/construct-operationalization.md#compeau-2022-construct-obsolescence) | 为文本编码方案沿用旧构念时的定义审查和版本维护提供背景；研究本身是问卷构念更新，并未直接评价文本变量，因此列入补充。 |
 
 
@@ -1297,6 +1323,30 @@
 - [metadata](https://api.crossref.org/works/10.1002/jcpy.1383)：出版社登记核对题名、作者、DOI及卷期。（2026-12-07）
 
 **年份与版本说明：** online_first：2023-09-26；卷期年：2023
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="packard-2023-language-evolution"></a>
+### The Emergence and Evolution of Consumer Language Research
+
+**2023 · Journal of Consumer Research · 期刊** · 综述 · 补充
+
+**作者：** Grant Packard; Jonah Berger
+
+**研究内容：** 作者梳理消费语言研究如何从修辞等宽泛概念走向更细的语言特征，又从单向广告扩展到顾客与服务人员的对话。
+
+**为什么读：** 选择研究单位时，可检查要测的是孤立词句、说话方式还是交谈双方的互动。作为确定编码对象的背景综述，列入补充。
+
+**适用条件与限制：** 文章提供领域梳理，具体量表和文本指标仍需单独验证。仅核读摘要和出版记录，未复现。
+
+**本轮证据：** 摘要；核验日期 2026-12-27。未独立复现实验。
+
+**来源：**
+
+- [publication](https://doi.org/10.1093/jcr/ucad013)：Oxford Academic 列明 2023 年 2 月 17 日首次上线，编入 2024 年第 51 卷第 1 期。（2026-12-27）
+- [content](https://doi.org/10.1093/jcr/ucad013)：期刊摘要对研究单位、传播方向与交流方式变化的回顾。（2026-12-27）
+
+**年份与版本说明：** published_online：2023-02-17；卷期年：2024
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 
