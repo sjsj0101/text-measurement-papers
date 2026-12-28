@@ -6,14 +6,16 @@
 
 比较教师标签、独立人工判断及分歧来源，区分复制教师和测量目标构念。
 
-## 主目录（11 篇）
+## 主目录（13 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · EMNLP Findings · Findings | [Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)<br>[解读与来源](../topics/annotation-and-judgment.md#ke-2026-annotator-consistency) | 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。 |
+| 2026 · LREC · 主会 | [Counting on Consensus: Selecting the Right Inter-Annotator Agreement Metric for NLP Annotation and Evaluation](https://aclanthology.org/2026.lrec-1.347/)<br>[解读与来源](../topics/annotation-and-judgment.md#james-2026-counting-consensus) | 设计编码手册时，先说明两名标注者可能在哪些地方产生分歧，再选能反映这种分歧的统计量，同时报告估计的不确定性。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2026 · ACL · 主会 | [Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference](https://aclanthology.org/2026.acl-long.752/)<br>[解读与来源](../topics/annotation-and-judgment.md#kulmizev-2026-label-variation) | 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。 |
 | 2026 · EMNLP · 主会 | [Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries](https://aclanthology.org/2026.emnlp-main.2037/)<br>[解读与来源](../topics/annotation-and-judgment.md#hossain-2026-annotation-failures) | 把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。 |
+| 2026 · IJCNLP-AACL · 主会 | [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](https://aclanthology.org/2026.aacl-long.27/)<br>[解读与来源](../topics/annotation-and-judgment.md#al-khalifa-2026-iaa-reporting) | 记录标签尺度、标注人数和系数假设，并提供区间估计，方便读者判断不同数据集的一致性能否比较。 |
 | 2025 · MIS Quarterly · 期刊 | [Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning](https://aisel.aisnet.org/misq/vol49/iss3/12/)<br>[解读与来源](../topics/annotation-and-judgment.md#liu-2025-fastsr) | 为高专业知识、少量标签场景的文本变量提取提供专家参与和多任务设计案例。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](../topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
 | 2025 · Journal of Marketing · 期刊 | [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](https://journals.sagepub.com/doi/10.1177/00222429251349882)<br>[解读与来源](../topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。 |
@@ -43,6 +45,30 @@
 - [publication](https://aclanthology.org/2026.findings-emnlp.1182.bib)：单篇网页未能直读。核对 EMNLP Findings 正式 BibTeX 记录和论文 PDF 首页，24970–25003 页。（2026-12-27）
 - [content](https://aclanthology.org/2026.findings-emnlp.1182.pdf)：核读正式摘要和 PDF 首页和第 9 页的基准覆盖限制。（2026-12-27）
 - [publication](https://aclanthology.org/volumes/2026.findings-emnlp/)：官方分卷目录核对题名、署名和摘要。（2026-12-27）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
+
+<a id="james-2026-counting-consensus"></a>
+### Counting on Consensus: Selecting the Right Inter-Annotator Agreement Metric for NLP Annotation and Evaluation
+
+**2026 · LREC · 主会** · 综述 · 主目录
+
+**作者：** Joseph H. F. James
+
+**研究内容：** 这篇方法指南按分类、边界划分和连续评分等任务梳理标注者一致性指标。作者说明标签比例偏斜、评分缺失和分歧类型怎样影响对一致性的解释。
+
+**为什么读：** 设计编码手册时，先说明两名标注者可能在哪些地方产生分歧，再选能反映这种分歧的统计量，同时报告估计的不确定性。
+
+**适用条件与限制：** 高一致性也可能来自共同误解。指标选取建议仍需结合构念定义和外部验证。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-28。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.lrec-1.347/)：ACL Anthology 核实 LREC 主会论文集、作者、DOI 和页码 4434–4446。（2026-12-28）
+- [content](https://aclanthology.org/2026.lrec-1.347.pdf)：核读摘要和正文关于一致性概念、Cohen 与 Fleiss 系数的段落。（2026-12-28）
 
 **年份与版本说明：** 会议年：2026
 
@@ -117,6 +143,32 @@
 - [content](https://aclanthology.org/2026.emnlp-main.2037.pdf)：出版摘要和正式 PDF 第 9 页关于数值精度和诊断指标的局限。（2026-12-26）
 
 **年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
+
+<a id="al-khalifa-2026-iaa-reporting"></a>
+### Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices
+
+**2026 · IJCNLP-AACL · 主会** · 综述 · 主目录
+
+**作者：** Hend Al-Khalifa
+
+**研究内容：** 作者梳理 ACL Anthology 中标注一致性指标的使用与报告。Cohen 的 κ 在多类任务中都很常见，但连续评分有不同的误差结构，沿用类别一致性系数可能损失分歧的大小信息。
+
+**为什么读：** 记录标签尺度、标注人数和系数假设，并提供区间估计，方便读者判断不同数据集的一致性能否比较。
+
+**适用条件与限制：** 检索语料与可获全文的子样本不同。某项指标常被使用，仍需逐项检查它与任务的匹配程度。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-28。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.aacl-long.27/)：ACL Anthology 核实 IJCNLP-AACL 主会论文集、作者、DOI 和页码 579–602。（2026-12-28）
+- [content](https://aclanthology.org/2026.aacl-long.27.pdf)：核读摘要及正文开篇对名义、有序、连续评分和报告方式的区分。（2026-12-28）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [science-of-science-papers](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json)
 
 **主题：** 文本标注与人工判断 · 测量验证与可比性
 

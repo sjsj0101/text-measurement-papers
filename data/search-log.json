@@ -2199,6 +2199,33 @@
         "li-2026-generative-measurement-systems"
       ],
       "limitations_zh": "EDITH 全部期刊和年份的元数据定向查询均成功，未命中。按 SSRN 和 Crossref 的预印本记录纳入，WISE 议程只用于核对身份。仅读摘要，未复现。"
+    },
+    {
+      "checked_on": "2026-12-28",
+      "source": "EDITH, ScienceDirect, Crossref, Mendeley Data and ACL Anthology",
+      "queries": [
+        "measuring sentiment",
+        "textual measures",
+        "automated content analysis",
+        "text as data methods",
+        "LLM annotation",
+        "annotation reliability",
+        "dictionary based approach"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 1,
+      "unique_returned_hits": 1,
+      "truncated_queries": 0,
+      "edith_new_included_count": 1,
+      "web_new_main_count": 2,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "garcia-2023-colour-finance-words",
+        "james-2026-counting-consensus",
+        "al-khalifa-2026-iaa-reporting"
+      ],
+      "limitations_zh": "EDITH 命中并纳入一篇财经词典研究。另从 LREC 和 IJCNLP-AACL 主会各收录一篇，关注标注一致性指标选择和报告方法。核读摘要及正文选段，未复现。"
     }
   ]
 }

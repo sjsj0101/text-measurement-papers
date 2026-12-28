@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（50 篇）
+## 主目录（51 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -41,6 +41,7 @@
 | 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](../topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [Style, content, and the success of ideas](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)<br>[解读与来源](../topics/construct-operationalization.md#boghrati-2023-style-content) | 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。 |
 | 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](../topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
+| 2023 · Journal of Financial Economics · 期刊 | [The colour of finance words](https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002422)<br>[解读与来源](../topics/construct-operationalization.md#garcia-2023-colour-finance-words) | 如果把市场反应作为训练标签，生成的文本分数更贴近价格相关信息。要把它解释为说话者情绪，还需用独立的人类判断或其他测量做验证。 |
 | 2023 · The Journal of Finance · 期刊 | [The Global Impact of Brexit Uncertainty](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293)<br>[解读与来源](../topics/construct-operationalization.md#hassan-2023-brexit-uncertainty) | 同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。 |
 | 2023 · Management Science · 期刊 | [The Number of Estimates in Footnotes and Accruals](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659)<br>[解读与来源](../topics/construct-operationalization.md#chen-2023-footnote-estimates) | 展示了如何用限定文本位置和词义的简单计数构造代理变量，并用会计数据检验预期关系。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](../topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
@@ -800,6 +801,32 @@
 - [content](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)：依据出版商页面摘要核对测量对象、构建方法和验证依据。（2026-12-20）
 
 **年份与版本说明：** published_online：2023-09-19；卷期年：2024
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
+
+<a id="garcia-2023-colour-finance-words"></a>
+### The colour of finance words
+
+**2023 · Journal of Financial Economics · 期刊** · 期刊研究 · 主目录
+
+**作者：** Diego García; Xiaowen Hu; Maximilian Rohrer
+
+**研究内容：** 作者用盈余电话会前后的股价反应为词语赋予正负方向，借助多项逆回归和交叉验证建立财经词典。双词组合有助于区分同一个词在不同语境中的含义。作者报告，新词典在样本外预测股价变化时优于所比较的人工词典。
+
+**为什么读：** 如果把市场反应作为训练标签，生成的文本分数更贴近价格相关信息。要把它解释为说话者情绪，还需用独立的人类判断或其他测量做验证。
+
+**适用条件与限制：** 股价会同时反映业绩消息和其他信息。预测验证不能独自证明变量的构念效度。未运行作者代码或复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-28。未独立复现实验。
+
+**来源：**
+
+- [publication](https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002422)：ScienceDirect 与 Crossref 核对作者、DOI、147 卷 3 期及 525–549 页。（2026-12-28）
+- [content](https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002422)：出版页的摘要和引言，核读数据来源、词典构造与样本外比较。（2026-12-28）
+- [publication](https://file-lianxh.oss-cn-shenzhen.aliyuncs.com/Refs/Text/Garcia_2023_JFE_The-colour-of-finance-words.pdf)：对照带同一 DOI 的期刊排印版首页，首次在线日期为 2023 年 1 月 18 日。（2026-12-28）
+- [content](https://data.mendeley.com/datasets/37x3jsf488/2)：核对作者配套数据记录第 2 版，数据公开日早于正式论文。（2026-12-28）
+
+**年份与版本说明：** 首次在线：2023-01-18；卷期年：2023
 
 **主题：** 构念定义与操作化 · 测量验证与可比性
 

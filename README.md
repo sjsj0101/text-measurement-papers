@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**108 篇主目录 · 34 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**111 篇主目录 · 34 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,12 +28,12 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 108 |
+| 主目录 | 111 |
 | 补充 | 34 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 142 |
+| 去重收录总数 | 145 |
 | EDITH基线检索返回的唯一库记录 | 180 |
-| EDITH命中后累计收录的研究 | 76 |
+| EDITH命中后累计收录的研究 | 77 |
 
 ## How to Use
 
@@ -49,8 +49,8 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 50 | 5 |
-| [文本标注与人工判断](topics/annotation-and-judgment.md) | 11 | 4 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 51 | 5 |
+| [文本标注与人工判断](topics/annotation-and-judgment.md) | 13 | 4 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
 | [测量验证与可比性](topics/validation-and-comparability.md) | 23 | 11 |
 | [测量误差与下游推断](topics/measurement-error-and-inference.md) | 9 | 5 |
@@ -95,6 +95,7 @@ Constructs → Text Variables → Measurement Validation
 | 2023 · Management Science · 期刊 | [Position and Differentiation of Firms in Technology Space](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.00282)<br>[解读与来源](topics/construct-operationalization.md#arts-2023-technology-space) | 直接提出由专利文本到企业层面构念的测量方法，补充从文本表示、样本间相对距离到聚合指标的操作化路径。 |
 | 2023 · Journal of Consumer Psychology · 期刊 | [Style, content, and the success of ideas](https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1346)<br>[解读与来源](topics/construct-operationalization.md#boghrati-2023-style-content) | 提供了把抽象的表达风格转为可观测词类特征的例子，适合讨论指标与内容之间的区分。 |
 | 2023 · Management Science · 期刊 | [Text-Based Measure of Supply Chain Risk Exposure](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4927)<br>[解读与来源](topics/construct-operationalization.md#wu-2023-supply-chain-risk) | 提供从领域词表扩展到企业级变量的例子，尤其适合学习如何检查指标是否混入其他风险。 |
+| 2023 · Journal of Financial Economics · 期刊 | [The colour of finance words](https://www.sciencedirect.com/science/article/abs/pii/S0304405X22002422)<br>[解读与来源](topics/construct-operationalization.md#garcia-2023-colour-finance-words) | 如果把市场反应作为训练标签，生成的文本分数更贴近价格相关信息。要把它解释为说话者情绪，还需用独立的人类判断或其他测量做验证。 |
 | 2023 · The Journal of Finance · 期刊 | [The Global Impact of Brexit Uncertainty](https://onlinelibrary.wiley.com/doi/10.1111/jofi.13293)<br>[解读与来源](topics/construct-operationalization.md#hassan-2023-brexit-uncertainty) | 同一场冲击下，预期方向与风险大小可以分别编码。该设计便于考察文本变量究竟反映坏消息还是前景不确定。 |
 | 2023 · Management Science · 期刊 | [The Number of Estimates in Footnotes and Accruals](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.4659)<br>[解读与来源](topics/construct-operationalization.md#chen-2023-footnote-estimates) | 展示了如何用限定文本位置和词义的简单计数构造代理变量，并用会计数据检验预期关系。 |
 | 2022 · Journal of Marketing Research · 期刊 | [Beyond Sentiment: The Value and Measurement of Consumer Certainty in Language](https://journals.sagepub.com/doi/abs/10.1177/00222437221134802)<br>[解读与来源](topics/construct-operationalization.md#rocklage-2022-certainty-lexicon) | 展示同一文本中需要区分态度方向与态度确定性等不同构念，并将工具开发与多种验证情境相结合。 |
@@ -121,9 +122,11 @@ Constructs → Text Variables → Measurement Validation
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · EMNLP Findings · Findings | [Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)<br>[解读与来源](topics/annotation-and-judgment.md#ke-2026-annotator-consistency) | 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。 |
+| 2026 · LREC · 主会 | [Counting on Consensus: Selecting the Right Inter-Annotator Agreement Metric for NLP Annotation and Evaluation](https://aclanthology.org/2026.lrec-1.347/)<br>[解读与来源](topics/annotation-and-judgment.md#james-2026-counting-consensus) | 设计编码手册时，先说明两名标注者可能在哪些地方产生分歧，再选能反映这种分歧的统计量，同时报告估计的不确定性。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2026 · ACL · 主会 | [Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference](https://aclanthology.org/2026.acl-long.752/)<br>[解读与来源](topics/annotation-and-judgment.md#kulmizev-2026-label-variation) | 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。 |
 | 2026 · EMNLP · 主会 | [Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries](https://aclanthology.org/2026.emnlp-main.2037/)<br>[解读与来源](topics/annotation-and-judgment.md#hossain-2026-annotation-failures) | 把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。 |
+| 2026 · IJCNLP-AACL · 主会 | [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](https://aclanthology.org/2026.aacl-long.27/)<br>[解读与来源](topics/annotation-and-judgment.md#al-khalifa-2026-iaa-reporting) | 记录标签尺度、标注人数和系数假设，并提供区间估计，方便读者判断不同数据集的一致性能否比较。 |
 | 2025 · MIS Quarterly · 期刊 | [Automating in High-Expertise, Low-Label Environments: Evidence-Based Medicine by Expert-Augmented Few-Shot Learning](https://aisel.aisnet.org/misq/vol49/iss3/12/)<br>[解读与来源](topics/annotation-and-judgment.md#liu-2025-fastsr) | 为高专业知识、少量标签场景的文本变量提取提供专家参与和多任务设计案例。 |
 | 2025 · MIS Quarterly · 期刊 | [Mitigating Bias in Hate Speech Detection with a Small Number of Expert Annotations: A Prompt-Based Learning Approach](https://aisel.aisnet.org/misq/vol49/iss4/14/)<br>[解读与来源](topics/annotation-and-judgment.md#wei-2025-expert-hate-speech) | 说明标注者知识与群体语言背景会改变标签含义，适合讨论如何建立可靠测量参照。 |
 | 2025 · Journal of Marketing · 期刊 | [New Tools, New Rules: A Practical Guide to Effective and Responsible Generative AI Use for Surveys and Experiments in Research](https://journals.sagepub.com/doi/10.1177/00222429251349882)<br>[解读与来源](topics/annotation-and-judgment.md#blanchard-2025-new-tools-new-rules) | 直接服务于非结构化回答编码与测量验证，按文本测量问题独立纳入；在LLM统计库仍作为实践指南补充，两个目录口径不同。 |
