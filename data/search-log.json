@@ -2226,6 +2226,36 @@
         "al-khalifa-2026-iaa-reporting"
       ],
       "limitations_zh": "EDITH 命中并纳入一篇财经词典研究。另从 LREC 和 IJCNLP-AACL 主会各收录一篇，关注标注一致性指标选择和报告方法。核读摘要及正文选段，未复现。"
+    },
+    {
+      "checked_on": "2026-12-29",
+      "source": "EDITH, PMLR, ACL Anthology and LREC",
+      "queries": [
+        "measurement error in text",
+        "textual similarity",
+        "human coders",
+        "inter annotator agreement",
+        "construct validity of",
+        "natural language processing to measure",
+        "language based measures"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 0,
+      "unique_returned_hits": 0,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 5,
+      "web_new_supplement_count": 1,
+      "added_ids": [
+        "xu-2026-beyond-consensus",
+        "chen-2026-stable-label-variation",
+        "valer-2026-flocke",
+        "lee-2026-judge-score-correction",
+        "dubois-2026-autograder-bias",
+        "zhang-2026-graded-disagreement"
+      ],
+      "limitations_zh": "EDITH 七项查询均成功，零命中。网络定向核读三篇 EMNLP 主会、两篇 ICML 主会及一篇 NLPerspectives 研讨会论文的摘要与开篇。研讨会单列补充，未复现。"
     }
   ]
 }

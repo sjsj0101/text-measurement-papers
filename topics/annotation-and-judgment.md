@@ -6,13 +6,16 @@
 
 比较教师标签、独立人工判断及分歧来源，区分复制教师和测量目标构念。
 
-## 主目录（13 篇）
+## 主目录（16 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP · 主会 | [Annotators of a Feather FLOCKE Together: A Framework to Analyze Latent Group Patterns Based on Annotator Behavior](https://aclanthology.org/2026.emnlp-main.2665/)<br>[解读与来源](../topics/annotation-and-judgment.md#valer-2026-flocke) | 可以找出多数票掩盖的稳定分歧，并回查是编码规则含糊还是不同群体对同一条目的判断不同。 |
+| 2026 · EMNLP · 主会 | [Beyond Consensus: Perspectivist Modeling and Evaluation of Annotator Disagreement in NLP](https://aclanthology.org/2026.emnlp-main.2370/)<br>[解读与来源](../topics/annotation-and-judgment.md#xu-2026-beyond-consensus) | 建变量前先决定目标是多数人的判断、各选项所占比例，还是特定人群的看法。这会直接改变验证指标。 |
 | 2026 · EMNLP Findings · Findings | [Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge](https://aclanthology.org/2026.findings-emnlp.1182/)<br>[解读与来源](../topics/annotation-and-judgment.md#ke-2026-annotator-consistency) | 可把边界样本上的合理分歧与明确错标区分开，再检查增补规则带来的变化。 |
 | 2026 · LREC · 主会 | [Counting on Consensus: Selecting the Right Inter-Annotator Agreement Metric for NLP Annotation and Evaluation](https://aclanthology.org/2026.lrec-1.347/)<br>[解读与来源](../topics/annotation-and-judgment.md#james-2026-counting-consensus) | 设计编码手册时，先说明两名标注者可能在哪些地方产生分歧，再选能反映这种分歧的统计量，同时报告估计的不确定性。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
+| 2026 · EMNLP · 主会 | [Human Label Variation as Stable Signal: Learning Annotator-Specific Explanation Behavior via Cross-Annotator Preference Optimization](https://aclanthology.org/2026.emnlp-main.319/)<br>[解读与来源](../topics/annotation-and-judgment.md#chen-2026-stable-label-variation) | 同一个标签可能基于不同理由。保留解释有助于检查标注者是否在使用同一判断标准。 |
 | 2026 · ACL · 主会 | [Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference](https://aclanthology.org/2026.acl-long.752/)<br>[解读与来源](../topics/annotation-and-judgment.md#kulmizev-2026-label-variation) | 评估多次生成能否代表多个标注者时，还需逐题对照分歧位置和理由。 |
 | 2026 · EMNLP · 主会 | [Systematic Failure Analysis of Open-Weight LLM Annotators for Classification Tasks: Taxonomy, Uncertainty Signals, and Deployment Boundaries](https://aclanthology.org/2026.emnlp-main.2037/)<br>[解读与来源](../topics/annotation-and-judgment.md#hossain-2026-annotation-failures) | 把提示之间的一致程度和对照标签的正确率分开检查，有助于决定哪些样本应交给人工复核。 |
 | 2026 · IJCNLP-AACL · 主会 | [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](https://aclanthology.org/2026.aacl-long.27/)<br>[解读与来源](../topics/annotation-and-judgment.md#al-khalifa-2026-iaa-reporting) | 记录标签尺度、标注人数和系数假设，并提供区间估计，方便读者判断不同数据集的一致性能否比较。 |
@@ -24,6 +27,54 @@
 | 2022 · EMNLP · 主会 | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://aclanthology.org/2022.emnlp-main.731/)<br>[解读与来源](../topics/annotation-and-judgment.md#plank-2022-human-label-variation) | 为主观文本测量为何保留分歧、如何选择标签聚合与评价目标提供概念框架。 |
 | 1991 · Journal of Consumer Research · 期刊 | [Content-Analysis Research: An Examination of Applications with Directives for Improving Research Reliability and Objectivity](https://academic.oup.com/jcr/article/18/2/243/1786851)<br>[解读与来源](../topics/annotation-and-judgment.md#kolbe-1991-content-analysis) | 为人工标注基准和编码流程的质量控制提供基础，提醒自动化测量也不能忽略参照标签的形成过程。 |
 
+
+<a id="valer-2026-flocke"></a>
+### Annotators of a Feather FLOCKE Together: A Framework to Analyze Latent Group Patterns Based on Annotator Behavior
+
+**2026 · EMNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Giovanni Valer; Elisa Leonardelli; Camilla Casula; Sara Tonelli; Michele Lombardi
+
+**研究内容：** FLOCKE 同时学习任务标签和标注行为相似的潜在群体。作者先用已知群体结构的合成数据检验方法，再在实际数据中考察个人判断和容易引起分歧的条目。
+
+**为什么读：** 可以找出多数票掩盖的稳定分歧，并回查是编码规则含糊还是不同群体对同一条目的判断不同。
+
+**适用条件与限制：** 潜在群体取决于样本与模型设定，不能直接把它解释成某个人口群体。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.emnlp-main.2665/)：ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 60662–60676。（2026-12-29）
+- [content](https://aclanthology.org/2026.emnlp-main.2665.pdf)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
+
+<a id="xu-2026-beyond-consensus"></a>
+### Beyond Consensus: Perspectivist Modeling and Evaluation of Annotator Disagreement in NLP
+
+**2026 · EMNLP · 主会** · 综述 · 主目录
+
+**作者：** Yinuo Xu; David Jurgens
+
+**研究内容：** 综述将标注分歧的来源拆成文本、任务设计和标注者三个层面，再按模型要预测的对象以及如何合并判断梳理方法。
+
+**为什么读：** 建变量前先决定目标是多数人的判断、各选项所占比例，还是特定人群的看法。这会直接改变验证指标。
+
+**适用条件与限制：** 综述归纳了多种评估方式，不能仅凭分歧的大小决定哪个群体的判断更合适。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.emnlp-main.2370/)：ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 53785–53805。（2026-12-29）
+- [content](https://aclanthology.org/2026.emnlp-main.2370.pdf)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
 
 <a id="ke-2026-annotator-consistency"></a>
 ### Can LLM Annotators Match Human Consistency? Benchmarking Human Agreement and Optimizing Multi-Agent with Contrastive Knowledge
@@ -97,6 +148,30 @@
 **年份与版本说明：** 会议年：2026；日期说明：正式论文集标注2026年11月，未猜填精确在线发表日。
 
 **主题：** 文本标注与人工判断 · 测量验证与可比性 · 构念定义与操作化
+
+<a id="chen-2026-stable-label-variation"></a>
+### Human Label Variation as Stable Signal: Learning Annotator-Specific Explanation Behavior via Cross-Annotator Preference Optimization
+
+**2026 · EMNLP · 主会** · 会议论文 · 主目录
+
+**作者：** Beiduo Chen; Pingjun Hong; Ziyun Zhang; Benjamin Roth; Anna Korhonen; Barbara Plank
+
+**研究内容：** 作者把自由文本解释与标签一起分析。研究发现，单次解释受输入内容影响较大，在降低内容差异并按标注者汇总后，个人的解释模式更容易辨认。
+
+**为什么读：** 同一个标签可能基于不同理由。保留解释有助于检查标注者是否在使用同一判断标准。
+
+**适用条件与限制：** 能模仿某人的解释风格，并不足以证明模型采用了相同的推理依据。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.emnlp-main.319/)：ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 7373–7418。（2026-12-29）
+- [content](https://aclanthology.org/2026.emnlp-main.319.pdf)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
 
 <a id="kulmizev-2026-label-variation"></a>
 ### Label and Explanation Variation in LLM-Based Annotation: a Case Study in Natural Language Inference
@@ -328,13 +403,14 @@
 
 **主题：** 文本标注与人工判断 · 测量验证与可比性
 
-## 补充（4 篇）
+## 补充（5 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · GEM · Workshop | [Capturing Epistemic Uncertainty in LLM-Based Soft Labeling](https://aclanthology.org/2026.gem-main.21/)<br>[解读与来源](../topics/annotation-and-judgment.md#jiang-2026-soft-label-uncertainty) | 适合讨论有多个合理判断时如何保存标签不确定性，以及模型之间的差异能否近似人工标注分布。 |
 | 2026 · arXiv · 预印本 | [Data Annotation as Measurement](https://arxiv.org/abs/2608.07297)<br>[解读与来源](../topics/annotation-and-judgment.md#harvey-2026-annotation-measurement) | 为研究者把构念和编码规则转成文本标签提供过程诊断框架，避免把一致率高直接当成测量正确。 |
 | 2026 · arXiv · 预印本 | [Observational Equivalence of LLM and Human Annotation](https://arxiv.org/abs/2609.22133)<br>[解读与来源](../topics/annotation-and-judgment.md#nakamura-2026-observational-equivalence) | 把标注分歧与文本、规则本身的歧义联系起来，帮助区分标签一致性、人工参照的可靠性与下游推断，而不是默认人类标签永远正确。 |
+| 2026 · NLPerspectives · Workshop | [Quantifying and Predicting Disagreement in Graded Human Ratings](https://aclanthology.org/2026.nlperspectives-1.4/)<br>[解读与来源](../topics/annotation-and-judgment.md#zhang-2026-graded-disagreement) | 相同的平均分可能来自集中在中间的判断，也可能来自两端相反的判断。该方法有助于区分两种情况，按研讨会规则收入补充。 |
 | 2024 · NLP+CSS · Workshop | [Knowledge Distillation in Automated Annotation: Supervised Text Classification with LLM-Generated Training Labels](https://aclanthology.org/2024.nlpcss-1.9/)<br>[解读与来源](../topics/annotation-and-judgment.md#pangakis-2024-annotation-distillation) | 紧贴从自动标注到可规模化文本变量的流程，也能帮助区分教师标签质量和学生分类器表现。 |
 
 
@@ -406,6 +482,31 @@
 **年份与版本说明：** first_preprint：2026-08-24；last_revision：2026-10-28
 
 **主题：** 文本标注与人工判断 · 测量验证与可比性 · 测量误差与下游推断 · 构念定义与操作化
+
+<a id="zhang-2026-graded-disagreement"></a>
+### Quantifying and Predicting Disagreement in Graded Human Ratings
+
+**2026 · NLPerspectives · Workshop** · 会议论文 · 补充
+
+**作者：** Leixin Zhang; Çağrı Çöltekin
+
+**研究内容：** 作者考察文本特征能否预测等级评分的分歧程度，并提出对立指数，描述标注者在量表上给出相反判断的程度。
+
+**为什么读：** 相同的平均分可能来自集中在中间的判断，也可能来自两端相反的判断。该方法有助于区分两种情况，按研讨会规则收入补充。
+
+**适用条件与限制：** 对立的含义取决于量表锚点与任务，分歧本身不能直接认定为标注错误。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.nlperspectives-1.4/)：ACL Anthology 和 LREC 会议记录确认 NLPerspectives 研讨会，核对作者与页码 33–43。（2026-12-29）
+- [content](https://aclanthology.org/2026.nlperspectives-1.4.pdf)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+- [publication](https://lrec.elra.info/lrec2026-ws-nlperspectives-04)：LREC 2026 的 NLPerspectives 场次。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 文本标注与人工判断 · 测量验证与可比性
 
 <a id="pangakis-2024-annotation-distillation"></a>
 ### Knowledge Distillation in Automated Annotation: Supervised Text Classification with LLM-Generated Training Labels

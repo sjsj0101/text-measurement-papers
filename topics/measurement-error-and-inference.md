@@ -6,11 +6,13 @@
 
 研究生成变量的误分类、聚合误差及其对估计和不确定性的影响。
 
-## 主目录（9 篇）
+## 主目录（11 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
+| 2026 · ICML · 主会 | [How to Correctly Report LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/lee26bl.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#lee-2026-judge-score-correction) | 用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。 |
+| 2026 · ICML · 主会 | [Quantifying Biases in LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/dubois26a.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#dubois-2026-autograder-bias) | 把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |
 | 2025 · Marketing Science · 期刊 | [Frontiers: How Much Influencer Marketing Is Undisclosed? Evidence from Twitter](https://pubsonline.informs.org/doi/abs/10.1287/mksc.2024.0838)<br>[解读与来源](../topics/measurement-error-and-inference.md#ershov-2025-undisclosed-sponsorship) | 将代理标签、文本分类和总体占比估计连起来。借此可以检查正负样本怎样选取，以及错分如何传导到最终变量。 |
 | 2024 · Management Science · 期刊 | [Measuring Investor Attention Using Google Search](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.02174)<br>[解读与来源](../topics/measurement-error-and-inference.md#dehaan-2024-ticker-search) | 用查询后行为验证短文本的实际意图，并检验误分类是否与企业特征有关，可用于判断测量误差如何影响后续回归。 |
@@ -41,6 +43,58 @@
 - [publication](https://proceedings.mlr.press/v306/chen26cq.html)：官方PMLR306:15836–15860核验ICML2026主会、题名与五位作者；OpenReviewID来自PMLR，不以受限forum页面替代发表证明。（2026-11-25）
 - [content](https://proceedings.mlr.press/v306/chen26cq.html)：摘要支持均值/胜率、测量误差与预测辅助推断比较；仅读摘要，不补写未审计的假设和数值保证。（2026-11-25）
 - [content](https://github.com/yiqunchen/debias-llm-as-a-judge)：PMLR链接的作者代码README明确一般分类器总体比例校正；本轮打开核验、未安装或运行。（2026-11-25）
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
+
+**主题：** 测量误差与下游推断 · 测量验证与可比性
+
+<a id="lee-2026-judge-score-correction"></a>
+### How to Correctly Report LLM-as-a-Judge Evaluations
+
+**2026 · ICML · 主会** · 会议论文 · 主目录
+
+**作者：** Chungpa Lee; Thomas Zeng; Jongwon Jeong; Jy-Yong Sohn; Kangwook Lee
+
+**研究内容：** 作者用少量人工评分估计自动评审漏判与误判的概率，校正整体评分，同时把人工校准样本与测试集的不确定性计入区间。
+
+**为什么读：** 用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。
+
+**适用条件与限制：** 需要清楚定义人工参照、评分阈值和抽样方式。新语料中的误判结构可能变化。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://proceedings.mlr.press/v306/lee26bl.html)：PMLR 第 306 卷，核对作者与页码 65231–65252。（2026-12-29）
+- [content](https://proceedings.mlr.press/v306/lee26bl.html)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
+
+**主题：** 测量误差与下游推断 · 测量验证与可比性
+
+<a id="dubois-2026-autograder-bias"></a>
+### Quantifying Biases in LLM-as-a-Judge Evaluations
+
+**2026 · ICML · 主会** · 会议论文 · 主目录
+
+**作者：** Magda Dubois; Harry Coppock; Mario Giulianelli; Ole Kristian Jorgensen; Timo Flesch; Lennart Luettgau; Cozmin Ududec
+
+**研究内容：** 作者用贝叶斯广义线性模型分析自动评分，将被评价对象的表现与评审器对长度、来源等特征的偏好分开估计。
+
+**为什么读：** 把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。
+
+**适用条件与限制：** 需要先判断篇幅等特征是否属于目标构念。直接移除与评分有关的特征也可能删去有效信号。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-29。未独立复现实验。
+
+**来源：**
+
+- [publication](https://proceedings.mlr.press/v306/dubois26a.html)：PMLR 第 306 卷，核对作者与页码 27120–27135。（2026-12-29）
+- [content](https://proceedings.mlr.press/v306/dubois26a.html)：核读正式摘要及论文首页的问题与方法说明。（2026-12-29）
+
+**年份与版本说明：** 会议年：2026
 
 **其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
 

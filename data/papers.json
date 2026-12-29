@@ -8427,6 +8427,369 @@
           "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
         }
       ]
+    },
+    {
+      "id": "xu-2026-beyond-consensus",
+      "title": "Beyond Consensus: Perspectivist Modeling and Evaluation of Annotator Disagreement in NLP",
+      "authors": [
+        "Yinuo Xu",
+        "David Jurgens"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "review",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "综述将标注分歧的来源拆成文本、任务设计和标注者三个层面，再按模型要预测的对象以及如何合并判断梳理方法。",
+      "relevance_zh": "建变量前先决定目标是多数人的判断、各选项所占比例，还是特定人群的看法。这会直接改变验证指标。",
+      "limitations_zh": "综述归纳了多种评估方式，不能仅凭分歧的大小决定哪个群体的判断更合适。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.2370/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.2370.pdf",
+      "doi": "10.18653/2026.emnlp-main.2370",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2370/",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 53785–53805。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2370.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "chen-2026-stable-label-variation",
+      "title": "Human Label Variation as Stable Signal: Learning Annotator-Specific Explanation Behavior via Cross-Annotator Preference Optimization",
+      "authors": [
+        "Beiduo Chen",
+        "Pingjun Hong",
+        "Ziyun Zhang",
+        "Benjamin Roth",
+        "Anna Korhonen",
+        "Barbara Plank"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者把自由文本解释与标签一起分析。研究发现，单次解释受输入内容影响较大，在降低内容差异并按标注者汇总后，个人的解释模式更容易辨认。",
+      "relevance_zh": "同一个标签可能基于不同理由。保留解释有助于检查标注者是否在使用同一判断标准。",
+      "limitations_zh": "能模仿某人的解释风格，并不足以证明模型采用了相同的推理依据。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.319/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.319.pdf",
+      "doi": "10.18653/2026.emnlp-main.319",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.319/",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 7373–7418。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.319.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "valer-2026-flocke",
+      "title": "Annotators of a Feather FLOCKE Together: A Framework to Analyze Latent Group Patterns Based on Annotator Behavior",
+      "authors": [
+        "Giovanni Valer",
+        "Elisa Leonardelli",
+        "Camilla Casula",
+        "Sara Tonelli",
+        "Michele Lombardi"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "FLOCKE 同时学习任务标签和标注行为相似的潜在群体。作者先用已知群体结构的合成数据检验方法，再在实际数据中考察个人判断和容易引起分歧的条目。",
+      "relevance_zh": "可以找出多数票掩盖的稳定分歧，并回查是编码规则含糊还是不同群体对同一条目的判断不同。",
+      "limitations_zh": "潜在群体取决于样本与模型设定，不能直接把它解释成某个人口群体。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.2665/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.2665.pdf",
+      "doi": "10.18653/2026.emnlp-main.2665",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2665/",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "ACL Anthology 中的 EMNLP 主会论文集，核对作者与页码 60662–60676。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2665.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "lee-2026-judge-score-correction",
+      "title": "How to Correctly Report LLM-as-a-Judge Evaluations",
+      "authors": [
+        "Chungpa Lee",
+        "Thomas Zeng",
+        "Jongwon Jeong",
+        "Jy-Yong Sohn",
+        "Kangwook Lee"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "statistics"
+      ],
+      "summary_zh": "作者用少量人工评分估计自动评审漏判与误判的概率，校正整体评分，同时把人工校准样本与测试集的不确定性计入区间。",
+      "relevance_zh": "用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。",
+      "limitations_zh": "需要清楚定义人工参照、评分阈值和抽样方式。新语料中的误判结构可能变化。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://proceedings.mlr.press/v306/lee26bl.html",
+      "paper_url": "https://proceedings.mlr.press/v306/lee26bl.html",
+      "doi": null,
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/lee26bl.html",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "PMLR 第 306 卷，核对作者与页码 65231–65252。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/lee26bl.html",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-48c52837b4c3",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
+    },
+    {
+      "id": "dubois-2026-autograder-bias",
+      "title": "Quantifying Biases in LLM-as-a-Judge Evaluations",
+      "authors": [
+        "Magda Dubois",
+        "Harry Coppock",
+        "Mario Giulianelli",
+        "Ole Kristian Jorgensen",
+        "Timo Flesch",
+        "Lennart Luettgau",
+        "Cozmin Ududec"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "statistics"
+      ],
+      "summary_zh": "作者用贝叶斯广义线性模型分析自动评分，将被评价对象的表现与评审器对长度、来源等特征的偏好分开估计。",
+      "relevance_zh": "把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。",
+      "limitations_zh": "需要先判断篇幅等特征是否属于目标构念。直接移除与评分有关的特征也可能删去有效信号。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://proceedings.mlr.press/v306/dubois26a.html",
+      "paper_url": "https://proceedings.mlr.press/v306/dubois26a.html",
+      "doi": null,
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/dubois26a.html",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "PMLR 第 306 卷，核对作者与页码 27120–27135。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/dubois26a.html",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-72c5b8c135e9",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
+    },
+    {
+      "id": "zhang-2026-graded-disagreement",
+      "title": "Quantifying and Predicting Disagreement in Graded Human Ratings",
+      "authors": [
+        "Leixin Zhang",
+        "Çağrı Çöltekin"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "NLPerspectives",
+      "publication_type": "conference-paper",
+      "track": "workshop",
+      "publication_status": "published",
+      "collection": "supplement",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者考察文本特征能否预测等级评分的分歧程度，并提出对立指数，描述标注者在量表上给出相反判断的程度。",
+      "relevance_zh": "相同的平均分可能来自集中在中间的判断，也可能来自两端相反的判断。该方法有助于区分两种情况，按研讨会规则收入补充。",
+      "limitations_zh": "对立的含义取决于量表锚点与任务，分歧本身不能直接认定为标注错误。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-29",
+      "official_url": "https://aclanthology.org/2026.nlperspectives-1.4/",
+      "paper_url": "https://aclanthology.org/2026.nlperspectives-1.4.pdf",
+      "doi": "10.63317/4qy8nuowzhpy",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.nlperspectives-1.4/",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "ACL Anthology 和 LREC 会议记录确认 NLPerspectives 研讨会，核对作者与页码 33–43。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.nlperspectives-1.4.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-29",
+          "note_zh": "核读正式摘要及论文首页的问题与方法说明。"
+        },
+        {
+          "url": "https://lrec.elra.info/lrec2026-ws-nlperspectives-04",
+          "purpose": "publication",
+          "checked_on": "2026-12-29",
+          "note_zh": "LREC 2026 的 NLPerspectives 场次。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -9076,6 +9439,18 @@
         "al-khalifa-2026-iaa-reporting"
       ],
       "scope_zh": "新增一篇金融文本词典研究和两篇标注一致性方法文献。"
+    },
+    {
+      "checked_on": "2026-12-29",
+      "added_ids": [
+        "xu-2026-beyond-consensus",
+        "chen-2026-stable-label-variation",
+        "valer-2026-flocke",
+        "lee-2026-judge-score-correction",
+        "dubois-2026-autograder-bias",
+        "zhang-2026-graded-disagreement"
+      ],
+      "scope_zh": "新增五篇主目录和一篇研讨会补充，涵盖标注分歧与自动评审的测量误差。"
     }
   ]
 }
