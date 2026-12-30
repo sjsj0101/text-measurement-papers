@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**116 篇主目录 · 35 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**119 篇主目录 · 35 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,10 +28,10 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 116 |
+| 主目录 | 119 |
 | 补充 | 35 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 151 |
+| 去重收录总数 | 154 |
 | EDITH基线检索返回的唯一库记录 | 180 |
 | EDITH命中后累计收录的研究 | 77 |
 
@@ -49,10 +49,10 @@ Constructs → Text Variables → Measurement Validation
 
 | 研究主题 | 主目录 | 补充 |
 | --- | ---: | ---: |
-| [构念定义与操作化](topics/construct-operationalization.md) | 51 | 5 |
+| [构念定义与操作化](topics/construct-operationalization.md) | 52 | 5 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 16 | 5 |
-| [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 13 | 4 |
-| [测量验证与可比性](topics/validation-and-comparability.md) | 23 | 11 |
+| [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 14 | 4 |
+| [测量验证与可比性](topics/validation-and-comparability.md) | 24 | 11 |
 | [测量误差与下游推断](topics/measurement-error-and-inference.md) | 11 | 5 |
 | [人机协作与使用条件](topics/human-ai-workflows.md) | 2 | 5 |
 
@@ -69,6 +69,7 @@ Constructs → Text Variables → Measurement Validation
 | 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
+| 2026 · TACL · 期刊 | [Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators](https://aclanthology.org/2026.tacl-1.63/)<br>[解读与来源](topics/construct-operationalization.md#lim-2026-trait-mediators) | 将题目措辞是否稳定地指向目标特质变成可以反复检验的问题，有助于筛查题项偏离构念的风险。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
 | 2025 · The Quarterly Journal of Economics · 期刊 | [Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis](https://academic.oup.com/qje/article/141/1/263/8361686)<br>[解读与来源](topics/construct-operationalization.md#almelhem-2025-enlightenment) | 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。 |
@@ -143,6 +144,7 @@ Constructs → Text Variables → Measurement Validation
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP Findings · Findings | [A Framework for Generating Valid Context-Specific Benchmarks through Expert Guidance](https://aclanthology.org/2026.findings-emnlp.2292/)<br>[解读与来源](topics/synthetic-data-and-adaptation.md#truong-2026-context-validity) | 将研究定义与生成文本要覆盖的情境联系起来，便于辨别合成测试集遗漏了哪些场景。 |
 | 2026 · EACL Findings · Findings | [Better as Generators Than Classifiers: Leveraging LLMs and Synthetic Data for Low-Resource Multilingual Classification](https://aclanthology.org/2026.findings-eacl.148/)<br>[解读与来源](topics/synthetic-data-and-adaptation.md#pecher-2026-generators-classifiers) | 连接低资源语言的文本变量构造与小模型部署，也为跨语言测量流程选择提供方法证据。 |
 | 2026 · Information Systems Research · 期刊 | [Reference Aware Delexicalization (RAD) Framework: Theory Driven Artificial Intelligence Modeling for Domain Generalization](https://doi.org/10.1287/isre.2023.0457)<br>[解读与来源](topics/synthetic-data-and-adaptation.md#suntwal-2026-rad) | 为理论知识如何进入训练数据设计提供直接方法近邻，可用于比较语义约束增强与单纯扩充数据的差别。 |
 | 2024 · ACL Findings · Findings | [Better Synthetic Data by Retrieving and Transforming Existing Datasets](https://aclanthology.org/2024.findings-acl.385/)<br>[解读与来源](topics/synthetic-data-and-adaptation.md#gandhi-2024-datatune) | 为避免从空白提示生成单调样本提供替代路径，也适合讨论既有语料如何转化为新编码任务的训练材料。 |
@@ -163,6 +165,7 @@ Constructs → Text Variables → Measurement Validation
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
+| 2026 · EMNLP · 主会 | [Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses](https://aclanthology.org/2026.emnlp-main.2692/)<br>[解读与来源](topics/validation-and-comparability.md#ljapunov-2026-consistency-validity) | 研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |
 | 2026 · EMNLP · 主会 | [Rating the Raters: Rasch Measurement Theory for LLM Evaluation](https://aclanthology.org/2026.emnlp-main.735/)<br>[解读与来源](topics/validation-and-comparability.md#sachdeva-2026-rating-raters) | 多面向 Rasch 模型可以分别检查评分者和题项的差异，帮助判断两个标注来源的分数能否共用一个尺度。 |

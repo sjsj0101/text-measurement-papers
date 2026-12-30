@@ -2256,6 +2256,33 @@
         "zhang-2026-graded-disagreement"
       ],
       "limitations_zh": "EDITH 七项查询均成功，零命中。网络定向核读三篇 EMNLP 主会、两篇 ICML 主会及一篇 NLPerspectives 研讨会论文的摘要与开篇。研讨会单列补充，未复现。"
+    },
+    {
+      "checked_on": "2026-12-30",
+      "source": "EDITH, ACL Anthology, INFORMS and Crossref",
+      "queries": [
+        "automated measures of",
+        "text based measurement",
+        "dictionary methods",
+        "annotation quality",
+        "LLM as a judge",
+        "annotating text",
+        "financial sentiment analysis"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 2,
+      "unique_returned_hits": 2,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 3,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "lim-2026-trait-mediators",
+        "ljapunov-2026-consistency-validity",
+        "truong-2026-context-validity"
+      ],
+      "limitations_zh": "EDITH 命中 2 条，均已按首次上线年收录。补记 DeepPerson 两种日期。网络增核 TACL、EMNLP 主会和 Findings 各一篇，核读正式摘要与论文首页。TACL 题项验证按可确认的卷年归档，具体上线日待核。未复现。"
     }
   ]
 }

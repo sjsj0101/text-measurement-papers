@@ -6,7 +6,7 @@
 
 本目录围绕构念、文本编码和测量验证组织文献；LLM统计目录侧重统计与因果方法，量化目录要求直接投资决策贡献，科研Agent目录侧重科研系统，Science of Science目录侧重科研行为与制度。允许同一论文服务于不同阅读问题。
 
-本轮直接识别到 **16 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
+本轮直接识别到 **17 篇已收录研究** 同时出现在其他目录。按DOI、arXiv ID、规范化标题匹配并检查版本；未直接匹配不等于主题不重叠。
 
 | 本目录条目 | 其他目录与稳定 ID |
 | --- | --- |
@@ -15,6 +15,7 @@
 | [How to Correctly Report LLM-as-a-Judge Evaluations](../topics/measurement-error-and-inference.md#lee-2026-judge-score-correction) | [good_llm_stats_papers · w-48c52837b4c3](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml) |
 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | [science-of-science-papers · kuznetsov-2026-review-quality](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json) |
 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | [good_llm_stats_papers · w-b2bed12e307e](https://github.com/sjsj0101/good_llm_stats_papers) |
+| [Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators](../topics/construct-operationalization.md#lim-2026-trait-mediators) | [good_llm_stats_papers · w-e9e406f11025](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml) |
 | [Quantifying Biases in LLM-as-a-Judge Evaluations](../topics/measurement-error-and-inference.md#dubois-2026-autograder-bias) | [good_llm_stats_papers · w-72c5b8c135e9](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml) |
 | [Twenty-Five Years of Inter-Annotator Agreement in NLP: A Systematic Survey of Trends, Metrics, and Reporting Practices](../topics/annotation-and-judgment.md#al-khalifa-2026-iaa-reporting) | [science-of-science-papers · al-khalifa-2026-iaa-reporting](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json) |
 | [Who Annotates in NLP? A Large-scale Assessment of Human Annotation Reporting between 2018 and 2025](../topics/validation-and-comparability.md#kunilovskaya-2026-annotation-reporting) | [science-of-science-papers · kunilovskaya-2026-annotation-reporting](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json) |

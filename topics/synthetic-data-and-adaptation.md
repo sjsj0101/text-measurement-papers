@@ -6,10 +6,11 @@
 
 比较合成与真实标注、蒸馏与少样本学习，以及错误反馈带来的收益与偏差。
 
-## 主目录（13 篇）
+## 主目录（14 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP Findings · Findings | [A Framework for Generating Valid Context-Specific Benchmarks through Expert Guidance](https://aclanthology.org/2026.findings-emnlp.2292/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#truong-2026-context-validity) | 将研究定义与生成文本要覆盖的情境联系起来，便于辨别合成测试集遗漏了哪些场景。 |
 | 2026 · EACL Findings · Findings | [Better as Generators Than Classifiers: Leveraging LLMs and Synthetic Data for Low-Resource Multilingual Classification](https://aclanthology.org/2026.findings-eacl.148/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#pecher-2026-generators-classifiers) | 连接低资源语言的文本变量构造与小模型部署，也为跨语言测量流程选择提供方法证据。 |
 | 2026 · Information Systems Research · 期刊 | [Reference Aware Delexicalization (RAD) Framework: Theory Driven Artificial Intelligence Modeling for Domain Generalization](https://doi.org/10.1287/isre.2023.0457)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#suntwal-2026-rad) | 为理论知识如何进入训练数据设计提供直接方法近邻，可用于比较语义约束增强与单纯扩充数据的差别。 |
 | 2024 · ACL Findings · Findings | [Better Synthetic Data by Retrieving and Transforming Existing Datasets](https://aclanthology.org/2024.findings-acl.385/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#gandhi-2024-datatune) | 为避免从空白提示生成单调样本提供替代路径，也适合讨论既有语料如何转化为新编码任务的训练材料。 |
@@ -24,6 +25,30 @@
 | 2022 · EMNLP Findings · Findings | [ProGen: Progressive Zero-shot Dataset Generation via In-context Feedback](https://aclanthology.org/2022.findings-emnlp.269/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#ye-2022-progen) | 直接提供按学生模型反馈改进合成分类语料的早期方法入口，适合与随机扩充和主动标注比较。 |
 | 2022 · EMNLP · 主会 | [ZeroGen: Efficient Zero-shot Learning via Dataset Generation](https://aclanthology.org/2022.emnlp-main.801/)<br>[解读与来源](../topics/synthetic-data-and-adaptation.md#ye-2022-zerogen) | 提供从零样本任务定义到小分类器的基本路径，是后续反馈式生成和数据改造研究的比较基线。 |
 
+
+<a id="truong-2026-context-validity"></a>
+### A Framework for Generating Valid Context-Specific Benchmarks through Expert Guidance
+
+**2026 · EMNLP Findings · Findings** · 会议论文 · 主目录
+
+**作者：** Kimberly Le Truong; Nari Johnson; Anna Kawakami; Hoda Heidari
+
+**研究内容：** 作者请领域专家说明测评目标、适用范围和情境，再依照这些说明生成测试文本。研究分别检查内容覆盖、多样性以及内容和文风的真实性，报告专家信息能改善部分质量指标。
+
+**为什么读：** 将研究定义与生成文本要覆盖的情境联系起来，便于辨别合成测试集遗漏了哪些场景。
+
+**适用条件与限制：** 专家给出的任务边界会限制可覆盖的情境。文本更逼真也无法直接证明模型分数能预测实际表现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-30。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.findings-emnlp.2292/)：ACL Anthology 核对 EMNLP Findings 分卷、作者、DOI 及页码 49117–49152。（2026-12-30）
+- [content](https://aclanthology.org/2026.findings-emnlp.2292.pdf)：核读官方摘要和正式论文首页的研究问题与方法，未复现。（2026-12-30）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 合成数据与小模型适配 · 测量验证与可比性
 
 <a id="pecher-2026-generators-classifiers"></a>
 ### Better as Generators Than Classifiers: Leveraging LLMs and Synthetic Data for Low-Resource Multilingual Classification

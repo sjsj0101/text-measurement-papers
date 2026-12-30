@@ -6,7 +6,7 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（51 篇）
+## 主目录（52 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
@@ -15,6 +15,7 @@
 | 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](../topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](../topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
+| 2026 · TACL · 期刊 | [Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators](https://aclanthology.org/2026.tacl-1.63/)<br>[解读与来源](../topics/construct-operationalization.md#lim-2026-trait-mediators) | 将题目措辞是否稳定地指向目标特质变成可以反复检验的问题，有助于筛查题项偏离构念的风险。 |
 | 2025 · Journal of Marketing Research · 期刊 | [Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights](https://journals.sagepub.com/doi/10.1177/00222437251315745)<br>[解读与来源](../topics/construct-operationalization.md#buschken-2025-formative-reflective-topics) | 直接讨论文本变量究竟测量评价的构成因素还是评价本身，提醒预测准确不能替代构念解释。 |
 | 2025 · Management Science · 期刊 | [ChatGPT for Textual Analysis? How to Use Generative LLMs in Accounting Research](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03253)<br>[解读与来源](../topics/construct-operationalization.md#de-kok-2025-chatgpt-textual-analysis) | 将 LLM 的操作选择与测量目标和验证责任连接，是从模型能力走向实证变量的实用方法文献。 |
 | 2025 · The Quarterly Journal of Economics · 期刊 | [Enlightenment Ideals and Belief in Progress in the Run-up to the Industrial Revolution: A Textual Analysis](https://academic.oup.com/qje/article/141/1/263/8361686)<br>[解读与来源](../topics/construct-operationalization.md#almelhem-2025-enlightenment) | 提供了测量历史观念的例子，研究者需要先划分领域语言，再判断同一观念在不同语境中的表达。 |
@@ -177,6 +178,32 @@
 **年份与版本说明：** 会议年：2026
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 测量验证与可比性
+
+<a id="lim-2026-trait-mediators"></a>
+### Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators
+
+**2026 · TACL · 期刊** · 期刊研究 · 主目录
+
+**作者：** Sungjib Lim; Woojung Song; Eun-Ju Lee; Yohan Jo
+
+**研究内容：** 同一心理特质可能通过不同经历或动机表现出来。作者让语言模型模拟多种回答路径，筛选在这些路径下仍能反映目标特质的问卷题项。
+
+**为什么读：** 将题目措辞是否稳定地指向目标特质变成可以反复检验的问题，有助于筛查题项偏离构念的风险。
+
+**适用条件与限制：** 模拟结果取决于所用模型和生成的中介因素。在真实人群中使用前，仍需用受访者数据检验效度。
+
+**本轮证据：** 部分正文；核验日期 2026-12-30。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.tacl-1.63/)：ACL Anthology 核对 TACL 第 14 卷、作者、DOI 及页码 1390–1412。（2026-12-30）
+- [content](https://aclanthology.org/2026.tacl-1.63.pdf)：核读官方摘要和正式论文首页的研究问题与方法，未复现。（2026-12-30）
+
+**年份与版本说明：** 卷期年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
+
+**主题：** 构念定义与操作化 · 测量验证与可比性
 
 <a id="buschken-2025-formative-reflective-topics"></a>
 ### Accounting for Formative and Reflective Topics in Product Review Data for Better Consumer Insights
@@ -937,12 +964,15 @@
 
 **适用条件与限制：** 人格数据集及预测案例限定外推；下游预测改善不能替代因果识别，也不意味着文本可以无条件替代问卷。
 
-**本轮证据：** 摘要；核验日期 2026-11-09。未独立复现实验。
+**本轮证据：** 摘要；核验日期 2026-12-30。未独立复现实验。
 
 **来源：**
 
 - [publication](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)：已打开官方期刊存档/出版页面，核读题名、作者、期刊记录与摘要。 页面 Published Online 2022-03-28，2023 为卷期年。（2026-11-09）
 - [metadata](https://api.crossref.org/works/10.1287/isre.2022.1111)：实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。（2026-11-09）
+- [publication](https://pubsonline.informs.org/doi/10.1287/isre.2022.1111)：复核 INFORMS 首次在线日期及出版登记的卷期年，补入结构化日期，沿用 2022 年归档。（2026-12-30）
+
+**年份与版本说明：** published_online：2022-03-28；卷期年：2023
 
 **主题：** 构念定义与操作化 · 合成数据与小模型适配 · 测量验证与可比性
 
@@ -1405,6 +1435,7 @@
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · EMNLP · 主会 | [Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses](https://aclanthology.org/2026.emnlp-main.2692/)<br>[解读与来源](../topics/validation-and-comparability.md#ljapunov-2026-consistency-validity) | 研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。 |
 | 2026 · IJCNLP-AACL · Findings | [Hidden Consensus: Preference-Validity Compression in Human Feedback](https://aclanthology.org/2026.findings-aacl.48/)<br>[解读与来源](../topics/annotation-and-judgment.md#chua-2026-hidden-consensus) | 为文本标注中的分歧保留和聚合规则提供诊断案例，提醒单一共识标签未必对应想测量的概念。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
 | 2026 · AACL-IJCNLP · 主会 | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/)<br>[解读与来源](../topics/validation-and-comparability.md#furukawa-2026-downstream-rating-validation) | 将题项文字的模型评分、量表构建和下游测量分开检验，直接回应文本判断一致性是否足以支持变量替代。 |

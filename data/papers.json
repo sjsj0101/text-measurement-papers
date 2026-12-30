@@ -2659,7 +2659,7 @@
       "relevance_zh": "直接连接心理构念、文本测量和下游应用，同时展示伪标签与领域适配在测量模型中的作用。",
       "limitations_zh": "人格数据集及预测案例限定外推；下游预测改善不能替代因果识别，也不意味着文本可以无条件替代问卷。",
       "evidence_level": "abstract",
-      "verified_on": "2026-11-09",
+      "verified_on": "2026-12-30",
       "official_url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1111",
       "paper_url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1111",
       "doi": "10.1287/isre.2022.1111",
@@ -2676,6 +2676,12 @@
           "purpose": "metadata",
           "checked_on": "2026-11-09",
           "note_zh": "实际读取 Crossref 官方注册记录，用于核对 DOI、题名、作者及发表日期；未作为全文阅读证据。"
+        },
+        {
+          "url": "https://pubsonline.informs.org/doi/10.1287/isre.2022.1111",
+          "purpose": "publication",
+          "checked_on": "2026-12-30",
+          "note_zh": "复核 INFORMS 首次在线日期及出版登记的卷期年，补入结构化日期，沿用 2022 年归档。"
         }
       ],
       "seed_numbers": [
@@ -2686,7 +2692,11 @@
         "web",
         "edith"
       ],
-      "related_repos": []
+      "related_repos": [],
+      "publication_dates": {
+        "published_online": "2022-03-28",
+        "issue_year": 2023
+      }
     },
     {
       "id": "vandenberg-2000-measurement-invariance",
@@ -8790,6 +8800,182 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "lim-2026-trait-mediators",
+      "title": "Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators",
+      "authors": [
+        "Sungjib Lim",
+        "Woojung Song",
+        "Eun-Ju Lee",
+        "Yohan Jo"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "TACL",
+      "publication_type": "journal-article",
+      "track": "journal",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "同一心理特质可能通过不同经历或动机表现出来。作者让语言模型模拟多种回答路径，筛选在这些路径下仍能反映目标特质的问卷题项。",
+      "relevance_zh": "将题目措辞是否稳定地指向目标特质变成可以反复检验的问题，有助于筛查题项偏离构念的风险。",
+      "limitations_zh": "模拟结果取决于所用模型和生成的中介因素。在真实人群中使用前，仍需用受访者数据检验效度。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-30",
+      "official_url": "https://aclanthology.org/2026.tacl-1.63/",
+      "paper_url": "https://aclanthology.org/2026.tacl-1.63.pdf",
+      "doi": "10.1162/tacl.a.733",
+      "arxiv_id": null,
+      "publication_dates": {
+        "issue_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.tacl-1.63/",
+          "purpose": "publication",
+          "checked_on": "2026-12-30",
+          "note_zh": "ACL Anthology 核对 TACL 第 14 卷、作者、DOI 及页码 1390–1412。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.tacl-1.63.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-30",
+          "note_zh": "核读官方摘要和正式论文首页的研究问题与方法，未复现。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-e9e406f11025",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
+    },
+    {
+      "id": "ljapunov-2026-consistency-validity",
+      "title": "Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses",
+      "authors": [
+        "Alexander Ljapunov",
+        "Niklas Kiehne",
+        "Wolf-Tilo Balke"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP",
+      "publication_type": "review",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者梳理语言模型回答一致性的评价方法，区分重复采样、语义等价和相关问题之间的一致性，并指出正确性、输出不确定性和生成限制都可能改变测量结果。",
+      "relevance_zh": "研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。",
+      "limitations_zh": "综述提出效度条件。每个新任务仍要检验题目是否等价，以及输出限制如何改变回答分布。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-30",
+      "official_url": "https://aclanthology.org/2026.emnlp-main.2692/",
+      "paper_url": "https://aclanthology.org/2026.emnlp-main.2692.pdf",
+      "doi": "10.18653/2026.emnlp-main.2692",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2692/",
+          "purpose": "publication",
+          "checked_on": "2026-12-30",
+          "note_zh": "ACL Anthology 核对 EMNLP 主会、作者、DOI 及页码 61246–61266。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.2692.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-30",
+          "note_zh": "核读官方摘要和正式论文首页的研究问题与方法，未复现。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "truong-2026-context-validity",
+      "title": "A Framework for Generating Valid Context-Specific Benchmarks through Expert Guidance",
+      "authors": [
+        "Kimberly Le Truong",
+        "Nari Johnson",
+        "Anna Kawakami",
+        "Hoda Heidari"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "EMNLP Findings",
+      "publication_type": "conference-paper",
+      "track": "findings",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "synthetic-data-and-adaptation",
+      "topics": [
+        "synthetic-data-and-adaptation",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者请领域专家说明测评目标、适用范围和情境，再依照这些说明生成测试文本。研究分别检查内容覆盖、多样性以及内容和文风的真实性，报告专家信息能改善部分质量指标。",
+      "relevance_zh": "将研究定义与生成文本要覆盖的情境联系起来，便于辨别合成测试集遗漏了哪些场景。",
+      "limitations_zh": "专家给出的任务边界会限制可覆盖的情境。文本更逼真也无法直接证明模型分数能预测实际表现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-30",
+      "official_url": "https://aclanthology.org/2026.findings-emnlp.2292/",
+      "paper_url": "https://aclanthology.org/2026.findings-emnlp.2292.pdf",
+      "doi": "10.18653/2026.findings-emnlp.2292",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.2292/",
+          "purpose": "publication",
+          "checked_on": "2026-12-30",
+          "note_zh": "ACL Anthology 核对 EMNLP Findings 分卷、作者、DOI 及页码 49117–49152。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.findings-emnlp.2292.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-30",
+          "note_zh": "核读官方摘要和正式论文首页的研究问题与方法，未复现。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -9451,6 +9637,18 @@
         "zhang-2026-graded-disagreement"
       ],
       "scope_zh": "新增五篇主目录和一篇研讨会补充，涵盖标注分歧与自动评审的测量误差。"
+    },
+    {
+      "checked_on": "2026-12-30",
+      "added_ids": [
+        "lim-2026-trait-mediators",
+        "ljapunov-2026-consistency-validity",
+        "truong-2026-context-validity"
+      ],
+      "scope_zh": "新增三篇主目录，讨论问卷题项、回答一致性和测试文本的效度。补录 DeepPerson 的首次在线日期与卷期年。",
+      "updated_ids": [
+        "yang-2022-deepperson"
+      ]
     }
   ]
 }
