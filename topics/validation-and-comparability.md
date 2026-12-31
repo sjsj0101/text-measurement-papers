@@ -6,10 +6,12 @@
 
 用独立真实文本、边界案例和跨情境评价检查效度、漂移与可比性。
 
-## 主目录（24 篇）
+## 主目录（26 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · AIME-Con · 主会 | [A Validity Argument Framework for Automated Item Generation Systems](https://aclanthology.org/2026.aimecon-main.57/)<br>[解读与来源](../topics/validation-and-comparability.md#kim-2026-item-validity) | 为生成题目建立验证步骤，提醒研究者同时核对文本特征、构念定义和实际作答表现。 |
+| 2026 · ICML · 主会 | [Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models](https://proceedings.mlr.press/v306/tian26d.html)<br>[解读与来源](../topics/validation-and-comparability.md#tian-2026-evaluation-attribution) | 为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。 |
 | 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](../topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
 | 2026 · EMNLP · 主会 | [Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses](https://aclanthology.org/2026.emnlp-main.2692/)<br>[解读与来源](../topics/validation-and-comparability.md#ljapunov-2026-consistency-validity) | 研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
@@ -35,6 +37,56 @@
 | 2001 · MIS Quarterly · 期刊 | [Validation in Information Systems Research: A State-of-the-Art Assessment](https://aisel.aisnet.org/misq/vol25/iss1/1/)<br>[解读与来源](../topics/validation-and-comparability.md#boudreau-2001-validation-is) | 提供评估测量论证是否完整的基础框架，可用于审查文本变量是否只有预测成绩而缺乏构念证据。 |
 | 2000 · Organizational Research Methods · 期刊 | [A Review and Synthesis of the Measurement Invariance Literature: Suggestions, Practices, and Recommendations for Organizational Research](https://journals.sagepub.com/doi/10.1177/109442810031002)<br>[解读与来源](../topics/validation-and-comparability.md#vandenberg-2000-measurement-invariance) | 为比较不同群体、时期或语言中的文本分数提供测量可比性基础，避免把测量机制差异误解为构念差异。 |
 
+
+<a id="kim-2026-item-validity"></a>
+### A Validity Argument Framework for Automated Item Generation Systems
+
+**2026 · AIME-Con · 主会** · 会议论文 · 主目录
+
+**作者：** Euigyum Kim; Hyo Jeong Shin; Alina A. von Davier
+
+**研究内容：** 作者比较人工和 AI 编写的批判性思维题目，分别检验内容是否可比、题目是否测到了预期能力、作答数据能否区分不同能力水平。文中结合专家判断和题目统计量说明这些证据各自回答什么问题。
+
+**为什么读：** 为生成题目建立验证步骤，提醒研究者同时核对文本特征、构念定义和实际作答表现。
+
+**适用条件与限制：** 证据来自特定能力和题库，换人群或测量目标需重新验证。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-31。未独立复现实验。
+
+**来源：**
+
+- [publication](https://aclanthology.org/2026.aimecon-main.57/)：NCME 出版的 AIME-Con 2026 第一卷 Full Papers，第 506–515 页。第三位作者按论文首页保留中间名缩写，ACL 条目未列 DOI。（2026-12-31）
+- [content](https://aclanthology.org/2026.aimecon-main.57.pdf)：核读摘要与正文第 5 节、表 4 及讨论，关注专家评定与题目区分度。（2026-12-31）
+
+**年份与版本说明：** 会议年：2026
+
+**主题：** 测量验证与可比性 · 构念定义与操作化
+
+<a id="tian-2026-evaluation-attribution"></a>
+### Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models
+
+**2026 · ICML · 主会** · 会议论文 · 主目录
+
+**作者：** Zhengshuyuan Tian; Wanling Gao; Chuanxin Lan; Chenxi Wang; Lei Wang; Guoxin Kang; Zhengxin Yang; Yunyou Huang; Xuehai Hong; Jianfeng Zhan
+
+**研究内容：** 作者改变提示、解码和题目表述等条件，用析因设计估计各环节及其组合对评测分数的影响。即便模型保持不变，测评方式也可能改变结论。
+
+**为什么读：** 为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。
+
+**适用条件与限制：** 需要事先明确希望测量的能力以及允许变化的条件。所选题目和改写方式限定了比较范围。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-31。未独立复现实验。
+
+**来源：**
+
+- [publication](https://proceedings.mlr.press/v306/tian26d.html)：核对 ICML 2026 主会论文集 PMLR 306，第 120838–120872 页。（2026-12-31）
+- [content](https://proceedings.mlr.press/v306/tian26d.html)：核读正式摘要和论文首页的研究问题与方法说明。（2026-12-31）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
+
+**主题：** 测量验证与可比性 · 测量误差与下游推断
 
 <a id="ko-2026-causal-conclusions"></a>
 ### Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation

@@ -70,6 +70,8 @@
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · AIME-Con · 主会 | [A Validity Argument Framework for Automated Item Generation Systems](https://aclanthology.org/2026.aimecon-main.57/)<br>[解读与来源](../topics/validation-and-comparability.md#kim-2026-item-validity) | 为生成题目建立验证步骤，提醒研究者同时核对文本特征、构念定义和实际作答表现。 |
+| 2026 · ICML · 主会 | [Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models](https://proceedings.mlr.press/v306/tian26d.html)<br>[解读与来源](../topics/validation-and-comparability.md#tian-2026-evaluation-attribution) | 为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。 |
 | 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](../topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
 | 2026 · EMNLP · 主会 | [Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses](https://aclanthology.org/2026.emnlp-main.2692/)<br>[解读与来源](../topics/validation-and-comparability.md#ljapunov-2026-consistency-validity) | 研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](../topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
@@ -96,6 +98,7 @@
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
+| 2026 · ICML · 主会 | [Generative Augmented Inference](https://proceedings.mlr.press/v306/lu26am.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#lu-2026-generative-augmented-inference) | 说明自动标注怎样进入后续推断，特别是如何保留人工判断作为目标并利用模型输出提高精度。 |
 | 2026 · ICML · 主会 | [How to Correctly Report LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/lee26bl.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#lee-2026-judge-score-correction) | 用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。 |
 | 2026 · ICML · 主会 | [Quantifying Biases in LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/dubois26a.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#dubois-2026-autograder-bias) | 把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。 |
 | 2023 · NeurIPS · 主会 | [Using Imperfect Surrogates for Downstream Inference: Design-based Supervised Learning for Social Science Applications of Large Language Models](https://papers.neurips.cc/paper_files/paper/2023/hash/d862f7f5445255090de13b825b880d59-Abstract-Conference.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#egami-2023-imperfect-surrogates) | 直接回答如何把 LLM 或其他分类器的代理标签用于统计推断，而不只评价标签预测准确率。 |

@@ -8976,6 +8976,194 @@
         "web"
       ],
       "related_repos": []
+    },
+    {
+      "id": "kim-2026-item-validity",
+      "title": "A Validity Argument Framework for Automated Item Generation Systems",
+      "authors": [
+        "Euigyum Kim",
+        "Hyo Jeong Shin",
+        "Alina A. von Davier"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "AIME-Con",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "construct-operationalization"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者比较人工和 AI 编写的批判性思维题目，分别检验内容是否可比、题目是否测到了预期能力、作答数据能否区分不同能力水平。文中结合专家判断和题目统计量说明这些证据各自回答什么问题。",
+      "relevance_zh": "为生成题目建立验证步骤，提醒研究者同时核对文本特征、构念定义和实际作答表现。",
+      "limitations_zh": "证据来自特定能力和题库，换人群或测量目标需重新验证。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "official_url": "https://aclanthology.org/2026.aimecon-main.57/",
+      "paper_url": "https://aclanthology.org/2026.aimecon-main.57.pdf",
+      "doi": null,
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2026.aimecon-main.57/",
+          "purpose": "publication",
+          "checked_on": "2026-12-31",
+          "note_zh": "NCME 出版的 AIME-Con 2026 第一卷 Full Papers，第 506–515 页。第三位作者按论文首页保留中间名缩写，ACL 条目未列 DOI。"
+        },
+        {
+          "url": "https://aclanthology.org/2026.aimecon-main.57.pdf",
+          "purpose": "content",
+          "checked_on": "2026-12-31",
+          "note_zh": "核读摘要与正文第 5 节、表 4 及讨论，关注专家评定与题目区分度。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
+    },
+    {
+      "id": "lu-2026-generative-augmented-inference",
+      "title": "Generative Augmented Inference",
+      "authors": [
+        "Cheng Lu",
+        "Mengxin Wang",
+        "Dennis Zhang",
+        "Heng Zhang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "当只有部分文本有人工作答或标签时，作者把模型输出作为特征，学习它与人工判断的对应关系。作者报告在所测数据中，结合两种信息有助于减少估计误差。",
+      "relevance_zh": "说明自动标注怎样进入后续推断，特别是如何保留人工判断作为目标并利用模型输出提高精度。",
+      "limitations_zh": "依赖人工样本的抽取方式和模型信息量。人工标签本身的构念效度仍需检验。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "official_url": "https://proceedings.mlr.press/v306/lu26am.html",
+      "paper_url": "https://proceedings.mlr.press/v306/lu26am.html",
+      "doi": null,
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/lu26am.html",
+          "purpose": "publication",
+          "checked_on": "2026-12-31",
+          "note_zh": "核对 ICML 2026 主会论文集 PMLR 306，第 81730–81751 页。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/lu26am.html",
+          "purpose": "content",
+          "checked_on": "2026-12-31",
+          "note_zh": "核读正式摘要和论文首页的研究问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-c529c892b61a",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
+    },
+    {
+      "id": "tian-2026-evaluation-attribution",
+      "title": "Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models",
+      "authors": [
+        "Zhengshuyuan Tian",
+        "Wanling Gao",
+        "Chuanxin Lan",
+        "Chenxi Wang",
+        "Lei Wang",
+        "Guoxin Kang",
+        "Zhengxin Yang",
+        "Yunyou Huang",
+        "Xuehai Hong",
+        "Jianfeng Zhan"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICML",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "measurement-error-and-inference"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者改变提示、解码和题目表述等条件，用析因设计估计各环节及其组合对评测分数的影响。即便模型保持不变，测评方式也可能改变结论。",
+      "relevance_zh": "为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。",
+      "limitations_zh": "需要事先明确希望测量的能力以及允许变化的条件。所选题目和改写方式限定了比较范围。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2026-12-31",
+      "official_url": "https://proceedings.mlr.press/v306/tian26d.html",
+      "paper_url": "https://proceedings.mlr.press/v306/tian26d.html",
+      "doi": null,
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.mlr.press/v306/tian26d.html",
+          "purpose": "publication",
+          "checked_on": "2026-12-31",
+          "note_zh": "核对 ICML 2026 主会论文集 PMLR 306，第 120838–120872 页。"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v306/tian26d.html",
+          "purpose": "content",
+          "checked_on": "2026-12-31",
+          "note_zh": "核读正式摘要和论文首页的研究问题与方法说明。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-bc9cf2169317",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
     }
   ],
   "reading_routes": [
@@ -9649,6 +9837,15 @@
       "updated_ids": [
         "yang-2022-deepperson"
       ]
+    },
+    {
+      "checked_on": "2026-12-31",
+      "added_ids": [
+        "kim-2026-item-validity",
+        "lu-2026-generative-augmented-inference",
+        "tian-2026-evaluation-attribution"
+      ],
+      "scope_zh": "新增关于题目效度、自动标注推断和评测归因的三篇论文，均收录于主目录。"
     }
   ]
 }

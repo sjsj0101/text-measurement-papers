@@ -2283,6 +2283,33 @@
         "truong-2026-context-validity"
       ],
       "limitations_zh": "EDITH 命中 2 条，均已按首次上线年收录。补记 DeepPerson 两种日期。网络增核 TACL、EMNLP 主会和 Findings 各一篇，核读正式摘要与论文首页。TACL 题项验证按可确认的卷年归档，具体上线日待核。未复现。"
+    },
+    {
+      "checked_on": "2026-12-31",
+      "source": "EDITH, Crossref, PMLR, ACL Anthology and NCME",
+      "queries": [
+        "text measurement",
+        "construct measurement",
+        "textual measures of",
+        "automated content analysis",
+        "item generation",
+        "annotator disagreement",
+        "survey item generation"
+      ],
+      "year_from": 2022,
+      "year_to": 2026,
+      "summed_query_hits": 1,
+      "unique_returned_hits": 1,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 3,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "kim-2026-item-validity",
+        "lu-2026-generative-augmented-inference",
+        "tian-2026-evaluation-attribution"
+      ],
+      "limitations_zh": "EDITH 命中的构念更新论文已收录。期刊原页访问受限，按 DOI 和登记题名查重，未改动原条目。核读两篇 ICML 主会论文的摘要与首页，以及 AIME-Con 正式长文的效度评价与讨论，未复现。"
     }
   ]
 }

@@ -8,7 +8,7 @@
 
 Constructs → Text Variables → Measurement Validation
 
-**119 篇主目录 · 35 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
+**122 篇主目录 · 35 篇补充 · 0 条待核验 · 基线检索日期 2026-11-09**
 
 </div>
 
@@ -28,10 +28,10 @@ Constructs → Text Variables → Measurement Validation
 
 | 统计口径 | 数量 |
 | --- | ---: |
-| 主目录 | 119 |
+| 主目录 | 122 |
 | 补充 | 35 |
 | 待核验（不计入收录） | 0 |
-| 去重收录总数 | 154 |
+| 去重收录总数 | 157 |
 | EDITH基线检索返回的唯一库记录 | 180 |
 | EDITH命中后累计收录的研究 | 77 |
 
@@ -52,8 +52,8 @@ Constructs → Text Variables → Measurement Validation
 | [构念定义与操作化](topics/construct-operationalization.md) | 52 | 5 |
 | [文本标注与人工判断](topics/annotation-and-judgment.md) | 16 | 5 |
 | [合成数据与小模型适配](topics/synthetic-data-and-adaptation.md) | 14 | 4 |
-| [测量验证与可比性](topics/validation-and-comparability.md) | 24 | 11 |
-| [测量误差与下游推断](topics/measurement-error-and-inference.md) | 11 | 5 |
+| [测量验证与可比性](topics/validation-and-comparability.md) | 26 | 11 |
+| [测量误差与下游推断](topics/measurement-error-and-inference.md) | 12 | 5 |
 | [人机协作与使用条件](topics/human-ai-workflows.md) | 2 | 5 |
 
 ## Paper Index
@@ -164,6 +164,8 @@ Constructs → Text Variables → Measurement Validation
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · AIME-Con · 主会 | [A Validity Argument Framework for Automated Item Generation Systems](https://aclanthology.org/2026.aimecon-main.57/)<br>[解读与来源](topics/validation-and-comparability.md#kim-2026-item-validity) | 为生成题目建立验证步骤，提醒研究者同时核对文本特征、构念定义和实际作答表现。 |
+| 2026 · ICML · 主会 | [Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models](https://proceedings.mlr.press/v306/tian26d.html)<br>[解读与来源](topics/validation-and-comparability.md#tian-2026-evaluation-attribution) | 为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。 |
 | 2026 · EMNLP Findings · Findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/)<br>[解读与来源](topics/validation-and-comparability.md#ko-2026-causal-conclusions) | 若用这类标签比较各领域提出因果主张的比例，应先分领域检查误报能否解释观察到的差异。 |
 | 2026 · EMNLP · 主会 | [Deriving Necessary Validity Requirements for Evaluating the Consistency of LLM Responses](https://aclanthology.org/2026.emnlp-main.2692/)<br>[解读与来源](topics/validation-and-comparability.md#ljapunov-2026-consistency-validity) | 研究者用回答文本构造一致性变量时，可以据此判断分数是否混入了答对题目或遵守格式的能力。 |
 | 2026 · EMNLP · 主会 | [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://aclanthology.org/2026.emnlp-main.1273/)<br>[解读与来源](topics/validation-and-comparability.md#kuznetsov-2026-review-quality) | 跨年份比较前要说明哪些维度代表有用性，并检验不同评分方式与人工判断是否一致。 |
@@ -195,6 +197,7 @@ Constructs → Text Variables → Measurement Validation
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
+| 2026 · ICML · 主会 | [Generative Augmented Inference](https://proceedings.mlr.press/v306/lu26am.html)<br>[解读与来源](topics/measurement-error-and-inference.md#lu-2026-generative-augmented-inference) | 说明自动标注怎样进入后续推断，特别是如何保留人工判断作为目标并利用模型输出提高精度。 |
 | 2026 · ICML · 主会 | [How to Correctly Report LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/lee26bl.html)<br>[解读与来源](topics/measurement-error-and-inference.md#lee-2026-judge-score-correction) | 用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。 |
 | 2026 · ICML · 主会 | [Quantifying Biases in LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/dubois26a.html)<br>[解读与来源](topics/measurement-error-and-inference.md#dubois-2026-autograder-bias) | 把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |

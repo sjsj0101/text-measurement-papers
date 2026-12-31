@@ -6,11 +6,12 @@
 
 研究生成变量的误分类、聚合误差及其对估计和不确定性的影响。
 
-## 主目录（11 篇）
+## 主目录（12 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · ICML · 主会 | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#chen-2026-noisy-judge-inference) | 直接服务于把文本分类标签聚合为总体比例或均值时的误差校正；连接有限人工标注、代理标签与下游统计量，不是只比较分类榜单或因为其他库已有收录。 |
+| 2026 · ICML · 主会 | [Generative Augmented Inference](https://proceedings.mlr.press/v306/lu26am.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#lu-2026-generative-augmented-inference) | 说明自动标注怎样进入后续推断，特别是如何保留人工判断作为目标并利用模型输出提高精度。 |
 | 2026 · ICML · 主会 | [How to Correctly Report LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/lee26bl.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#lee-2026-judge-score-correction) | 用自动标签估算一类文本所占比例时，可以借此设计人工复核样本，并评估复核预算如何影响区间宽度。 |
 | 2026 · ICML · 主会 | [Quantifying Biases in LLM-as-a-Judge Evaluations](https://proceedings.mlr.press/v306/dubois26a.html)<br>[解读与来源](../topics/measurement-error-and-inference.md#dubois-2026-autograder-bias) | 把模型评分变成研究变量前，可以检验不同来源的文本是否仅因篇幅等特征获得不同分数。 |
 | 2025 · MIS Quarterly · 期刊 | [Correcting Measurement Error in Regression Models with Variables Constructed from Aggregated Output of Data Mining Models](https://aisel.aisnet.org/misq/vol49/iss1/6/)<br>[解读与来源](../topics/measurement-error-and-inference.md#qiao-2025-aggregated-measurement-error) | 覆盖评论情感等个体预测聚合为产品或组织变量后的测量误差，补充逐条标签校正。 |
@@ -47,6 +48,32 @@
 **其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
 
 **主题：** 测量误差与下游推断 · 测量验证与可比性
+
+<a id="lu-2026-generative-augmented-inference"></a>
+### Generative Augmented Inference
+
+**2026 · ICML · 主会** · 会议论文 · 主目录
+
+**作者：** Cheng Lu; Mengxin Wang; Dennis Zhang; Heng Zhang
+
+**研究内容：** 当只有部分文本有人工作答或标签时，作者把模型输出作为特征，学习它与人工判断的对应关系。作者报告在所测数据中，结合两种信息有助于减少估计误差。
+
+**为什么读：** 说明自动标注怎样进入后续推断，特别是如何保留人工判断作为目标并利用模型输出提高精度。
+
+**适用条件与限制：** 依赖人工样本的抽取方式和模型信息量。人工标签本身的构念效度仍需检验。未复现。
+
+**本轮证据：** 部分正文；核验日期 2026-12-31。未独立复现实验。
+
+**来源：**
+
+- [publication](https://proceedings.mlr.press/v306/lu26am.html)：核对 ICML 2026 主会论文集 PMLR 306，第 81730–81751 页。（2026-12-31）
+- [content](https://proceedings.mlr.press/v306/lu26am.html)：核读正式摘要和论文首页的研究问题与方法说明。（2026-12-31）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml)
+
+**主题：** 测量误差与下游推断 · 文本标注与人工判断
 
 <a id="lee-2026-judge-score-correction"></a>
 ### How to Correctly Report LLM-as-a-Judge Evaluations
@@ -428,6 +455,7 @@
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
+| 2026 · ICML · 主会 | [Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models](https://proceedings.mlr.press/v306/tian26d.html)<br>[解读与来源](../topics/validation-and-comparability.md#tian-2026-evaluation-attribution) | 为把文本回答汇总成模型能力指标提供敏感性检查，帮助识别哪些评分差异来自题目与测评条件。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2025 · Management Science · 期刊 | [The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods](https://pubsonline.informs.org/doi/10.1287/mnsc.2024.05417)<br>[解读与来源](../topics/validation-and-comparability.md#siano-2025-earnings-news) | 展示如何为新的文本变量设置词典、其他模型和结构化财务指标三类比较基准，检查它提供了多少额外信息。 |
 | 2024 · Management Science · 期刊 | [A Structural Topic and Sentiment-Discourse Model for Text Analysis](https://pubsonline.informs.org/doi/10.1287/mnsc.2022.00261)<br>[解读与来源](../topics/construct-operationalization.md#chen-2024-structural-topic-sentiment-discourse) | 把主题出现程度和主题内部的情感、话语区分为可分析的文本变量，提供从文本表征到统计分析的方法基础。 |
