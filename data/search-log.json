@@ -2310,6 +2310,34 @@
         "tian-2026-evaluation-attribution"
       ],
       "limitations_zh": "EDITH 命中的构念更新论文已收录。期刊原页访问受限，按 DOI 和登记题名查重，未改动原条目。核读两篇 ICML 主会论文的摘要与首页，以及 AIME-Con 正式长文的效度评价与讨论，未复现。"
+    },
+    {
+      "checked_on": "2027-01-02",
+      "source": "EDITH, Crossref, Wiley, Oxford Academic and ICLR 2026 proceedings",
+      "queries": [
+        "textual indicators",
+        "text classification with large language models",
+        "automated text analysis",
+        "text analytics for measuring",
+        "human annotations",
+        "automated coding of",
+        "LLM annotation"
+      ],
+      "year_from": 2022,
+      "year_to": 2027,
+      "summed_query_hits": 5,
+      "unique_returned_hits": 5,
+      "truncated_queries": 0,
+      "edith_new_included_count": 0,
+      "web_new_main_count": 4,
+      "web_new_supplement_count": 0,
+      "added_ids": [
+        "qiu-2026-rhetorical-style",
+        "feng-2026-noisy-but-valid",
+        "yu-2026-review-detection",
+        "chen-2026-hcc-annotation"
+      ],
+      "limitations_zh": "EDITH 命中三篇已收论文与两篇领域应用。定向核验四篇 ICLR 2026 主会论文。修辞量表和评审检测两篇核读正文选段，自动评委检验和偏好标注两篇仅核摘要。未复现。"
     }
   ]
 }

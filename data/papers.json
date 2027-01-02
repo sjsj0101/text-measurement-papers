@@ -9164,6 +9164,289 @@
           "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
         }
       ]
+    },
+    {
+      "id": "qiu-2026-rhetorical-style",
+      "title": "Counterfactual LLM-based Framework for Measuring Rhetorical Style",
+      "authors": [
+        "Jingyi Qiu",
+        "Hong Chen",
+        "Zongyi Li"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "construct-operationalization",
+      "topics": [
+        "construct-operationalization",
+        "validation-and-comparability",
+        "annotation-and-judgment"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者围绕同一研究内容生成多种参照文本，由模型成对判断措辞差异，再用 Bradley–Terry 模型估计修辞强度。论文用人工判断和更换写作角色检查读数是否稳定。",
+      "relevance_zh": "示范怎样为抽象的文风构念建立相对标尺，并检查量表在多大程度上受内容影响。",
+      "limitations_zh": "改写可能改变事实细节，角色与评审模型共同决定参照尺度。跨领域比较需重新验证。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "fiohEI16sf",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10008211",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/085b4b5d1f81ad9e057ad2b3de922ad4-Paper-Conference.pdf",
+          "purpose": "content",
+          "checked_on": "2027-01-02",
+          "note_zh": "核读正式摘要及论文第 1–2 页的反事实改写与成对比较设计。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-1b82009c43cf",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        },
+        {
+          "repo": "science-of-science-papers",
+          "id": "qiu-2026-rhetorical-style",
+          "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
+        }
+      ]
+    },
+    {
+      "id": "feng-2026-noisy-but-valid",
+      "title": "Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges",
+      "authors": [
+        "Chen Feng",
+        "Minghe Shen",
+        "Ananth Balashankar",
+        "Carsten Gerner-Beuerle",
+        "Miguel Rodrigues"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "measurement-error-and-inference",
+      "topics": [
+        "measurement-error-and-inference",
+        "annotation-and-judgment",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "研究从人工复核样本估计自动评委的真阳性率和假阳性率，再调整判断模型失败率是否低于门槛的检验。作者指出，误判率的估计精度会影响检验效力。",
+      "relevance_zh": "显示如何把文本标签的测量误差和校准样本的不确定性一并带入总体判断。",
+      "limitations_zh": "校准样本对目标文本的代表性很关键。二元结果的检验不能直接移用于连续量表，未独立核验证明。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "hEhxreaLdU",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10008079",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html",
+          "purpose": "content",
+          "checked_on": "2027-01-02",
+          "note_zh": "本轮仅核读正式摘要。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "good_llm_stats_papers",
+          "id": "w-9d6c2955af9e",
+          "url": "https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml"
+        }
+      ]
+    },
+    {
+      "id": "yu-2026-review-detection",
+      "title": "Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review",
+      "authors": [
+        "Sungduk Yu",
+        "Man Luo",
+        "Avinash Madasu",
+        "Vasudev Lal",
+        "Phillip Howard"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "validation-and-comparability",
+      "topics": [
+        "validation-and-comparability",
+        "annotation-and-judgment",
+        "measurement-error-and-inference"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者用同一稿件对应的人工评语与模型评语检查检测分数，并考察模型润色人工文本时的表现。限制误报率后，许多检测器难以可靠地区分两类文本。",
+      "relevance_zh": "说明把文本来源编码为二元变量时，需验证判定阈值并明确如何处理混合写作。",
+      "limitations_zh": "生成方式与会议领域会改变分数分布，不能用单篇判定结果直接估计真实使用率。未复现。",
+      "evidence_level": "selected-full-text",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "HyZwf1rt4s",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/64592277a1cbb02ed6e26b6e9e5f458c-Abstract-Conference.html",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。第三作者按论文集和海报记作 Avinash Madasu，论文首页作 Avinash Madusu。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10010349",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/64592277a1cbb02ed6e26b6e9e5f458c-Paper-Conference.pdf",
+          "purpose": "content",
+          "checked_on": "2027-01-02",
+          "note_zh": "核读正式摘要及论文第 2、6 页对低误报率下检测的分析。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": [
+        {
+          "repo": "science-of-science-papers",
+          "id": "yu-2026-review-detection",
+          "url": "https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json"
+        }
+      ]
+    },
+    {
+      "id": "chen-2026-hcc-annotation",
+      "title": "Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations",
+      "authors": [
+        "Cheng Chen",
+        "Haiyan Yin",
+        "Ivor Tsang"
+      ],
+      "authors_complete": true,
+      "year": 2026,
+      "venue": "ICLR",
+      "publication_type": "conference-paper",
+      "track": "main",
+      "publication_status": "published",
+      "collection": "main",
+      "primary_topic": "annotation-and-judgment",
+      "topics": [
+        "annotation-and-judgment",
+        "human-ai-workflows",
+        "validation-and-comparability"
+      ],
+      "discipline": [
+        "cs",
+        "social-science"
+      ],
+      "summary_zh": "作者比较通用语言模型与参考少量偏好样本的小模型，利用两者的分歧定位需要修订的标签，再按偏好样本调整。作者在所测语言理解任务上观察到标注与目标偏好更一致。",
+      "relevance_zh": "给出主观编码任务的复核线索，可用来决定哪些文本需要优先检查。",
+      "limitations_zh": "不同模型可能共享偏差。与给定偏好一致无法单独证明构念效度，跨群体使用前需检验偏好样本的适用性。未复现。",
+      "evidence_level": "abstract",
+      "verified_on": "2027-01-02",
+      "official_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f719b8ca81221f380836e573d479c223-Abstract-Conference.html",
+      "doi": null,
+      "openreview_id": "jugY302BAh",
+      "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f719b8ca81221f380836e573d479c223-Abstract-Conference.html",
+      "arxiv_id": null,
+      "publication_dates": {
+        "conference_year": 2026
+      },
+      "sources": [
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f719b8ca81221f380836e573d479c223-Abstract-Conference.html",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "已核对 ICLR 2026 主会论文集和会议海报。"
+        },
+        {
+          "url": "https://iclr.cc/virtual/2026/poster/10007842",
+          "purpose": "publication",
+          "checked_on": "2027-01-02",
+          "note_zh": "核对海报题名、作者顺序与 OpenReview 编号。"
+        },
+        {
+          "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f719b8ca81221f380836e573d479c223-Abstract-Conference.html",
+          "purpose": "content",
+          "checked_on": "2027-01-02",
+          "note_zh": "本轮仅核读正式摘要。"
+        }
+      ],
+      "seed_numbers": [],
+      "discovered_via": [
+        "web"
+      ],
+      "related_repos": []
     }
   ],
   "reading_routes": [
@@ -9846,6 +10129,16 @@
         "tian-2026-evaluation-attribution"
       ],
       "scope_zh": "新增关于题目效度、自动标注推断和评测归因的三篇论文，均收录于主目录。"
+    },
+    {
+      "checked_on": "2027-01-02",
+      "added_ids": [
+        "qiu-2026-rhetorical-style",
+        "feng-2026-noisy-but-valid",
+        "yu-2026-review-detection",
+        "chen-2026-hcc-annotation"
+      ],
+      "scope_zh": "新增四篇 ICLR 主会论文，涉及修辞测量、标注校准、评审文本来源检测和偏好标注。"
     }
   ]
 }

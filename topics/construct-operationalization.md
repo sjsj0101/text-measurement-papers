@@ -6,12 +6,13 @@
 
 把理论构念转成可辨认的文本证据，明确包含条件、排除条件和观察单位。
 
-## 主目录（52 篇）
+## 主目录（53 篇）
 
 | 年份 / 来源 | 论文 | 阅读价值 |
 | --- | --- | --- |
 | 2026 · MIS Quarterly · 期刊 | [AI-Augmented Content Validation in Behavioral Research: Development and Evaluation of the RATER System](https://aisel.aisnet.org/misq/vol50/iss1/7/)<br>[解读与来源](../topics/construct-operationalization.md#pillet-2026-rater) | 直接对应构念定义与语言表述之间的内容效度检验，可为文本测量的操作化设计提供参照。 |
 | 2026 · ACL · Industry | [Beyond Instruction Optimization: Multi-Agent Error-Driven Class Description Refinement for LLM-Based Classification](https://aclanthology.org/2026.acl-industry.137/)<br>[解读与来源](../topics/construct-operationalization.md#dev-2026-class-description-refinement) | 直接连接概念定义、标签规则和分类误差，适合讨论编码手册如何转为模型可执行的测量规则。 |
+| 2026 · ICLR · 主会 | [Counterfactual LLM-based Framework for Measuring Rhetorical Style](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html)<br>[解读与来源](../topics/construct-operationalization.md#qiu-2026-rhetorical-style) | 示范怎样为抽象的文风构念建立相对标尺，并检查量表在多大程度上受内容影响。 |
 | 2026 · Management Science · 期刊 | [Intangible Liabilities](https://pubsonline.informs.org/doi/10.1287/mnsc.2023.03619)<br>[解读与来源](../topics/construct-operationalization.md#boustanifar-2026-intangible-liabilities) | 把定性披露中的潜在义务转为企业层面的风险变量，并用后续事件检验它是否包含有用信息。 |
 | 2026 · Behavior Research Methods · 期刊 | [Measuring complex constructs in large-scale text with computational social mixed methods](https://link.springer.com/article/10.3758/s13428-026-03046-5)<br>[解读与来源](../topics/construct-operationalization.md#herderich-2026-complex-constructs) | 直接回答如何从研究构念和编码规则构造文本变量，并让变量误差进入后续分析，而不只优化分类分数。 |
 | 2026 · EMNLP · 主会 | [PReMISE: Policy Rubrics as Measurement Specifications for LLM Judges](https://aclanthology.org/2026.emnlp-main.2653/)<br>[解读与来源](../topics/construct-operationalization.md#roy-2026-premise) | 把评分细则当作测量定义的一部分，可追踪某项改写改善了哪种指标，以及它是否留下了漏洞。 |
@@ -106,6 +107,33 @@
 - [publication](https://aclanthology.org/2026.acl-industry.137/)：已访问官方页面，核对题名、作者、年份、发表身份与摘要。（2026-11-09）
 
 **主题：** 构念定义与操作化 · 文本标注与人工判断 · 合成数据与小模型适配
+
+<a id="qiu-2026-rhetorical-style"></a>
+### Counterfactual LLM-based Framework for Measuring Rhetorical Style
+
+**2026 · ICLR · 主会** · 会议论文 · 主目录
+
+**作者：** Jingyi Qiu; Hong Chen; Zongyi Li
+
+**研究内容：** 作者围绕同一研究内容生成多种参照文本，由模型成对判断措辞差异，再用 Bradley–Terry 模型估计修辞强度。论文用人工判断和更换写作角色检查读数是否稳定。
+
+**为什么读：** 示范怎样为抽象的文风构念建立相对标尺，并检查量表在多大程度上受内容影响。
+
+**适用条件与限制：** 改写可能改变事实细节，角色与评审模型共同决定参照尺度。跨领域比较需重新验证。未复现。
+
+**本轮证据：** 部分正文；核验日期 2027-01-02。未独立复现实验。
+
+**来源：**
+
+- [publication](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html)：已核对 ICLR 2026 主会论文集和会议海报。（2027-01-02）
+- [publication](https://iclr.cc/virtual/2026/poster/10008211)：核对海报题名、作者顺序与 OpenReview 编号。（2027-01-02）
+- [content](https://proceedings.iclr.cc/paper_files/paper/2026/file/085b4b5d1f81ad9e057ad2b3de922ad4-Paper-Conference.pdf)：核读正式摘要及论文第 1–2 页的反事实改写与成对比较设计。（2027-01-02）
+
+**年份与版本说明：** 会议年：2026
+
+**其他目录：** [good_llm_stats_papers](https://github.com/sjsj0101/good_llm_stats_papers/blob/main/data/papers.yaml) · [science-of-science-papers](https://github.com/sjsj0101/science-of-science-papers/blob/main/data/papers.json)
+
+**主题：** 构念定义与操作化 · 测量验证与可比性 · 文本标注与人工判断
 
 <a id="boustanifar-2026-intangible-liabilities"></a>
 ### Intangible Liabilities
